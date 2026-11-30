@@ -1,7 +1,7 @@
 {
- "generado": "2026-11-30T19:00:41+00:00",
+ "generado": "2026-11-30T19:21:31+00:00",
  "dia": "2026-11-30",
- "en_juego": 2,
+ "en_juego": 1,
  "partidos": [
   {
    "id": "401875095",
@@ -9,7 +9,7 @@
    "slug": "ita.1",
    "hora": "17:30",
    "estado": "EN JUEGO",
-   "minuto": "69'",
+   "minuto": "90'",
    "en_juego": true,
    "terminado": false,
    "local": {
@@ -26,26 +26,26 @@
    },
    "stats": {
     "local": {
-     "posesion": 35.4,
-     "tiros": 15,
-     "a_puerta": 7,
-     "faltas": 9,
-     "amarillas": 1,
+     "posesion": 38.6,
+     "tiros": 19,
+     "a_puerta": 8,
+     "faltas": 12,
+     "amarillas": 3,
      "rojas": 0,
-     "corners": 8,
+     "corners": 10,
      "paradas": 2,
-     "pases": 191
+     "pases": 241
     },
     "visit": {
-     "posesion": 64.6,
-     "tiros": 5,
+     "posesion": 61.4,
+     "tiros": 7,
      "a_puerta": 4,
-     "faltas": 3,
-     "amarillas": 0,
+     "faltas": 8,
+     "amarillas": 1,
      "rojas": 0,
      "corners": 1,
-     "paradas": 6,
-     "pases": 440
+     "paradas": 7,
+     "pases": 466
     }
    },
    "eventos": [
@@ -96,78 +96,42 @@
      "tipo": "substitution",
      "texto": "Substitution, Lecce. Youssef Maleh replaces Oumar Ngom.",
      "lado": "local"
-    }
-   ]
-  },
-  {
-   "id": "401888237",
-   "liga": "Super Lig",
-   "slug": "tur.1",
-   "hora": "18:00",
-   "estado": "EN JUEGO",
-   "minuto": "45'+1'",
-   "en_juego": true,
-   "terminado": false,
-   "local": {
-    "id": "1895",
-    "nombre": "Besiktas",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-    "goles": 1
-   },
-   "visit": {
-    "id": "432",
-    "nombre": "Galatasaray",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-    "goles": 1
-   },
-   "stats": {
-    "local": {
-     "posesion": 45.6,
-     "tiros": 6,
-     "a_puerta": 3,
-     "faltas": 11,
-     "amarillas": 1,
-     "rojas": 0,
-     "corners": 1,
-     "paradas": 1,
-     "pases": 137
-    },
-    "visit": {
-     "posesion": 54.4,
-     "tiros": 7,
-     "a_puerta": 2,
-     "faltas": 8,
-     "amarillas": 1,
-     "rojas": 0,
-     "corners": 1,
-     "paradas": 2,
-     "pases": 159
-    }
-   },
-   "eventos": [
-    {
-     "minuto": "17'",
-     "tipo": "goal",
-     "texto": "Baris Alper Yilmaz (Galatasaray) Goal at 17'",
-     "lado": "visit"
     },
     {
-     "minuto": "19'",
-     "tipo": "yellow-card",
-     "texto": "Wilfried Singo (Galatasaray) Yellow Card at 19'",
-     "lado": "visit"
-    },
-    {
-     "minuto": "31'",
-     "tipo": "goal",
-     "texto": "Dusan Vlahovic (Besiktas) Goal at 31'",
+     "minuto": "70'",
+     "tipo": "substitution",
+     "texto": "Substitution, Lecce. Nikola Stulic replaces Joël Monteiro.",
      "lado": "local"
     },
     {
-     "minuto": "41'",
+     "minuto": "71'",
      "tipo": "yellow-card",
-     "texto": "Salih Özcan (Besiktas) Yellow Card at 41'",
+     "texto": "Danilo Veiga (Lecce) is shown the yellow card for a bad foul.",
      "lado": "local"
+    },
+    {
+     "minuto": "77'",
+     "tipo": "yellow-card",
+     "texto": "Kialonda Gaspar (Lecce) is shown the yellow card.",
+     "lado": "local"
+    },
+    {
+     "minuto": "78'",
+     "tipo": "penalty---missed",
+     "texto": "Penalty missed. Franck Kessie (Atalanta) right footed shot is just a bit too high.",
+     "lado": "visit"
+    },
+    {
+     "minuto": "82'",
+     "tipo": "substitution",
+     "texto": "Substitution, Atalanta. Gianluca Gaetano replaces Nicola Zalewski.",
+     "lado": "visit"
+    },
+    {
+     "minuto": "88'",
+     "tipo": "yellow-card",
+     "texto": "Gianluca Gaetano (Atalanta) is shown the yellow card for a bad foul.",
+     "lado": "visit"
     }
    ]
   },
