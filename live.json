@@ -1,17 +1,185 @@
 {
- "generado": "2026-11-30T17:37:16+00:00",
+ "generado": "2026-11-30T19:00:41+00:00",
  "dia": "2026-11-30",
  "en_juego": 2,
  "partidos": [
+  {
+   "id": "401875095",
+   "liga": "Serie A",
+   "slug": "ita.1",
+   "hora": "17:30",
+   "estado": "EN JUEGO",
+   "minuto": "69'",
+   "en_juego": true,
+   "terminado": false,
+   "local": {
+    "id": "113",
+    "nombre": "Lecce",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+    "goles": 1
+   },
+   "visit": {
+    "id": "105",
+    "nombre": "Atalanta",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+    "goles": 2
+   },
+   "stats": {
+    "local": {
+     "posesion": 35.4,
+     "tiros": 15,
+     "a_puerta": 7,
+     "faltas": 9,
+     "amarillas": 1,
+     "rojas": 0,
+     "corners": 8,
+     "paradas": 2,
+     "pases": 191
+    },
+    "visit": {
+     "posesion": 64.6,
+     "tiros": 5,
+     "a_puerta": 4,
+     "faltas": 3,
+     "amarillas": 0,
+     "rojas": 0,
+     "corners": 1,
+     "paradas": 6,
+     "pases": 440
+    }
+   },
+   "eventos": [
+    {
+     "minuto": "5'",
+     "tipo": "goal",
+     "texto": "Goal! Lecce 0, Atalanta 1. Eljif Elmas (Atalanta) right footed shot from the right side of the six yard box to the bottom right corner. Assisted by Nicola Zalewski.",
+     "lado": "visit"
+    },
+    {
+     "minuto": "6'",
+     "tipo": "goal",
+     "texto": "Goal! Lecce 0, Atalanta 2. Nikola Krstovic (Atalanta) left footed shot from very close range to the top left corner. Assisted by Nicola Zalewski with a headed pass.",
+     "lado": "visit"
+    },
+    {
+     "minuto": "32'",
+     "tipo": "substitution",
+     "texto": "Substitution, Lecce. Konan N’Dri replaces Amar Fatah because of an injury.",
+     "lado": "local"
+    },
+    {
+     "minuto": "60'",
+     "tipo": "substitution",
+     "texto": "Substitution, Atalanta. Sead Kolasinac replaces Raoul Bellanova.",
+     "lado": "visit"
+    },
+    {
+     "minuto": "60'",
+     "tipo": "substitution",
+     "texto": "Substitution, Atalanta. Jonathan Rowe replaces Charles De Ketelaere.",
+     "lado": "visit"
+    },
+    {
+     "minuto": "62'",
+     "tipo": "yellow-card",
+     "texto": "Joël Monteiro (Lecce) is shown the yellow card for a bad foul.",
+     "lado": "local"
+    },
+    {
+     "minuto": "62'",
+     "tipo": "substitution",
+     "texto": "Substitution, Lecce. Omri Gandelman replaces Medon Berisha.",
+     "lado": "local"
+    },
+    {
+     "minuto": "62'",
+     "tipo": "substitution",
+     "texto": "Substitution, Lecce. Youssef Maleh replaces Oumar Ngom.",
+     "lado": "local"
+    }
+   ]
+  },
+  {
+   "id": "401888237",
+   "liga": "Super Lig",
+   "slug": "tur.1",
+   "hora": "18:00",
+   "estado": "EN JUEGO",
+   "minuto": "45'+1'",
+   "en_juego": true,
+   "terminado": false,
+   "local": {
+    "id": "1895",
+    "nombre": "Besiktas",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+    "goles": 1
+   },
+   "visit": {
+    "id": "432",
+    "nombre": "Galatasaray",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+    "goles": 1
+   },
+   "stats": {
+    "local": {
+     "posesion": 45.6,
+     "tiros": 6,
+     "a_puerta": 3,
+     "faltas": 11,
+     "amarillas": 1,
+     "rojas": 0,
+     "corners": 1,
+     "paradas": 1,
+     "pases": 137
+    },
+    "visit": {
+     "posesion": 54.4,
+     "tiros": 7,
+     "a_puerta": 2,
+     "faltas": 8,
+     "amarillas": 1,
+     "rojas": 0,
+     "corners": 1,
+     "paradas": 2,
+     "pases": 159
+    }
+   },
+   "eventos": [
+    {
+     "minuto": "17'",
+     "tipo": "goal",
+     "texto": "Baris Alper Yilmaz (Galatasaray) Goal at 17'",
+     "lado": "visit"
+    },
+    {
+     "minuto": "19'",
+     "tipo": "yellow-card",
+     "texto": "Wilfried Singo (Galatasaray) Yellow Card at 19'",
+     "lado": "visit"
+    },
+    {
+     "minuto": "31'",
+     "tipo": "goal",
+     "texto": "Dusan Vlahovic (Besiktas) Goal at 31'",
+     "lado": "local"
+    },
+    {
+     "minuto": "41'",
+     "tipo": "yellow-card",
+     "texto": "Salih Özcan (Besiktas) Yellow Card at 41'",
+     "lado": "local"
+    }
+   ]
+  },
   {
    "id": "401888239",
    "liga": "Super Lig",
    "slug": "tur.1",
    "hora": "16:00",
-   "estado": "EN JUEGO",
-   "minuto": "74'",
-   "en_juego": true,
-   "terminado": false,
+   "estado": "FINAL",
+   "minuto": "90'+4'",
+   "en_juego": false,
+   "terminado": true,
    "local": {
     "id": "789",
     "nombre": "Goztepe",
@@ -26,26 +194,26 @@
    },
    "stats": {
     "local": {
-     "posesion": 43,
-     "tiros": 14,
+     "posesion": 50.9,
+     "tiros": 17,
      "a_puerta": 7,
-     "faltas": 15,
+     "faltas": 18,
      "amarillas": 2,
      "rojas": 0,
-     "corners": 9,
+     "corners": 10,
      "paradas": 5,
-     "pases": 164
+     "pases": 274
     },
     "visit": {
-     "posesion": 57,
+     "posesion": 49.1,
      "tiros": 12,
      "a_puerta": 6,
-     "faltas": 5,
+     "faltas": 8,
      "amarillas": 1,
      "rojas": 0,
      "corners": 5,
      "paradas": 7,
-     "pases": 257
+     "pases": 285
     }
    },
    "eventos": [
@@ -90,55 +258,32 @@
      "tipo": "substitution",
      "texto": "Melih Kabasakal (Trabzonspor) Substitution at 73'",
      "lado": "visit"
+    },
+    {
+     "minuto": "76'",
+     "tipo": "substitution",
+     "texto": "Alexis Antunes (Goztepe) Substitution at 76'",
+     "lado": "local"
+    },
+    {
+     "minuto": "77'",
+     "tipo": "substitution",
+     "texto": "Sinclair Armstrong (Goztepe) Substitution at 77'",
+     "lado": "local"
+    },
+    {
+     "minuto": "80'",
+     "tipo": "substitution",
+     "texto": "Mustafa Eskihellac (Trabzonspor) Substitution at 80'",
+     "lado": "visit"
+    },
+    {
+     "minuto": "87'",
+     "tipo": "substitution",
+     "texto": "Samet Akaydin (Trabzonspor) Substitution at 87'",
+     "lado": "visit"
     }
    ]
-  },
-  {
-   "id": "401875095",
-   "liga": "Serie A",
-   "slug": "ita.1",
-   "hora": "17:30",
-   "estado": "EN JUEGO",
-   "minuto": "5'",
-   "en_juego": true,
-   "terminado": false,
-   "local": {
-    "id": "113",
-    "nombre": "Lecce",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-    "goles": 0
-   },
-   "visit": {
-    "id": "105",
-    "nombre": "Atalanta",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-    "goles": 0
-   },
-   "stats": {
-    "local": {
-     "posesion": 41.7,
-     "tiros": 1,
-     "a_puerta": 0,
-     "faltas": 1,
-     "amarillas": 0,
-     "rojas": 0,
-     "corners": 1,
-     "paradas": 0,
-     "pases": 15
-    },
-    "visit": {
-     "posesion": 58.3,
-     "tiros": 0,
-     "a_puerta": 0,
-     "faltas": 0,
-     "amarillas": 0,
-     "rojas": 0,
-     "corners": 0,
-     "paradas": 0,
-     "pases": 24
-    }
-   },
-   "eventos": []
   }
  ]
 }
