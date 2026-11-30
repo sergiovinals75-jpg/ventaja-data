@@ -1,6 +1,73 @@
 {
- "generado": "2026-11-30T07:18:31+00:00",
+ "generado": "2026-11-30T17:04:30+00:00",
  "dia": "2026-11-30",
- "en_juego": 0,
- "partidos": []
+ "en_juego": 1,
+ "partidos": [
+  {
+   "id": "401888239",
+   "liga": "Super Lig",
+   "slug": "tur.1",
+   "hora": "16:00",
+   "estado": "EN JUEGO",
+   "minuto": "45'+5'",
+   "en_juego": true,
+   "terminado": false,
+   "local": {
+    "id": "789",
+    "nombre": "Goztepe",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
+    "goles": 0
+   },
+   "visit": {
+    "id": "997",
+    "nombre": "Trabzonspor",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+    "goles": 0
+   },
+   "stats": {
+    "local": {
+     "posesion": 39.2,
+     "tiros": 8,
+     "a_puerta": 4,
+     "faltas": 10,
+     "amarillas": 1,
+     "rojas": 0,
+     "corners": 6,
+     "paradas": 3,
+     "pases": 82
+    },
+    "visit": {
+     "posesion": 60.8,
+     "tiros": 6,
+     "a_puerta": 3,
+     "faltas": 1,
+     "amarillas": 1,
+     "rojas": 0,
+     "corners": 4,
+     "paradas": 4,
+     "pases": 165
+    }
+   },
+   "eventos": [
+    {
+     "minuto": "19'",
+     "tipo": "substitution",
+     "texto": "Alex Matos (Goztepe) Substitution at 19'",
+     "lado": "local"
+    },
+    {
+     "minuto": "34'",
+     "tipo": "yellow-card",
+     "texto": "Stefan Savic (Trabzonspor) Yellow Card at 34'",
+     "lado": "visit"
+    },
+    {
+     "minuto": "38'",
+     "tipo": "yellow-card",
+     "texto": "Alex Matos (Goztepe) Yellow Card at 38'",
+     "lado": "local"
+    }
+   ]
+  }
+ ]
 }
