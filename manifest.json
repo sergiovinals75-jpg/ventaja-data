@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-01T11:00:40+00:00",
+ "generado": "2026-12-01T12:30:55+00:00",
  "dia": "2026-12-01",
  "modelo": "dc-poisson-v0.2",
  "ficheros": {
   "2026-12-01.json": {
-   "sha256": "d47184ade2adf7d82d6daee97e43f3931165b4e165969d60ca852d56579e5f87",
+   "sha256": "987188bb1832934448651b405706183847bc9bdb16bb273aa2ae0ea581e89daa",
    "bytes": 1431299
   },
   "2026-12-01.canonical.jsonl": {
@@ -12,15 +12,15 @@
    "bytes": 965603
   },
   "ligas.json": {
-   "sha256": "dbbf9ac5215492e76d83cf72a091ae7583ff3dcb307c39054d2f982a7338782c",
-   "bytes": 56294
+   "sha256": "14103cd12c346b87d1ddbde588e97e7475fe0cc00ddc346efd2fbd5a76a9c49c",
+   "bytes": 56267
   },
   "live.json": {
    "sha256": "a4b881357ef0699534f1f0f9119dacfe7d522167bebe233b89893ccc5507f52a",
    "bytes": 99
   },
   "resultados.json": {
-   "sha256": "f98e9bab7434b238986d1c38152c755a9d792217e0d700ef1f2dbd905a878ad7",
+   "sha256": "3c44cfacaecf5cb897622bb1b4cc55c18e1ae32f3d2e065e5f679afc59b765c8",
    "bytes": 110383
   },
   "index.json": {
