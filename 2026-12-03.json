@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-03",
-  "created_at": "2026-12-03T19:52:13+00:00",
+  "created_at": "2026-12-03T21:00:22+00:00",
   "model": "dc-poisson-v0.2",
   "source": "espn-temporary",
   "note": "Sin cuotas: se publica probabilidad del modelo, no EV ni stake.",
@@ -10,505 +10,6 @@
   "chain_prev": "93d2693acc629860fbe8372b5ec6ea33d19da10000e182c6ecb74081c1c7e1b6"
  },
  "picks": [
-  {
-   "date": "2026-12-03",
-   "kickoff": "2026-12-03T20:00Z",
-   "kickoff_local": "21:00",
-   "dia": "hoy",
-   "league": "Premier League",
-   "league_slug": "eng.1",
-   "event_id": "401878749",
-   "home": "Tottenham Hotspur",
-   "away": "Fulham",
-   "home_id": "367",
-   "away_id": "370",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-   "home_color": "ffffff",
-   "away_color": "ffffff",
-   "status": "PICK",
-   "market": "1",
-   "selection_label": "Gana LOCAL",
-   "prob": 0.392,
-   "edge_vs_league": -0.008,
-   "recomendado": false,
-   "nivel": "baja",
-   "detail": "lectura sin ventaja: la probabilidad no llega al 60 % que exigimos para sostenerla",
-   "mejor_candidato_label": null,
-   "probs": {
-    "xg_home": 1.18,
-    "xg_away": 0.93,
-    "p_home": 0.392,
-    "p_draw": 0.3066,
-    "p_away": 0.3014,
-    "p_over": 0.3518,
-    "p_under": 0.6482,
-    "p_btts_yes": 0.4185,
-    "p_btts_no": 0.5815,
-    "score": "1-0"
-   },
-   "base_league": {
-    "p_home": 0.4,
-    "p_draw": 0.28,
-    "p_away": 0.32,
-    "p_over": 0.52,
-    "p_under": 0.48,
-    "p_btts_yes": 0.52,
-    "p_btts_no": 0.48
-   },
-   "odds_at_publish": null,
-   "stake_units": null,
-   "settle": {
-    "result": "PENDING",
-    "final_score": null,
-    "odds_close": null,
-    "clv": null
-   },
-   "alineacion": null,
-   "once": {
-    "home": {
-     "formacion": "4-2-3-1",
-     "partidos_base": 8,
-     "jugadores": [
-      {
-       "id": "324393",
-       "nombre": "Antonín Kinsky",
-       "corto": "A. Kinsky",
-       "dorsal": "31",
-       "posicion": "G",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "282583",
-       "nombre": "Jan Paul van Hecke",
-       "corto": "J. van Hecke",
-       "dorsal": "6",
-       "posicion": "CD-R",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "104943",
-       "nombre": "Andy Robertson",
-       "corto": "A. Robertson",
-       "dorsal": "3",
-       "posicion": "LB",
-       "p_titular": 0.8235,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "296512",
-       "nombre": "Micky van de Ven",
-       "corto": "M. van de Ven",
-       "dorsal": "37",
-       "posicion": "CD-L",
-       "p_titular": 0.7842,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "261047",
-       "nombre": "Sandro Tonali",
-       "corto": "S. Tonali",
-       "dorsal": "16",
-       "posicion": "LM",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "346820",
-       "nombre": "Mateus Fernandes",
-       "corto": "M. Fernandes",
-       "dorsal": "18",
-       "posicion": "RM",
-       "p_titular": 0.5169,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "194450",
-       "nombre": "James Maddison",
-       "corto": "J. Maddison",
-       "dorsal": "10",
-       "posicion": "AM",
-       "p_titular": 0.4742,
-       "titularidades": 2,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "303745",
-       "nombre": "Omar Marmoush",
-       "corto": "O. Marmoush",
-       "dorsal": "22",
-       "posicion": "F",
-       "p_titular": 0.7842,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "304470",
-       "nombre": "Sávio",
-       "corto": "Sávio",
-       "dorsal": "17",
-       "posicion": "AM-L",
-       "p_titular": 0.8558,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "328050",
-       "nombre": "Archie Gray",
-       "corto": "A. Gray",
-       "dorsal": "14",
-       "posicion": "RB",
-       "p_titular": 0.7389,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "156799",
-       "nombre": "Richarlison",
-       "corto": "Richarlison",
-       "dorsal": "9",
-       "posicion": "F",
-       "p_titular": 0.625,
-       "titularidades": 1,
-       "partidos": 8,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "215772",
-       "nombre": "Rodrigo Bentancur",
-       "corto": "R. Bentancur",
-       "dorsal": "30",
-       "posicion": "",
-       "p_titular": 0.6164,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "266599",
-       "nombre": "Mohammed Kudus",
-       "corto": "M. Kudus",
-       "dorsal": "20",
-       "posicion": "AM-R",
-       "p_titular": 0.5629,
-       "titularidades": 3,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "268533",
-       "nombre": "Pedro Porro",
-       "corto": "P. Porro",
-       "dorsal": "23",
-       "posicion": "",
-       "p_titular": 0.5579,
-       "titularidades": 3,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "194115",
-       "nombre": "Dominic Solanke",
-       "corto": "D. Solanke",
-       "dorsal": "19",
-       "posicion": "",
-       "p_titular": 0.5506,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "325042",
-       "nombre": "Mathys Tel",
-       "corto": "M. Tel",
-       "dorsal": "11",
-       "posicion": "AM-L",
-       "p_titular": 0.503,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "365332",
-       "nombre": "Mikey Moore",
-       "corto": "M. Moore",
-       "dorsal": "47",
-       "posicion": "",
-       "p_titular": 0.4808,
-       "titularidades": 1,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "290076",
-       "nombre": "Destiny Udogie",
-       "corto": "D. Udogie",
-       "dorsal": "13",
-       "posicion": "LB",
-       "p_titular": 0.4787,
-       "titularidades": 2,
-       "partidos": 8,
-       "suplente": true
-      }
-     ]
-    },
-    "away": {
-     "formacion": "4-2-3-1",
-     "partidos_base": 8,
-     "jugadores": [
-      {
-       "id": "153765",
-       "nombre": "Bernd Leno",
-       "corto": "B. Leno",
-       "dorsal": "1",
-       "posicion": "G",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "263110",
-       "nombre": "Calvin Bassey",
-       "corto": "C. Bassey",
-       "dorsal": "3",
-       "posicion": "CD-L",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "222396",
-       "nombre": "Antonee Robinson",
-       "corto": "A. Robinson",
-       "dorsal": "33",
-       "posicion": "LB",
-       "p_titular": 0.9087,
-       "titularidades": 7,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "313230",
-       "nombre": "David Affengruber",
-       "corto": "D. Affengruber",
-       "dorsal": "22",
-       "posicion": "CD-R",
-       "p_titular": 0.8249,
-       "titularidades": 5,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "409541",
-       "nombre": "Josh King",
-       "corto": "J. King",
-       "dorsal": "24",
-       "posicion": "AM",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "324164",
-       "nombre": "Shea Charles",
-       "corto": "S. Charles",
-       "dorsal": "19",
-       "posicion": "RM",
-       "p_titular": 0.8028,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "336460",
-       "nombre": "Hugo Larsson",
-       "corto": "H. Larsson",
-       "dorsal": "15",
-       "posicion": "LM",
-       "p_titular": 0.3519,
-       "titularidades": 1,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "87297",
-       "nombre": "Gonzalo García",
-       "corto": "G. García",
-       "dorsal": "7",
-       "posicion": "F",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "175063",
-       "nombre": "Alex Iwobi",
-       "corto": "A. Iwobi",
-       "dorsal": "17",
-       "posicion": "AM-L",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "307111",
-       "nombre": "Oscar Bobb",
-       "corto": "O. Bobb",
-       "dorsal": "14",
-       "posicion": "AM-R",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "197163",
-       "nombre": "Timothy Castagne",
-       "corto": "T. Castagne",
-       "dorsal": "21",
-       "posicion": "RB",
-       "p_titular": 0.7957,
-       "titularidades": 7,
-       "partidos": 8,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "218998",
-       "nombre": "Sander Berge",
-       "corto": "S. Berge",
-       "dorsal": "16",
-       "posicion": "",
-       "p_titular": 0.6679,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "252031",
-       "nombre": "Jorge Cuenca",
-       "corto": "J. Cuenca",
-       "dorsal": "4",
-       "posicion": "",
-       "p_titular": 0.4808,
-       "titularidades": 1,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "365345",
-       "nombre": "Luc de Fougerolles",
-       "corto": "L. de Fougerolles",
-       "dorsal": "44",
-       "posicion": "",
-       "p_titular": 0.375,
-       "titularidades": 0,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "392697",
-       "nombre": "Macauley Zepa",
-       "corto": "M. Zepa",
-       "dorsal": "35",
-       "posicion": "",
-       "p_titular": 0.3571,
-       "titularidades": 0,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "193246",
-       "nombre": "Harrison Reed",
-       "corto": "H. Reed",
-       "dorsal": "6",
-       "posicion": "",
-       "p_titular": 0.2885,
-       "titularidades": 0,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "241328",
-       "nombre": "Ryan Sessegnon",
-       "corto": "R. Sessegnon",
-       "dorsal": "30",
-       "posicion": "",
-       "p_titular": 0.2785,
-       "titularidades": 1,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "12172",
-       "nombre": "César Palacios",
-       "corto": "C. Palacios",
-       "dorsal": "8",
-       "posicion": "",
-       "p_titular": 0.2718,
-       "titularidades": 3,
-       "partidos": 8,
-       "suplente": true
-      }
-     ]
-    }
-   },
-   "bajas": null,
-   "bajas_fuente": "sin-fuente",
-   "razon_titular": "Lo más probable: gana Tottenham Hotspur, 39 %.",
-   "razon": [
-    "Forma: Tottenham Hotspur llega con E D E V V en sus últimos 5 (8 goles a favor, 10 en contra en 8 partidos); Fulham con E E D V V.",
-    "En casa Tottenham Hotspur promedia 1,25 goles a favor y 1,50 en contra en 4 partidos.",
-    "Fuera Fulham promedia 0,50 a favor y 0,75 en contra en 4 partidos.",
-    "El modelo da 39 % a que gane el local; la media de Premier League en ese mercado es 40 %: se aparta -1 pp de la media (referencia, no es una ventaja real).",
-    "El modelo estima xG 1,18 - 0,93 y da como marcador más probable 1-0.",
-    "Lectura SIN ventaja: 39 % no llega al 60 % que exigimos. Publicamos el pronóstico porque leer el partido es útil, pero no lo sostendríamos con dinero."
-   ],
-   "forma_home": [
-    "E",
-    "D",
-    "E",
-    "V",
-    "V"
-   ],
-   "forma_away": [
-    "E",
-    "E",
-    "D",
-    "V",
-    "V"
-   ],
-   "model": "dc-poisson-v0.2",
-   "source": "espn-temporary",
-   "prev_hash": "93d2693acc629860fbe8372b5ec6ea33d19da10000e182c6ecb74081c1c7e1b6",
-   "pick_hash": "12473863707faf0ef1b8b4c51aa9cedacb2b9e2bef7eded3bb28ce5cab4f3165"
-  },
   {
    "date": "2026-12-03",
    "kickoff": "2026-12-04T17:00Z",
@@ -1005,8 +506,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "12473863707faf0ef1b8b4c51aa9cedacb2b9e2bef7eded3bb28ce5cab4f3165",
-   "pick_hash": "71c7b8274c02490619d0649113e0697fd3154e414943ba9fae8de09eb380cbe9"
+   "prev_hash": "93d2693acc629860fbe8372b5ec6ea33d19da10000e182c6ecb74081c1c7e1b6",
+   "pick_hash": "e99e62dd8360e463f5d33dc97443c08bf6b1ffa3acf62de487a06f81f81547ee"
   },
   {
    "date": "2026-12-03",
@@ -1504,8 +1005,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "71c7b8274c02490619d0649113e0697fd3154e414943ba9fae8de09eb380cbe9",
-   "pick_hash": "40d6d519445a20ee449b949145a5f643f1c4e87415a605a00ceb9f7bcbd9bcd9"
+   "prev_hash": "e99e62dd8360e463f5d33dc97443c08bf6b1ffa3acf62de487a06f81f81547ee",
+   "pick_hash": "1ed57b9d22d68d65b3acdf31d192e10db33917c0c49919ee44425cef53641c58"
   },
   {
    "date": "2026-12-03",
@@ -2003,8 +1504,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "40d6d519445a20ee449b949145a5f643f1c4e87415a605a00ceb9f7bcbd9bcd9",
-   "pick_hash": "346102b852b9cb98344630e54e1ab322e0c20b08e5e96d19b8a993a75befafc8"
+   "prev_hash": "1ed57b9d22d68d65b3acdf31d192e10db33917c0c49919ee44425cef53641c58",
+   "pick_hash": "ab2599b6e1630ba092573fae9010287e4e41f9958ce685f7aea0878b598ca260"
   },
   {
    "date": "2026-12-03",
@@ -2502,8 +2003,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "346102b852b9cb98344630e54e1ab322e0c20b08e5e96d19b8a993a75befafc8",
-   "pick_hash": "d02f574a215f357c7ef27458df526fa46084eecf0742655a0ec2c96059914682"
+   "prev_hash": "ab2599b6e1630ba092573fae9010287e4e41f9958ce685f7aea0878b598ca260",
+   "pick_hash": "a4930573c596ee56f8d161ce1b4d7ec22be733d2f7c78c6a81e413948cec2506"
   },
   {
    "date": "2026-12-03",
@@ -3001,8 +2502,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "d02f574a215f357c7ef27458df526fa46084eecf0742655a0ec2c96059914682",
-   "pick_hash": "446b47cbe34ff1e109acdb225b046ea606bfbb71dbeaef554c2989e4f08415e6"
+   "prev_hash": "a4930573c596ee56f8d161ce1b4d7ec22be733d2f7c78c6a81e413948cec2506",
+   "pick_hash": "a6752a4bef2b0f9c587a0cef19c9e2818ed5e5942bb6a97996ac97f489ae7632"
   },
   {
    "date": "2026-12-03",
@@ -3500,8 +3001,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "446b47cbe34ff1e109acdb225b046ea606bfbb71dbeaef554c2989e4f08415e6",
-   "pick_hash": "5b5593d5a60827004cdf1e4b80f83a2ca3d2ad620ec789c438428790830b06de"
+   "prev_hash": "a6752a4bef2b0f9c587a0cef19c9e2818ed5e5942bb6a97996ac97f489ae7632",
+   "pick_hash": "c2b8747862eeb5a4a4f2a605e5f467fb4393ce25660b5928b89fd9752cc5cc77"
   },
   {
    "date": "2026-12-03",
@@ -3999,8 +3500,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "5b5593d5a60827004cdf1e4b80f83a2ca3d2ad620ec789c438428790830b06de",
-   "pick_hash": "bf4c245ddc1a502da79f1090b3c0cb3db81c97a3dde53122f8c742e1a3059045"
+   "prev_hash": "c2b8747862eeb5a4a4f2a605e5f467fb4393ce25660b5928b89fd9752cc5cc77",
+   "pick_hash": "215f092db6cd5393cc9745ed214fcefe84fadede86415e9215e5dba8b17cffa1"
   },
   {
    "date": "2026-12-03",
@@ -4498,8 +3999,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "bf4c245ddc1a502da79f1090b3c0cb3db81c97a3dde53122f8c742e1a3059045",
-   "pick_hash": "274c38fd0fd67f72ed932d37f3acfae25851f1250fd0b6047d8e08b8c34ea28e"
+   "prev_hash": "215f092db6cd5393cc9745ed214fcefe84fadede86415e9215e5dba8b17cffa1",
+   "pick_hash": "999a05e3df881f8bc48992324058343107f461bc5e4d89bee08c101df797c202"
   },
   {
    "date": "2026-12-03",
@@ -4997,8 +4498,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "274c38fd0fd67f72ed932d37f3acfae25851f1250fd0b6047d8e08b8c34ea28e",
-   "pick_hash": "67f6b490ed3c631aa57556c818a0838d3d7958b978ae71d13fb6db7479ed24b2"
+   "prev_hash": "999a05e3df881f8bc48992324058343107f461bc5e4d89bee08c101df797c202",
+   "pick_hash": "f0925e2f93ab1aa858239b6d71db03cac7a45792074cc60e12a12d210e343e14"
   },
   {
    "date": "2026-12-03",
@@ -5496,8 +4997,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "67f6b490ed3c631aa57556c818a0838d3d7958b978ae71d13fb6db7479ed24b2",
-   "pick_hash": "426475349c6abc8e17161b5d7597f8e752cd28636c7bb3d8facc1326fe783f4e"
+   "prev_hash": "f0925e2f93ab1aa858239b6d71db03cac7a45792074cc60e12a12d210e343e14",
+   "pick_hash": "3fa7f362e5291ed472d2a3eec68e1d0a3a5d437c404dd5ef858e6f65d5dd43e7"
   },
   {
    "date": "2026-12-03",
@@ -5995,8 +5496,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "426475349c6abc8e17161b5d7597f8e752cd28636c7bb3d8facc1326fe783f4e",
-   "pick_hash": "39302c406c2f594818b9f5abd47aa56be8e8e9de83b35a293a074326e44c6d23"
+   "prev_hash": "3fa7f362e5291ed472d2a3eec68e1d0a3a5d437c404dd5ef858e6f65d5dd43e7",
+   "pick_hash": "912d4b6855fe2a3eba0143735616c7c6abda38c6d208ea852845c23fcf9b2b14"
   },
   {
    "date": "2026-12-03",
@@ -6494,8 +5995,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "39302c406c2f594818b9f5abd47aa56be8e8e9de83b35a293a074326e44c6d23",
-   "pick_hash": "4dddb02b5cd898d5aa2eb3741a94ab627f11de872eb6dd091b4147cea429af58"
+   "prev_hash": "912d4b6855fe2a3eba0143735616c7c6abda38c6d208ea852845c23fcf9b2b14",
+   "pick_hash": "b67fc940b94122597f97afecbaf08fe8f595f8428ee5d16bc1e689046b7adfda"
   },
   {
    "date": "2026-12-03",
@@ -6993,8 +6494,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "4dddb02b5cd898d5aa2eb3741a94ab627f11de872eb6dd091b4147cea429af58",
-   "pick_hash": "aed799ea08f3bffdb19f04978413fa7e7ac96c3421a9227342d69ac5c2a4af1d"
+   "prev_hash": "b67fc940b94122597f97afecbaf08fe8f595f8428ee5d16bc1e689046b7adfda",
+   "pick_hash": "7c9217821b53cbaf02b7fdd969bcc607075a835ce07dd5d94de60360aec1a2a4"
   },
   {
    "date": "2026-12-03",
@@ -7492,8 +6993,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "aed799ea08f3bffdb19f04978413fa7e7ac96c3421a9227342d69ac5c2a4af1d",
-   "pick_hash": "d3894fe181ff14d704e63b5a205dd456d9deec7f25eabb7f853714fec029e240"
+   "prev_hash": "7c9217821b53cbaf02b7fdd969bcc607075a835ce07dd5d94de60360aec1a2a4",
+   "pick_hash": "03a120c8b56d1f01903706cd4aaa9af24e2c6d80bf8c138b45ac2aa1368810c0"
   },
   {
    "date": "2026-12-03",
@@ -7991,8 +7492,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "d3894fe181ff14d704e63b5a205dd456d9deec7f25eabb7f853714fec029e240",
-   "pick_hash": "404f9c1ae9f065b09a145989e347c0aee83a61a7b5fe05b9afbaaafca3722d22"
+   "prev_hash": "03a120c8b56d1f01903706cd4aaa9af24e2c6d80bf8c138b45ac2aa1368810c0",
+   "pick_hash": "e8c99e202c6f4d3c5d962e0ed5ea6b09e4bf4bc49314836b878efdf64c876c2e"
   },
   {
    "date": "2026-12-03",
@@ -8490,8 +7991,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "404f9c1ae9f065b09a145989e347c0aee83a61a7b5fe05b9afbaaafca3722d22",
-   "pick_hash": "f2de185d3e76590fb137f85c501b5c7e864d1cb2c2eb58715fdfaaa272b96a62"
+   "prev_hash": "e8c99e202c6f4d3c5d962e0ed5ea6b09e4bf4bc49314836b878efdf64c876c2e",
+   "pick_hash": "a03cc9091701b2396d2982b102f7fac7249607ce58528536e0fb0d8e3a71e225"
   },
   {
    "date": "2026-12-03",
@@ -8989,8 +8490,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "f2de185d3e76590fb137f85c501b5c7e864d1cb2c2eb58715fdfaaa272b96a62",
-   "pick_hash": "21903d1bfd66ab08df4f5dc5f9173e7efefca1f23d617bbbda4fb4c8bd641e74"
+   "prev_hash": "a03cc9091701b2396d2982b102f7fac7249607ce58528536e0fb0d8e3a71e225",
+   "pick_hash": "ef9c09a02cb21f0b03f6c98eb0659ee68872442f1ef1a8e5aff3220be3874783"
   },
   {
    "date": "2026-12-03",
@@ -9488,8 +8989,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "21903d1bfd66ab08df4f5dc5f9173e7efefca1f23d617bbbda4fb4c8bd641e74",
-   "pick_hash": "2e76de5e65529d109e14ec7d8434dce8562e9edc766a02aa9c4ce8cc9dab4084"
+   "prev_hash": "ef9c09a02cb21f0b03f6c98eb0659ee68872442f1ef1a8e5aff3220be3874783",
+   "pick_hash": "0daadb8f2df819b4101cde8418c3e093172ad9e334bf2867b40811b9f96ff05b"
   },
   {
    "date": "2026-12-03",
@@ -9987,8 +9488,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "2e76de5e65529d109e14ec7d8434dce8562e9edc766a02aa9c4ce8cc9dab4084",
-   "pick_hash": "34e96b5749cfd68c827108dc61eba6764c9824818bcfeecc42ce97a07f6aa0ce"
+   "prev_hash": "0daadb8f2df819b4101cde8418c3e093172ad9e334bf2867b40811b9f96ff05b",
+   "pick_hash": "4e40e8ecb2e8f7425b37135c6db477fe8dd980f7de71e7c0fd7d947f5dd4fb07"
   },
   {
    "date": "2026-12-03",
@@ -10486,8 +9987,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "34e96b5749cfd68c827108dc61eba6764c9824818bcfeecc42ce97a07f6aa0ce",
-   "pick_hash": "c94f8e0c62ebf730827c288da1c3aa8787d22dfcbc36d6163518b20ba0004bdf"
+   "prev_hash": "4e40e8ecb2e8f7425b37135c6db477fe8dd980f7de71e7c0fd7d947f5dd4fb07",
+   "pick_hash": "3c9213b086f8a26d7e48d07ed6053ec7e334359d9be382edf93e6cd46af6e6f3"
   },
   {
    "date": "2026-12-03",
@@ -10985,8 +10486,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "c94f8e0c62ebf730827c288da1c3aa8787d22dfcbc36d6163518b20ba0004bdf",
-   "pick_hash": "3d965874fa56c6d7c1145b6328a3208f5fae44b4201e5a1190f43ef5ece5def0"
+   "prev_hash": "3c9213b086f8a26d7e48d07ed6053ec7e334359d9be382edf93e6cd46af6e6f3",
+   "pick_hash": "3d119626bc403994d33933447886cd118abba88543cf52f0fe62be945104477f"
   },
   {
    "date": "2026-12-03",
@@ -11484,8 +10985,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "3d965874fa56c6d7c1145b6328a3208f5fae44b4201e5a1190f43ef5ece5def0",
-   "pick_hash": "751ae62c959c7cc3b004f51ff215bda9ac19dd9e63ac4badbd4c3f0f9d6992c5"
+   "prev_hash": "3d119626bc403994d33933447886cd118abba88543cf52f0fe62be945104477f",
+   "pick_hash": "0f3ab022dd903d191072245c52b0a56921e99e36f4c1439f7b68e0a0ef3f8d42"
   },
   {
    "date": "2026-12-03",
@@ -11983,8 +11484,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "751ae62c959c7cc3b004f51ff215bda9ac19dd9e63ac4badbd4c3f0f9d6992c5",
-   "pick_hash": "b67dab7ca72141534070e39f4765706b18986114594417a0a4e433b5454e83df"
+   "prev_hash": "0f3ab022dd903d191072245c52b0a56921e99e36f4c1439f7b68e0a0ef3f8d42",
+   "pick_hash": "84b703f07b5b13198e5e1a2732c8424ab62ae99f048fdf5861f6df29194b6eb6"
   },
   {
    "date": "2026-12-03",
@@ -12482,8 +11983,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "b67dab7ca72141534070e39f4765706b18986114594417a0a4e433b5454e83df",
-   "pick_hash": "36c921a4ee64cb0ec060fedd485e7980ca5cad0c9afe00f206bb1aa484156493"
+   "prev_hash": "84b703f07b5b13198e5e1a2732c8424ab62ae99f048fdf5861f6df29194b6eb6",
+   "pick_hash": "40c6b8c833d6668f609587bc8875d1297149994100b74685e05ff6ba0b77ed82"
   },
   {
    "date": "2026-12-03",
@@ -12981,8 +12482,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "36c921a4ee64cb0ec060fedd485e7980ca5cad0c9afe00f206bb1aa484156493",
-   "pick_hash": "beb84a239c6210489ae36df1dc784fd105cca4554d499563d3657d07c8860c55"
+   "prev_hash": "40c6b8c833d6668f609587bc8875d1297149994100b74685e05ff6ba0b77ed82",
+   "pick_hash": "8f5d24ded995769353ea9c3d275507469a15d5a630c2b66f04453829f160e7c5"
   },
   {
    "date": "2026-12-03",
@@ -13480,8 +12981,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "beb84a239c6210489ae36df1dc784fd105cca4554d499563d3657d07c8860c55",
-   "pick_hash": "1ad586b736a2d3771053495ee661a18893201917cad1d6166a816649be7256f0"
+   "prev_hash": "8f5d24ded995769353ea9c3d275507469a15d5a630c2b66f04453829f160e7c5",
+   "pick_hash": "de4cf9456d8a4a78a9069387acae58c1fd0449cc2a73496099c717f95e8ccd6d"
   },
   {
    "date": "2026-12-03",
@@ -13979,8 +13480,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "1ad586b736a2d3771053495ee661a18893201917cad1d6166a816649be7256f0",
-   "pick_hash": "9f284c23c560c6d7878d5a6ea8f3ff4a72e555a07c6283ba1db507bc2afb31e4"
+   "prev_hash": "de4cf9456d8a4a78a9069387acae58c1fd0449cc2a73496099c717f95e8ccd6d",
+   "pick_hash": "8e23097319ce0a4833275cc022eb428b9368f858737c6969c80bf7e3ef99cf4e"
   },
   {
    "date": "2026-12-03",
@@ -14478,8 +13979,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "9f284c23c560c6d7878d5a6ea8f3ff4a72e555a07c6283ba1db507bc2afb31e4",
-   "pick_hash": "4c3ea30c796e789d4a39678ecd939d8c046c997db5d165a7b2b4b8222dff41f1"
+   "prev_hash": "8e23097319ce0a4833275cc022eb428b9368f858737c6969c80bf7e3ef99cf4e",
+   "pick_hash": "b76dc43a6416551ec98bf2d3ae23921896e736cdb385f04917f8e629666dc712"
   },
   {
    "date": "2026-12-03",
@@ -14977,8 +14478,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "4c3ea30c796e789d4a39678ecd939d8c046c997db5d165a7b2b4b8222dff41f1",
-   "pick_hash": "bb49721d8dce93530fd21ee1153a4426003936de9d082512c26fc8144b22924a"
+   "prev_hash": "b76dc43a6416551ec98bf2d3ae23921896e736cdb385f04917f8e629666dc712",
+   "pick_hash": "7e09ef696d8df46a96d07b3f331932c8041729af9887b57d662bf2dc6e502709"
   },
   {
    "date": "2026-12-03",
@@ -15476,8 +14977,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "bb49721d8dce93530fd21ee1153a4426003936de9d082512c26fc8144b22924a",
-   "pick_hash": "ce0fb3f5741a4a5492485ccfce0c4a3c45727f5d2067d527200247ff30ed6fad"
+   "prev_hash": "7e09ef696d8df46a96d07b3f331932c8041729af9887b57d662bf2dc6e502709",
+   "pick_hash": "2d19985b9d1481c9537822e10316bba30306cb1d22b070c920d676e5fee580e7"
   },
   {
    "date": "2026-12-03",
@@ -15975,8 +15476,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "ce0fb3f5741a4a5492485ccfce0c4a3c45727f5d2067d527200247ff30ed6fad",
-   "pick_hash": "a84a7c91d06223422dd0a4cc0f43655db940da79c16310a58ada7335569f7f8f"
+   "prev_hash": "2d19985b9d1481c9537822e10316bba30306cb1d22b070c920d676e5fee580e7",
+   "pick_hash": "d07bb0033195f4a657b16a86ea26f1a6b24e5aea7c9521b0781674a849e0dacd"
   },
   {
    "date": "2026-12-03",
@@ -16474,8 +15975,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "a84a7c91d06223422dd0a4cc0f43655db940da79c16310a58ada7335569f7f8f",
-   "pick_hash": "29e3a338e1143a246adebddc23e9c73392b26babd9fcfd23c0f4a7b6d176573b"
+   "prev_hash": "d07bb0033195f4a657b16a86ea26f1a6b24e5aea7c9521b0781674a849e0dacd",
+   "pick_hash": "1d1c7d27fef056e610095ded08ac6e6a25791780dda5845c79fb321b52dfe2ec"
   },
   {
    "date": "2026-12-03",
@@ -16973,8 +16474,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "29e3a338e1143a246adebddc23e9c73392b26babd9fcfd23c0f4a7b6d176573b",
-   "pick_hash": "04b7ac1913f2dd0e91793b5464067875e2f62ef4ed510b68b3fa8d445bb95c3e"
+   "prev_hash": "1d1c7d27fef056e610095ded08ac6e6a25791780dda5845c79fb321b52dfe2ec",
+   "pick_hash": "42f2ecae42ec3735f9e6d567181bd47963b9a827b8dfe029b85657e2ca8f8911"
   },
   {
    "date": "2026-12-03",
@@ -17472,8 +16973,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "04b7ac1913f2dd0e91793b5464067875e2f62ef4ed510b68b3fa8d445bb95c3e",
-   "pick_hash": "c096aecb4f93af552e3546dcb122bc7bda852a89b1291c1f82fa5c26023e7a83"
+   "prev_hash": "42f2ecae42ec3735f9e6d567181bd47963b9a827b8dfe029b85657e2ca8f8911",
+   "pick_hash": "3ca3ad5fd7460f01f9cdb248ae5de47a605dd33eca9526179bbe62ac084e07c8"
   },
   {
    "date": "2026-12-03",
@@ -17971,8 +17472,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "c096aecb4f93af552e3546dcb122bc7bda852a89b1291c1f82fa5c26023e7a83",
-   "pick_hash": "9f07074d8339e113cf438416a95717bd193ae2db79735df634bbca3e7cd44623"
+   "prev_hash": "3ca3ad5fd7460f01f9cdb248ae5de47a605dd33eca9526179bbe62ac084e07c8",
+   "pick_hash": "594a691cc55695315f593af4c5e9083eb7c3382accca3eb4e4031a01d4252c71"
   },
   {
    "date": "2026-12-03",
@@ -18470,8 +17971,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "9f07074d8339e113cf438416a95717bd193ae2db79735df634bbca3e7cd44623",
-   "pick_hash": "511294ade9de74104ca790c8584d7afdec1c1deb19ff95cbc916e0ec6d4d91a1"
+   "prev_hash": "594a691cc55695315f593af4c5e9083eb7c3382accca3eb4e4031a01d4252c71",
+   "pick_hash": "36675c32a529e3bb34ad8c3da4948ba4bcc3b45c929fab6cc0edc964d7efe74d"
   },
   {
    "date": "2026-12-03",
@@ -18969,8 +18470,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "511294ade9de74104ca790c8584d7afdec1c1deb19ff95cbc916e0ec6d4d91a1",
-   "pick_hash": "b8b4df711f5a7c7a1d21f172dae35fab31c815af39d24fac796d795dd26cbbde"
+   "prev_hash": "36675c32a529e3bb34ad8c3da4948ba4bcc3b45c929fab6cc0edc964d7efe74d",
+   "pick_hash": "daca6f226efe7b1627c420b258e7905f94c63636155b122b11e5273aa896af19"
   },
   {
    "date": "2026-12-03",
@@ -19468,8 +18969,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "b8b4df711f5a7c7a1d21f172dae35fab31c815af39d24fac796d795dd26cbbde",
-   "pick_hash": "096fabe272e0c2ef5b5f6aa3c17f73f4258bd526e9f856b8a760bfba74b3ed93"
+   "prev_hash": "daca6f226efe7b1627c420b258e7905f94c63636155b122b11e5273aa896af19",
+   "pick_hash": "00ab0ddfd9414af4e18feebea12902f1ed22dd8a6318c25da2de83a81dde56d6"
   },
   {
    "date": "2026-12-03",
@@ -19967,8 +19468,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "096fabe272e0c2ef5b5f6aa3c17f73f4258bd526e9f856b8a760bfba74b3ed93",
-   "pick_hash": "8662a6459797eb5c9be0918caaf1c4872aa4e73d3ec912c18b3d80dcb57ee3ea"
+   "prev_hash": "00ab0ddfd9414af4e18feebea12902f1ed22dd8a6318c25da2de83a81dde56d6",
+   "pick_hash": "933563527112f35949744c036e6887a4d2fee134a7439899181ab9bea2f9210e"
   },
   {
    "date": "2026-12-03",
@@ -20466,8 +19967,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "8662a6459797eb5c9be0918caaf1c4872aa4e73d3ec912c18b3d80dcb57ee3ea",
-   "pick_hash": "a841352561639106e7665eb08b0647c36a39f35800d5971a0877a0115742eae4"
+   "prev_hash": "933563527112f35949744c036e6887a4d2fee134a7439899181ab9bea2f9210e",
+   "pick_hash": "a7d3cecbc8c1ed6fa793cfbea7a97564484838ab8d89c82e562658281830c783"
   },
   {
    "date": "2026-12-03",
@@ -20965,8 +20466,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "a841352561639106e7665eb08b0647c36a39f35800d5971a0877a0115742eae4",
-   "pick_hash": "a42340c0f11d88f6da56f6bd1ed9a24477f7133424f522b9e98ec0395dcbaf67"
+   "prev_hash": "a7d3cecbc8c1ed6fa793cfbea7a97564484838ab8d89c82e562658281830c783",
+   "pick_hash": "bf61b32c2837e617a47ffb2d48509770e96d70424f0202aa4aea3e94bfed913c"
   },
   {
    "date": "2026-12-03",
@@ -21464,8 +20965,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "a42340c0f11d88f6da56f6bd1ed9a24477f7133424f522b9e98ec0395dcbaf67",
-   "pick_hash": "f5193a70420a5ff4d768fc250df4560d0fb400b86ecca451c900bde585b1556e"
+   "prev_hash": "bf61b32c2837e617a47ffb2d48509770e96d70424f0202aa4aea3e94bfed913c",
+   "pick_hash": "3bdccba8b1b0da5a53358d5552540055d78bc6b8e142e8fea85d1d6220dece80"
   },
   {
    "date": "2026-12-03",
@@ -21963,8 +21464,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "f5193a70420a5ff4d768fc250df4560d0fb400b86ecca451c900bde585b1556e",
-   "pick_hash": "f11138a73ebe3d59474afe215c01f9f92b51e1d8e061b06d53d1f75c5a911272"
+   "prev_hash": "3bdccba8b1b0da5a53358d5552540055d78bc6b8e142e8fea85d1d6220dece80",
+   "pick_hash": "1700d1fdc2b998a1ee1dde6c21fe189b883ee2b06f59e169b1325445a06a431b"
   },
   {
    "date": "2026-12-03",
@@ -22462,8 +21963,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "f11138a73ebe3d59474afe215c01f9f92b51e1d8e061b06d53d1f75c5a911272",
-   "pick_hash": "0ab03aa5546ebcafee67dcbb32fd8fecff4a95968701845b948602944e2c6a8c"
+   "prev_hash": "1700d1fdc2b998a1ee1dde6c21fe189b883ee2b06f59e169b1325445a06a431b",
+   "pick_hash": "bf3f01ac385e0bd3e0b884a7730849ab71370307142725a3951fee253014fee2"
   },
   {
    "date": "2026-12-03",
@@ -22961,8 +22462,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "0ab03aa5546ebcafee67dcbb32fd8fecff4a95968701845b948602944e2c6a8c",
-   "pick_hash": "98bf70d84281b11460d350f2e4ca823190f108faf9fac15e352e97023eba080a"
+   "prev_hash": "bf3f01ac385e0bd3e0b884a7730849ab71370307142725a3951fee253014fee2",
+   "pick_hash": "9b133b2399f719553312e966598f2c71cb9381962974e55f844366029c9f6362"
   },
   {
    "date": "2026-12-03",
@@ -23460,8 +22961,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "98bf70d84281b11460d350f2e4ca823190f108faf9fac15e352e97023eba080a",
-   "pick_hash": "95fd674d25d814b2ca9230da200aa3a70c479110d87c07a3e0c1baac7543be52"
+   "prev_hash": "9b133b2399f719553312e966598f2c71cb9381962974e55f844366029c9f6362",
+   "pick_hash": "0d2e8ba52ba4b1bc4a2765dade9ac228911ee9608e88b673113d408a3bd16d83"
   },
   {
    "date": "2026-12-03",
@@ -23959,8 +23460,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "95fd674d25d814b2ca9230da200aa3a70c479110d87c07a3e0c1baac7543be52",
-   "pick_hash": "bf0b7565dee9f39128e7d0ce83ac7aba4317719e63e8fb35f34253484ea523fd"
+   "prev_hash": "0d2e8ba52ba4b1bc4a2765dade9ac228911ee9608e88b673113d408a3bd16d83",
+   "pick_hash": "0e0ff15a3b8ffee2947ff987aaaa036f2ac4425caebace2966499f1ecccd96b3"
   },
   {
    "date": "2026-12-03",
@@ -24458,8 +23959,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "bf0b7565dee9f39128e7d0ce83ac7aba4317719e63e8fb35f34253484ea523fd",
-   "pick_hash": "3cbd03f462a6f4c57c038153e1b57ed2a792398a6a077435919a878099fe8871"
+   "prev_hash": "0e0ff15a3b8ffee2947ff987aaaa036f2ac4425caebace2966499f1ecccd96b3",
+   "pick_hash": "6cc6a884cee5de457e04013559b41b1e2749e06b71fa30d5bcc3d8d63d665148"
   },
   {
    "date": "2026-12-03",
@@ -24957,8 +24458,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "3cbd03f462a6f4c57c038153e1b57ed2a792398a6a077435919a878099fe8871",
-   "pick_hash": "a72a02f1d609ec256671e2ac0afdea6399402067c31e93ba8666be6d9b3d5dc0"
+   "prev_hash": "6cc6a884cee5de457e04013559b41b1e2749e06b71fa30d5bcc3d8d63d665148",
+   "pick_hash": "e86f56b621948fc814e485f2d379ea6b282562a6d44c7b3e73c48adc409fff7c"
   },
   {
    "date": "2026-12-03",
@@ -25456,8 +24957,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "a72a02f1d609ec256671e2ac0afdea6399402067c31e93ba8666be6d9b3d5dc0",
-   "pick_hash": "165851f8552221f50fbb7a9df583f1f894186c7cfea333458fd284ee462458ca"
+   "prev_hash": "e86f56b621948fc814e485f2d379ea6b282562a6d44c7b3e73c48adc409fff7c",
+   "pick_hash": "c283e805efc25471a741e1212399bb60f685e812cb14b27930ba98c23cb1605e"
   },
   {
    "date": "2026-12-03",
@@ -25955,8 +25456,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "165851f8552221f50fbb7a9df583f1f894186c7cfea333458fd284ee462458ca",
-   "pick_hash": "f0cda0e345a6b2f5ca4fd1eae91af5f733e0a47a8febe4a9de7b73cf61c4d1a3"
+   "prev_hash": "c283e805efc25471a741e1212399bb60f685e812cb14b27930ba98c23cb1605e",
+   "pick_hash": "08b56f82c4c6c4524aec1aceb112881eef60a33f55df835c407ddef947c930f1"
   },
   {
    "date": "2026-12-03",
@@ -26454,8 +25955,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "f0cda0e345a6b2f5ca4fd1eae91af5f733e0a47a8febe4a9de7b73cf61c4d1a3",
-   "pick_hash": "a8d364ac1ca021eeb292cec3141a1b69142988683cd59f1e2175dc073378dd97"
+   "prev_hash": "08b56f82c4c6c4524aec1aceb112881eef60a33f55df835c407ddef947c930f1",
+   "pick_hash": "e036e2c83d1b3fc1c869f7b7c433c655a0fdb449c7be9f6d111097462aa5b456"
   },
   {
    "date": "2026-12-03",
@@ -26953,8 +26454,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "a8d364ac1ca021eeb292cec3141a1b69142988683cd59f1e2175dc073378dd97",
-   "pick_hash": "ec500042773091b4277a93dc7b84ed6dd4a4a65dfa1413077f55e435d683dcb6"
+   "prev_hash": "e036e2c83d1b3fc1c869f7b7c433c655a0fdb449c7be9f6d111097462aa5b456",
+   "pick_hash": "a7af5664b21e1203d8d0066ddcd4346f95a9e1ca1377184484cfd697f9c236d1"
   },
   {
    "date": "2026-12-03",
@@ -27452,8 +26953,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "ec500042773091b4277a93dc7b84ed6dd4a4a65dfa1413077f55e435d683dcb6",
-   "pick_hash": "639bedbc0952da7cb96707cc8fc4b7bac9f610a4ccd20ed95b00c063b0d9efd2"
+   "prev_hash": "a7af5664b21e1203d8d0066ddcd4346f95a9e1ca1377184484cfd697f9c236d1",
+   "pick_hash": "05f851aac326fd88be19f70c593f7dd00637b4a2b6e8902c62414931a77dadd3"
   },
   {
    "date": "2026-12-03",
@@ -27951,8 +27452,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "639bedbc0952da7cb96707cc8fc4b7bac9f610a4ccd20ed95b00c063b0d9efd2",
-   "pick_hash": "3defd1efa2ee87d25a508b62aaa85bdc3c23ed80fad3e2e0aea9ee8f3e4a3fe0"
+   "prev_hash": "05f851aac326fd88be19f70c593f7dd00637b4a2b6e8902c62414931a77dadd3",
+   "pick_hash": "4923addc525d9806fabc3290f7c969b43e9226325f3f138e691ba1d64e5ce271"
   },
   {
    "date": "2026-12-03",
@@ -28450,8 +27951,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "3defd1efa2ee87d25a508b62aaa85bdc3c23ed80fad3e2e0aea9ee8f3e4a3fe0",
-   "pick_hash": "cee3da4f6ef3d90970df3cee8aeb33e2bc2af37fc3ae9d8d8ccc761ef1e00f1f"
+   "prev_hash": "4923addc525d9806fabc3290f7c969b43e9226325f3f138e691ba1d64e5ce271",
+   "pick_hash": "940381a872db766af0810a5f17c2c0f023640531cea98063eb23c372644e9695"
   },
   {
    "date": "2026-12-03",
@@ -28949,8 +28450,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "cee3da4f6ef3d90970df3cee8aeb33e2bc2af37fc3ae9d8d8ccc761ef1e00f1f",
-   "pick_hash": "530c9ff0913b58ae2c5058d3d3f168c89420acf908e19779b4138438f8ba492f"
+   "prev_hash": "940381a872db766af0810a5f17c2c0f023640531cea98063eb23c372644e9695",
+   "pick_hash": "442c2c85c16c439a5b97c5ed0627add826c7f18f97706d266e275539069d2d6a"
   },
   {
    "date": "2026-12-03",
@@ -29448,8 +28949,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "530c9ff0913b58ae2c5058d3d3f168c89420acf908e19779b4138438f8ba492f",
-   "pick_hash": "c3ee478f88482d9bb439f43bbc31df44b7c9c195b4cd7cd94c0ebc941d0c393a"
+   "prev_hash": "442c2c85c16c439a5b97c5ed0627add826c7f18f97706d266e275539069d2d6a",
+   "pick_hash": "3c6ef6c15e58e466838630cbb5f9b4a9f4061f53218827454e75f1a9d94b1bb7"
   },
   {
    "date": "2026-12-03",
@@ -29947,8 +29448,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "c3ee478f88482d9bb439f43bbc31df44b7c9c195b4cd7cd94c0ebc941d0c393a",
-   "pick_hash": "0a89321b8dd475df55fb4e19ee56931396a40355d99f4b6bf08f2cc09b6e1342"
+   "prev_hash": "3c6ef6c15e58e466838630cbb5f9b4a9f4061f53218827454e75f1a9d94b1bb7",
+   "pick_hash": "639ff97162aa1744b15bc82b48b8d01863e5f13ab572be741592b3d53b86314b"
   },
   {
    "date": "2026-12-03",
@@ -30446,8 +29947,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "0a89321b8dd475df55fb4e19ee56931396a40355d99f4b6bf08f2cc09b6e1342",
-   "pick_hash": "4e23a1fe7c087aefc509d06d3faefecf6fb4de5d9f567e527082113eadfb86c3"
+   "prev_hash": "639ff97162aa1744b15bc82b48b8d01863e5f13ab572be741592b3d53b86314b",
+   "pick_hash": "e64b0eed2b951c7d4b7408e5d043c47a0990b41fef5a5b2ad96e0aff0123d07b"
   },
   {
    "date": "2026-12-03",
@@ -30945,8 +30446,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "4e23a1fe7c087aefc509d06d3faefecf6fb4de5d9f567e527082113eadfb86c3",
-   "pick_hash": "9086d8fd86ee39e12eb2530e0aa86081b4b6f6b077441e14a3fdba030bd4d0d9"
+   "prev_hash": "e64b0eed2b951c7d4b7408e5d043c47a0990b41fef5a5b2ad96e0aff0123d07b",
+   "pick_hash": "fb3f4375e40daae4be37f7e85fd0fd6611fa4610ee6f078c83e44ca4fdfe1439"
   },
   {
    "date": "2026-12-03",
@@ -31444,8 +30945,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "9086d8fd86ee39e12eb2530e0aa86081b4b6f6b077441e14a3fdba030bd4d0d9",
-   "pick_hash": "b1d3db5ca853a29be1b470d12044563784e1351010e95c314fe35e99047465ac"
+   "prev_hash": "fb3f4375e40daae4be37f7e85fd0fd6611fa4610ee6f078c83e44ca4fdfe1439",
+   "pick_hash": "4e1806d49cb5edd783eccf98fd3013f8af32743fd8afbc66a3c218c9991a3b92"
   },
   {
    "date": "2026-12-03",
@@ -31943,8 +31444,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "b1d3db5ca853a29be1b470d12044563784e1351010e95c314fe35e99047465ac",
-   "pick_hash": "4ebe0965898e3e7548d82e280f27a529217c82cc90570a58af74428d1b64d4f1"
+   "prev_hash": "4e1806d49cb5edd783eccf98fd3013f8af32743fd8afbc66a3c218c9991a3b92",
+   "pick_hash": "6d42d167d66b71fd113ba10ffc6503abadb97d17f7ed44aa6acb7a6dedc7a0a9"
   },
   {
    "date": "2026-12-03",
@@ -32442,8 +31943,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "4ebe0965898e3e7548d82e280f27a529217c82cc90570a58af74428d1b64d4f1",
-   "pick_hash": "db8a952f4efbd629aaf01389b5f28ac2338b537031d9c64709f27210910bc957"
+   "prev_hash": "6d42d167d66b71fd113ba10ffc6503abadb97d17f7ed44aa6acb7a6dedc7a0a9",
+   "pick_hash": "be0f3f4fd0f051cb5f7d855d197b8c9d2c8890e8a6164e369c56ad7da2fb7fd4"
   },
   {
    "date": "2026-12-03",
@@ -32941,8 +32442,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "db8a952f4efbd629aaf01389b5f28ac2338b537031d9c64709f27210910bc957",
-   "pick_hash": "fe50c0603df7943f8a9e0ef3285f6d1b5169c2ee29e7bfe52893f1f4e8919431"
+   "prev_hash": "be0f3f4fd0f051cb5f7d855d197b8c9d2c8890e8a6164e369c56ad7da2fb7fd4",
+   "pick_hash": "13675fed481c5a76b49d6038ea548c14b5d6500aedd9889f0a2a3ae8b9e29192"
   },
   {
    "date": "2026-12-03",
@@ -33440,8 +32941,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "fe50c0603df7943f8a9e0ef3285f6d1b5169c2ee29e7bfe52893f1f4e8919431",
-   "pick_hash": "52fd3b09f60a3af0001146bb87fc9c86ebefe4515a5e7d1e6b684cd95a1a072a"
+   "prev_hash": "13675fed481c5a76b49d6038ea548c14b5d6500aedd9889f0a2a3ae8b9e29192",
+   "pick_hash": "0acae597e7c40c77987468c625d6a45a26b0e481b307436b2a829b871d1d69d3"
   },
   {
    "date": "2026-12-03",
@@ -33939,8 +33440,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "52fd3b09f60a3af0001146bb87fc9c86ebefe4515a5e7d1e6b684cd95a1a072a",
-   "pick_hash": "d4e8d518e8a92827999f2527351fbaa4d10c232e93623ff16a403189e8f6000a"
+   "prev_hash": "0acae597e7c40c77987468c625d6a45a26b0e481b307436b2a829b871d1d69d3",
+   "pick_hash": "c0a63656c5756a6b755f20a003243d8123e1ce66a736c4ab3ecb7278980636fd"
   },
   {
    "date": "2026-12-03",
@@ -34438,8 +33939,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "d4e8d518e8a92827999f2527351fbaa4d10c232e93623ff16a403189e8f6000a",
-   "pick_hash": "35ff769418e865b59aa1c3ca58c576a4a63297f76f46a270d802ea8a66d03a77"
+   "prev_hash": "c0a63656c5756a6b755f20a003243d8123e1ce66a736c4ab3ecb7278980636fd",
+   "pick_hash": "3eb35ed8ca2740f4c6bc763401c3b08f52f256415293c55dd75f9f1fedba7349"
   },
   {
    "date": "2026-12-03",
@@ -34937,8 +34438,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "35ff769418e865b59aa1c3ca58c576a4a63297f76f46a270d802ea8a66d03a77",
-   "pick_hash": "503e1cd95791ec60a89d81e3f4a406781b2aa817626f6632eea36cd8e27f85a7"
+   "prev_hash": "3eb35ed8ca2740f4c6bc763401c3b08f52f256415293c55dd75f9f1fedba7349",
+   "pick_hash": "e2d9bfd5975687554f0e1a10f4fe52499c1644e692607dec5e630486521245c5"
   },
   {
    "date": "2026-12-03",
@@ -35436,8 +34937,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "503e1cd95791ec60a89d81e3f4a406781b2aa817626f6632eea36cd8e27f85a7",
-   "pick_hash": "784cd174cf9164bad10d14b0ac8ec585af8af7441aa84651bf74ca893d99dc15"
+   "prev_hash": "e2d9bfd5975687554f0e1a10f4fe52499c1644e692607dec5e630486521245c5",
+   "pick_hash": "cfafd84952aa5dbe0960553de50734781164209aa19eab04c05b10f4c00deaa4"
   },
   {
    "date": "2026-12-03",
@@ -35935,8 +35436,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "784cd174cf9164bad10d14b0ac8ec585af8af7441aa84651bf74ca893d99dc15",
-   "pick_hash": "a886b58610ced0e4307c4d5f04a90df1502501c8e8feccd0c43b6c97de664f68"
+   "prev_hash": "cfafd84952aa5dbe0960553de50734781164209aa19eab04c05b10f4c00deaa4",
+   "pick_hash": "e12fd08c7698643a14a527ce24fec54b91a6b2307ce21019688b01d59094d4c6"
   },
   {
    "date": "2026-12-03",
@@ -36434,8 +35935,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "a886b58610ced0e4307c4d5f04a90df1502501c8e8feccd0c43b6c97de664f68",
-   "pick_hash": "e3dedc24ca6766288e6a2a3f5f7705792c0b21c511c33cdb824f3a63c5dcb67f"
+   "prev_hash": "e12fd08c7698643a14a527ce24fec54b91a6b2307ce21019688b01d59094d4c6",
+   "pick_hash": "9564e1d6373c3dfe4745fb79b46e53aa5d7c92a19b8fdfba3bd316c53555a8cc"
   },
   {
    "date": "2026-12-03",
@@ -36933,8 +36434,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "e3dedc24ca6766288e6a2a3f5f7705792c0b21c511c33cdb824f3a63c5dcb67f",
-   "pick_hash": "3d334b107e80e5779a1b94fc52ac9eed32f5907f88530aaf0b5b040ea0de1a8e"
+   "prev_hash": "9564e1d6373c3dfe4745fb79b46e53aa5d7c92a19b8fdfba3bd316c53555a8cc",
+   "pick_hash": "f49d09e3f459145e4e5f28e504ea06c06f39e5e99f58dcae9f05866108b098a1"
   },
   {
    "date": "2026-12-03",
@@ -37432,8 +36933,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "3d334b107e80e5779a1b94fc52ac9eed32f5907f88530aaf0b5b040ea0de1a8e",
-   "pick_hash": "4e7c8db2189a861f0384c2819170a63bc6992fc30475a5b459152f1e757b407a"
+   "prev_hash": "f49d09e3f459145e4e5f28e504ea06c06f39e5e99f58dcae9f05866108b098a1",
+   "pick_hash": "e336a8a70b0218c410d233a13ddbf21f78ea15f40e743de00bebb3bf334ed192"
   },
   {
    "date": "2026-12-03",
@@ -37931,8 +37432,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "4e7c8db2189a861f0384c2819170a63bc6992fc30475a5b459152f1e757b407a",
-   "pick_hash": "45487b66ee133174c7b5d44bbd793c0939b91c229cbd745cf92f8bb966e38249"
+   "prev_hash": "e336a8a70b0218c410d233a13ddbf21f78ea15f40e743de00bebb3bf334ed192",
+   "pick_hash": "e95941700ef1011fdff1831fa374b546621354e4a41eb2fa0b4e733d7375a166"
   },
   {
    "date": "2026-12-03",
@@ -38430,8 +37931,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "45487b66ee133174c7b5d44bbd793c0939b91c229cbd745cf92f8bb966e38249",
-   "pick_hash": "08c95f0f15d42214c027bfe931626d16d43cbd3a91f0b6705876147408ee80bc"
+   "prev_hash": "e95941700ef1011fdff1831fa374b546621354e4a41eb2fa0b4e733d7375a166",
+   "pick_hash": "e100717a07cf10ff8880aef4b78d76a391d41fb88246e3b6a17e6fd8489461e4"
   },
   {
    "date": "2026-12-03",
@@ -38929,8 +38430,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "08c95f0f15d42214c027bfe931626d16d43cbd3a91f0b6705876147408ee80bc",
-   "pick_hash": "6f8be7b841078bcdb6d2d345db7b0537254efe6287a8f3f7c29982ab2b951f9a"
+   "prev_hash": "e100717a07cf10ff8880aef4b78d76a391d41fb88246e3b6a17e6fd8489461e4",
+   "pick_hash": "a7aeeffdf10f163516eedd761dd4e9c16d50892c3e17771e7e584e771a7cd2d0"
   },
   {
    "date": "2026-12-03",
@@ -39428,8 +38929,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "6f8be7b841078bcdb6d2d345db7b0537254efe6287a8f3f7c29982ab2b951f9a",
-   "pick_hash": "7702745e97df21ae4b29a41bec04d310b46587aacd8072564242d66ff7e652fb"
+   "prev_hash": "a7aeeffdf10f163516eedd761dd4e9c16d50892c3e17771e7e584e771a7cd2d0",
+   "pick_hash": "ed8e8ee3f172f231f33e43e75f4b63270110f060f35af7bba3404cde62524e30"
   },
   {
    "date": "2026-12-03",
@@ -39927,8 +39428,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "7702745e97df21ae4b29a41bec04d310b46587aacd8072564242d66ff7e652fb",
-   "pick_hash": "f903ee2b08c77bda6995eba8cf00ff5654c78b980c77427f7c440a5fd0cf172b"
+   "prev_hash": "ed8e8ee3f172f231f33e43e75f4b63270110f060f35af7bba3404cde62524e30",
+   "pick_hash": "6fe1aac3349c66cac44a20f0e0eeaf01741626ac01e67ca77cc03dc1be9b9af7"
   },
   {
    "date": "2026-12-03",
@@ -40426,8 +39927,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "f903ee2b08c77bda6995eba8cf00ff5654c78b980c77427f7c440a5fd0cf172b",
-   "pick_hash": "2eb71483de01508576125423d2ea5dce1bf0fc749dc0be259e53a6d1c7bdcd95"
+   "prev_hash": "6fe1aac3349c66cac44a20f0e0eeaf01741626ac01e67ca77cc03dc1be9b9af7",
+   "pick_hash": "68f7f9c7a4a588f048268191c60ccd5ba2b87b3264625bf0dfa28db90a241208"
   },
   {
    "date": "2026-12-03",
@@ -40925,8 +40426,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "2eb71483de01508576125423d2ea5dce1bf0fc749dc0be259e53a6d1c7bdcd95",
-   "pick_hash": "78e4e81ee15df9bb554fde7384df250d714c9e73e055438303276de98bcfcb74"
+   "prev_hash": "68f7f9c7a4a588f048268191c60ccd5ba2b87b3264625bf0dfa28db90a241208",
+   "pick_hash": "22e5fbbaac6f452c801a1304096366b5c5696e0575560d3d3f4e9da3034fae12"
   },
   {
    "date": "2026-12-03",
@@ -41424,8 +40925,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "78e4e81ee15df9bb554fde7384df250d714c9e73e055438303276de98bcfcb74",
-   "pick_hash": "439ab40d444b688444ae8a2eb650f8278778a1dda7a85a8bd1a2693144c753ad"
+   "prev_hash": "22e5fbbaac6f452c801a1304096366b5c5696e0575560d3d3f4e9da3034fae12",
+   "pick_hash": "3c778559fb00f88ceffc34ea26bfd9ce772d6278e12dc27e3b8b4fcadc388e2b"
   },
   {
    "date": "2026-12-03",
@@ -41923,8 +41424,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "439ab40d444b688444ae8a2eb650f8278778a1dda7a85a8bd1a2693144c753ad",
-   "pick_hash": "47e466ea914a4c9c6b7cca73da8bded6816ca2d3eb9bed5aed438af544da50ae"
+   "prev_hash": "3c778559fb00f88ceffc34ea26bfd9ce772d6278e12dc27e3b8b4fcadc388e2b",
+   "pick_hash": "b99acf480bc7b34998fc91f156b50005b0a36f1ce53b1c72a4fd45f79a713a81"
   },
   {
    "date": "2026-12-03",
@@ -42422,8 +41923,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "47e466ea914a4c9c6b7cca73da8bded6816ca2d3eb9bed5aed438af544da50ae",
-   "pick_hash": "7c34210d201c2a715386d899c0908ac20b5029ac23f85627b62e7b580118a127"
+   "prev_hash": "b99acf480bc7b34998fc91f156b50005b0a36f1ce53b1c72a4fd45f79a713a81",
+   "pick_hash": "4737a7d62e090eb9958eb26d7ab2956ea275cb5db395c09b9cf275105cfcd060"
   },
   {
    "date": "2026-12-03",
@@ -42921,8 +42422,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "7c34210d201c2a715386d899c0908ac20b5029ac23f85627b62e7b580118a127",
-   "pick_hash": "48501b010298210ec51f2f6a54be084dea4d24f05d4be849e8419b3ac13ddaae"
+   "prev_hash": "4737a7d62e090eb9958eb26d7ab2956ea275cb5db395c09b9cf275105cfcd060",
+   "pick_hash": "50a9fccd4bd233aa310e15248fa3cba47b2b43be48ed66ead44217939b97ba24"
   },
   {
    "date": "2026-12-03",
@@ -43420,8 +42921,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "48501b010298210ec51f2f6a54be084dea4d24f05d4be849e8419b3ac13ddaae",
-   "pick_hash": "107ca7e7ec69289ce85680784cf3a9193442e6beac5a5b3e8a64f27d1cda13a9"
+   "prev_hash": "50a9fccd4bd233aa310e15248fa3cba47b2b43be48ed66ead44217939b97ba24",
+   "pick_hash": "e038f97e1cda742fa70230a360bc68d13c9f8ab566c14734b4f88a19fd733604"
   },
   {
    "date": "2026-12-03",
@@ -43919,8 +43420,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "107ca7e7ec69289ce85680784cf3a9193442e6beac5a5b3e8a64f27d1cda13a9",
-   "pick_hash": "f71bfd3500527706fa560f776f2e31d800dea4c560ae5046370ada3240f346d8"
+   "prev_hash": "e038f97e1cda742fa70230a360bc68d13c9f8ab566c14734b4f88a19fd733604",
+   "pick_hash": "2238689451c899cf02acc068c720aa69e74adb6f850831e1c6341b0c64a27e53"
   },
   {
    "date": "2026-12-03",
@@ -44418,8 +43919,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "f71bfd3500527706fa560f776f2e31d800dea4c560ae5046370ada3240f346d8",
-   "pick_hash": "b121eeb609ce39697cdc45baab9ce73618438b7f05dc81245763da8dfad55c59"
+   "prev_hash": "2238689451c899cf02acc068c720aa69e74adb6f850831e1c6341b0c64a27e53",
+   "pick_hash": "c42ffae4e30cc300c18c500b03d9ba2610650c5a867c06b3235af8d5cdb05316"
   },
   {
    "date": "2026-12-03",
@@ -44917,8 +44418,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "b121eeb609ce39697cdc45baab9ce73618438b7f05dc81245763da8dfad55c59",
-   "pick_hash": "2dbc6ef2e9d973fee4b61f032bd0580bbda288e2fa722c5be8667362e28314b9"
+   "prev_hash": "c42ffae4e30cc300c18c500b03d9ba2610650c5a867c06b3235af8d5cdb05316",
+   "pick_hash": "3f57cce8f849807269a740dd5942f581a3371b259c9b03df4d9c58a19763871f"
   },
   {
    "date": "2026-12-03",
@@ -45416,8 +44917,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "2dbc6ef2e9d973fee4b61f032bd0580bbda288e2fa722c5be8667362e28314b9",
-   "pick_hash": "bce383cd1e34cedd458f18fd5559d0e5687375e8cb049f4bf506f3fb5a4127cb"
+   "prev_hash": "3f57cce8f849807269a740dd5942f581a3371b259c9b03df4d9c58a19763871f",
+   "pick_hash": "731abe9de1a5dbd948e46b87e7732afafcf4f6662e83e99ab3e5a3fb6301d492"
   },
   {
    "date": "2026-12-03",
@@ -45915,8 +45416,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "bce383cd1e34cedd458f18fd5559d0e5687375e8cb049f4bf506f3fb5a4127cb",
-   "pick_hash": "827ac475ac1a48cfe5586272dfa73dc61169d549617fc788cbd3161207e6f163"
+   "prev_hash": "731abe9de1a5dbd948e46b87e7732afafcf4f6662e83e99ab3e5a3fb6301d492",
+   "pick_hash": "4d72f773c751883dd49db55876947cb79ae05450e74e55559d22ff539748cf04"
   },
   {
    "date": "2026-12-03",
@@ -46414,8 +45915,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "827ac475ac1a48cfe5586272dfa73dc61169d549617fc788cbd3161207e6f163",
-   "pick_hash": "3ff50a8dc1b1121162f81bfb3a6a80484eab9e8ae4d1ed0ca81fb97776da69be"
+   "prev_hash": "4d72f773c751883dd49db55876947cb79ae05450e74e55559d22ff539748cf04",
+   "pick_hash": "46eb7de34f24cdda2887b7c8365f80893847901a8a30b216b7aed58722b1819c"
   },
   {
    "date": "2026-12-03",
@@ -46913,8 +46414,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "3ff50a8dc1b1121162f81bfb3a6a80484eab9e8ae4d1ed0ca81fb97776da69be",
-   "pick_hash": "f0cf20a53bf8437f21dd73ff07df9b4550289d3f6c7dbeaaeb775f6e9e8e12cc"
+   "prev_hash": "46eb7de34f24cdda2887b7c8365f80893847901a8a30b216b7aed58722b1819c",
+   "pick_hash": "5029694362fbe7c33c306f8ea496a9b87cf11f173c2da9bff382a3cfc679d47d"
   },
   {
    "date": "2026-12-03",
@@ -47412,8 +46913,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "f0cf20a53bf8437f21dd73ff07df9b4550289d3f6c7dbeaaeb775f6e9e8e12cc",
-   "pick_hash": "54ee29aa1064e0f06dfd67644feb3bb27f9ccdc5fce60cace4da52295a4b81da"
+   "prev_hash": "5029694362fbe7c33c306f8ea496a9b87cf11f173c2da9bff382a3cfc679d47d",
+   "pick_hash": "01c2bba5ab84a5bf0c29823608ec5686ee43f04c1fa23690905840a6d13965dd"
   },
   {
    "date": "2026-12-03",
@@ -48297,8 +47798,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "54ee29aa1064e0f06dfd67644feb3bb27f9ccdc5fce60cace4da52295a4b81da",
-   "pick_hash": "dfb2403040ad3cc27af7033a5bae1dd9022c6980561e1f520d2a0b1b742a14b2"
+   "prev_hash": "01c2bba5ab84a5bf0c29823608ec5686ee43f04c1fa23690905840a6d13965dd",
+   "pick_hash": "2ee73e5c26e94a3e6fbb52c5680878f5b41b44222591aa2c772ad953f84488fc"
   },
   {
    "date": "2026-12-03",
@@ -48796,8 +48297,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "dfb2403040ad3cc27af7033a5bae1dd9022c6980561e1f520d2a0b1b742a14b2",
-   "pick_hash": "73c8065f5e5dc431f5c39aa55c4789af066a65fc05f025b990c5e454eb586922"
+   "prev_hash": "2ee73e5c26e94a3e6fbb52c5680878f5b41b44222591aa2c772ad953f84488fc",
+   "pick_hash": "7fa289d22221d18a196452ace7aa2541710a93ece5c86a33bc954961e8cd2ab8"
   },
   {
    "date": "2026-12-03",
@@ -49295,8 +48796,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "73c8065f5e5dc431f5c39aa55c4789af066a65fc05f025b990c5e454eb586922",
-   "pick_hash": "2843582b47225afe380704275af5e364a40a0e8662b77c31dbfcb99274d84fed"
+   "prev_hash": "7fa289d22221d18a196452ace7aa2541710a93ece5c86a33bc954961e8cd2ab8",
+   "pick_hash": "bcedfaf24ebb4a28fb34e96fac5b0d2a346d051534caf03afea73be4c18d3b35"
   },
   {
    "date": "2026-12-03",
@@ -49794,8 +49295,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "2843582b47225afe380704275af5e364a40a0e8662b77c31dbfcb99274d84fed",
-   "pick_hash": "a2b1cecaa975a7d88ab6f3342f30ce329dd33aa66b8065b251148a102787fabf"
+   "prev_hash": "bcedfaf24ebb4a28fb34e96fac5b0d2a346d051534caf03afea73be4c18d3b35",
+   "pick_hash": "5ed2e24909e1115f4c7ce8c06f04274033b27791cc1ee8ab19e2dce0f19ff694"
   },
   {
    "date": "2026-12-03",
@@ -50293,8 +49794,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "a2b1cecaa975a7d88ab6f3342f30ce329dd33aa66b8065b251148a102787fabf",
-   "pick_hash": "739ded1a815689cc829354db9b20d305df96914740006196f973dfb100b48f7e"
+   "prev_hash": "5ed2e24909e1115f4c7ce8c06f04274033b27791cc1ee8ab19e2dce0f19ff694",
+   "pick_hash": "cfd7564f1087426ed143114ee5a275538387de805eada204a3483b75576b6f4a"
   },
   {
    "date": "2026-12-03",
@@ -50792,8 +50293,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "739ded1a815689cc829354db9b20d305df96914740006196f973dfb100b48f7e",
-   "pick_hash": "bbd254e832c8285c270e91d11cfd507fe4b2901ff5d1950a7b2524a01fb79593"
+   "prev_hash": "cfd7564f1087426ed143114ee5a275538387de805eada204a3483b75576b6f4a",
+   "pick_hash": "ff2b30560f5be19284f27a8731f24756a694c8663e110cc00ed6d2c91412e12c"
   },
   {
    "date": "2026-12-03",
@@ -51291,8 +50792,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "bbd254e832c8285c270e91d11cfd507fe4b2901ff5d1950a7b2524a01fb79593",
-   "pick_hash": "97a81333d6fa4bd108877787e5f9ab04f84475962fcc28199e8aab5af7e5ffa3"
+   "prev_hash": "ff2b30560f5be19284f27a8731f24756a694c8663e110cc00ed6d2c91412e12c",
+   "pick_hash": "3dd24cb1e14a052112ab83900b58a03cb0b2c3c83f300d3bfe9a60d1b6633f85"
   },
   {
    "date": "2026-12-03",
@@ -51790,8 +51291,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "97a81333d6fa4bd108877787e5f9ab04f84475962fcc28199e8aab5af7e5ffa3",
-   "pick_hash": "41b6910c24cfbe099d2cebc88308c774af90aba72b7c8702b0f52e4febffcd8d"
+   "prev_hash": "3dd24cb1e14a052112ab83900b58a03cb0b2c3c83f300d3bfe9a60d1b6633f85",
+   "pick_hash": "571d14cc9fb0dd2967ad2ecc6ee2a737d08cc4a0ef9844b23ff00e72e9126398"
   },
   {
    "date": "2026-12-03",
@@ -52289,8 +51790,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "41b6910c24cfbe099d2cebc88308c774af90aba72b7c8702b0f52e4febffcd8d",
-   "pick_hash": "93cf376649a226400378390dabbd0135ba7b17cf8dc0590a6dcba05e10f4a9ef"
+   "prev_hash": "571d14cc9fb0dd2967ad2ecc6ee2a737d08cc4a0ef9844b23ff00e72e9126398",
+   "pick_hash": "dff3725a6979a528d170fe54d81a29850b7bd93b1a9a255a6292987bfe8d3022"
   },
   {
    "date": "2026-12-03",
@@ -52788,8 +52289,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "93cf376649a226400378390dabbd0135ba7b17cf8dc0590a6dcba05e10f4a9ef",
-   "pick_hash": "e48dbc973d579507457eff4780eaa2828bdcc75ec0e4b9d52db8eb64db38f59d"
+   "prev_hash": "dff3725a6979a528d170fe54d81a29850b7bd93b1a9a255a6292987bfe8d3022",
+   "pick_hash": "1b4f9e984554d10928ac72857c481fc6e93432126d0bb22c4699dc90f61792e3"
   },
   {
    "date": "2026-12-03",
@@ -53287,8 +52788,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "e48dbc973d579507457eff4780eaa2828bdcc75ec0e4b9d52db8eb64db38f59d",
-   "pick_hash": "c0e2d914dc419322f724618754210a62bec9e125f743c2a51573b12866f119fb"
+   "prev_hash": "1b4f9e984554d10928ac72857c481fc6e93432126d0bb22c4699dc90f61792e3",
+   "pick_hash": "1c6445cb86d3b19e0757a2dfff0653f57559a88bc0272a1a123ca79ef0113114"
   }
  ]
 }
