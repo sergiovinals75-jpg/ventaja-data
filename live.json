@@ -1,6 +1,73 @@
 {
- "generado": "2026-12-03T07:47:11+00:00",
+ "generado": "2026-12-03T21:00:35+00:00",
  "dia": "2026-12-03",
- "en_juego": 0,
- "partidos": []
+ "en_juego": 1,
+ "partidos": [
+  {
+   "id": "401878749",
+   "liga": "Premier League",
+   "slug": "eng.1",
+   "hora": "20:00",
+   "estado": "EN JUEGO",
+   "minuto": "45'+3'",
+   "en_juego": true,
+   "terminado": false,
+   "local": {
+    "id": "367",
+    "nombre": "Tottenham Hotspur",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "goles": 0
+   },
+   "visit": {
+    "id": "370",
+    "nombre": "Fulham",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "goles": 1
+   },
+   "stats": {
+    "local": {
+     "posesion": 62.8,
+     "tiros": 7,
+     "a_puerta": 0,
+     "faltas": 7,
+     "amarillas": 1,
+     "rojas": 0,
+     "corners": 2,
+     "paradas": 1,
+     "pases": 245
+    },
+    "visit": {
+     "posesion": 37.2,
+     "tiros": 4,
+     "a_puerta": 2,
+     "faltas": 5,
+     "amarillas": 1,
+     "rojas": 0,
+     "corners": 1,
+     "paradas": 0,
+     "pases": 134
+    }
+   },
+   "eventos": [
+    {
+     "minuto": "10'",
+     "tipo": "yellow-card",
+     "texto": "Jan Paul van Hecke (Tottenham Hotspur) is shown the yellow card for a bad foul.",
+     "lado": "local"
+    },
+    {
+     "minuto": "21'",
+     "tipo": "goal",
+     "texto": "Goal! Tottenham Hotspur 0, Fulham 1. Rodrigo Muniz (Fulham) right footed shot from the centre of the box to the centre of the goal. Assisted by Antonee Robinson.",
+     "lado": "visit"
+    },
+    {
+     "minuto": "32'",
+     "tipo": "yellow-card",
+     "texto": "David Affengruber (Fulham) is shown the yellow card for a bad foul.",
+     "lado": "visit"
+    }
+   ]
+  }
+ ]
 }
