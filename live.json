@@ -1,6 +1,97 @@
 {
- "generado": "2026-12-04T05:45:48+00:00",
- "dia": "2026-12-04",
- "en_juego": 0,
- "partidos": []
+ "generado": "2026-12-05T11:55:59+00:00",
+ "dia": "2026-12-05",
+ "en_juego": 1,
+ "partidos": [
+  {
+   "id": "401888232",
+   "liga": "Super Lig",
+   "slug": "tur.1",
+   "hora": "10:30",
+   "estado": "EN JUEGO",
+   "minuto": "69'",
+   "en_juego": true,
+   "terminado": false,
+   "local": {
+    "id": "7648",
+    "nombre": "Konyaspor",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
+    "goles": 1
+   },
+   "visit": {
+    "id": "20070",
+    "nombre": "Gaziantep FK",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
+    "goles": 0
+   },
+   "stats": {
+    "local": {
+     "posesion": 55.3,
+     "tiros": 8,
+     "a_puerta": 1,
+     "faltas": 8,
+     "amarillas": 1,
+     "rojas": 0,
+     "corners": 1,
+     "paradas": 1,
+     "pases": 276
+    },
+    "visit": {
+     "posesion": 44.7,
+     "tiros": 11,
+     "a_puerta": 1,
+     "faltas": 8,
+     "amarillas": 1,
+     "rojas": 0,
+     "corners": 4,
+     "paradas": 0,
+     "pases": 204
+    }
+   },
+   "eventos": [
+    {
+     "minuto": "4'",
+     "tipo": "yellow-card",
+     "texto": "Ahmet Oguz (Konyaspor) Yellow Card at 4'",
+     "lado": "local"
+    },
+    {
+     "minuto": "8'",
+     "tipo": "substitution",
+     "texto": "Karamba Gassama (Gaziantep FK) Substitution at 8'",
+     "lado": "visit"
+    },
+    {
+     "minuto": "18'",
+     "tipo": "yellow-card",
+     "texto": "Deian Sorescu (Gaziantep FK) Yellow Card at 18'",
+     "lado": "visit"
+    },
+    {
+     "minuto": "52'",
+     "tipo": "goal",
+     "texto": "Jackson Muleka (Konyaspor) Goal at 52'",
+     "lado": "local"
+    },
+    {
+     "minuto": "56'",
+     "tipo": "substitution",
+     "texto": "Luis Pérez (Gaziantep FK) Substitution at 56'",
+     "lado": "visit"
+    },
+    {
+     "minuto": "57'",
+     "tipo": "substitution",
+     "texto": "Sontje Hansen (Gaziantep FK) Substitution at 57'",
+     "lado": "visit"
+    },
+    {
+     "minuto": "61'",
+     "tipo": "substitution",
+     "texto": "Arif Bosluk (Konyaspor) Substitution at 61'",
+     "lado": "local"
+    }
+   ]
+  }
+ ]
 }
