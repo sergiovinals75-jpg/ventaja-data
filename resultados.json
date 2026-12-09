@@ -1,32 +1,32 @@
 {
- "actualizado": "2026-12-07T09:37:51+00:00",
+ "actualizado": "2026-12-09T07:17:18+00:00",
  "totales": {
-  "liquidados": 611,
-  "ganados": 324,
-  "perdidos": 287,
-  "acierto": 0.5303,
-  "pendientes": 3970
+  "liquidados": 660,
+  "ganados": 352,
+  "perdidos": 308,
+  "acierto": 0.5333,
+  "pendientes": 4017
  },
  "con_ventaja": {
   "n": 85,
   "acierto": 0.7412
  },
  "sin_ventaja": {
-  "n": 526,
-  "acierto": 0.4962
+  "n": 575,
+  "acierto": 0.5026
  },
  "por_mercado": {
   "1": {
-   "n": 447,
-   "acierto": 0.5638
+   "n": 482,
+   "acierto": 0.5809
   },
   "X": {
    "n": 0,
    "acierto": 0.0
   },
   "2": {
-   "n": 164,
-   "acierto": 0.439
+   "n": 178,
+   "acierto": 0.4045
   },
   "O2.5": {
    "n": 0,
@@ -48,122 +48,122 @@
  "ultimos": [
   {
    "resultado": "WON",
-   "partido": "Konyaspor - Gaziantep FK",
-   "liga": "Super Lig",
-   "dia": "sáb 5",
-   "pick": "Gana LOCAL",
-   "marcador": "2-0",
-   "prob": 0.4459,
-   "recomendado": false
-  },
-  {
-   "resultado": "WON",
-   "partido": "Chelsea - Liverpool",
-   "liga": "Premier League",
-   "dia": "sáb 5",
-   "pick": "Gana LOCAL",
-   "marcador": "3-0",
-   "prob": 0.456,
-   "recomendado": false
-  },
-  {
-   "resultado": "WON",
-   "partido": "Racing Santander - Deportivo",
-   "liga": "LaLiga",
-   "dia": "sáb 5",
-   "pick": "Gana VISITANTE",
-   "marcador": "1-2",
-   "prob": 0.3953,
-   "recomendado": false
-  },
-  {
-   "resultado": "WON",
-   "partido": "Real Sociedad II - Leganés",
+   "partido": "Burgos - Cádiz",
    "liga": "LaLiga Hypermotion",
-   "dia": "sáb 5",
+   "dia": "lun 7",
    "pick": "Gana LOCAL",
-   "marcador": "2-0",
-   "prob": 0.433,
+   "marcador": "4-3",
+   "prob": 0.4557,
    "recomendado": false
   },
   {
    "resultado": "LOST",
-   "partido": "Amed SFK - Alanyaspor",
+   "partido": "Kasimpasa - Goztepe",
    "liga": "Super Lig",
-   "dia": "sáb 5",
+   "dia": "lun 7",
    "pick": "Gana LOCAL",
    "marcador": "1-1",
-   "prob": 0.5775,
+   "prob": 0.5316,
+   "recomendado": false
+  },
+  {
+   "resultado": "WON",
+   "partido": "Córdoba - Las Palmas",
+   "liga": "LaLiga Hypermotion",
+   "dia": "lun 7",
+   "pick": "Gana LOCAL",
+   "marcador": "4-1",
+   "prob": 0.5082,
    "recomendado": false
   },
   {
    "resultado": "LOST",
-   "partido": "Monza - Como",
+   "partido": "Venezia - Sassuolo",
    "liga": "Serie A",
-   "dia": "sáb 5",
+   "dia": "lun 7",
    "pick": "Gana VISITANTE",
-   "marcador": "2-0",
-   "prob": 0.4605,
+   "marcador": "2-1",
+   "prob": 0.4478,
    "recomendado": false
   },
   {
    "resultado": "LOST",
-   "partido": "1. FC Union Berlin - Hamburg SV",
-   "liga": "Bundesliga",
-   "dia": "sáb 5",
-   "pick": "Gana LOCAL",
-   "marcador": "1-2",
-   "prob": 0.4889,
-   "recomendado": false
-  },
-  {
-   "resultado": "WON",
-   "partido": "Bayer Leverkusen - Borussia Mönchengladbach",
-   "liga": "Bundesliga",
-   "dia": "sáb 5",
-   "pick": "Gana LOCAL",
+   "partido": "Fiorentina - Cagliari",
+   "liga": "Serie A",
+   "dia": "lun 7",
+   "pick": "Gana VISITANTE",
    "marcador": "3-1",
-   "prob": 0.7806,
-   "recomendado": true
+   "prob": 0.3919,
+   "recomendado": false
   },
   {
    "resultado": "WON",
-   "partido": "FC Augsburg - FC Cologne",
-   "liga": "Bundesliga",
-   "dia": "sáb 5",
+   "partido": "Sevilla - Málaga",
+   "liga": "LaLiga",
+   "dia": "lun 7",
    "pick": "Gana LOCAL",
-   "marcador": "2-0",
-   "prob": 0.6489,
-   "recomendado": true
+   "marcador": "6-1",
+   "prob": 0.5528,
+   "recomendado": false
+  },
+  {
+   "resultado": "WON",
+   "partido": "Alverca - Moreirense",
+   "liga": "Primeira Liga",
+   "dia": "lun 7",
+   "pick": "Gana LOCAL",
+   "marcador": "4-2",
+   "prob": 0.439,
+   "recomendado": false
+  },
+  {
+   "resultado": "WON",
+   "partido": "Burgos - Cádiz",
+   "liga": "LaLiga Hypermotion",
+   "dia": "hoy",
+   "pick": "Gana LOCAL",
+   "marcador": "4-3",
+   "prob": 0.4557,
+   "recomendado": false
   },
   {
    "resultado": "LOST",
-   "partido": "RB Leipzig - Mainz",
-   "liga": "Bundesliga",
-   "dia": "sáb 5",
-   "pick": "Gana LOCAL",
-   "marcador": "1-3",
-   "prob": 0.6315,
-   "recomendado": true
-  },
-  {
-   "resultado": "LOST",
-   "partido": "SC Freiburg - TSG Hoffenheim",
-   "liga": "Bundesliga",
-   "dia": "sáb 5",
+   "partido": "Kasimpasa - Goztepe",
+   "liga": "Super Lig",
+   "dia": "hoy",
    "pick": "Gana LOCAL",
    "marcador": "1-1",
-   "prob": 0.7345,
-   "recomendado": true
+   "prob": 0.5316,
+   "recomendado": false
   },
   {
    "resultado": "WON",
-   "partido": "AFC Bournemouth - Hull City",
-   "liga": "Premier League",
-   "dia": "sáb 5",
+   "partido": "Córdoba - Las Palmas",
+   "liga": "LaLiga Hypermotion",
+   "dia": "hoy",
+   "pick": "Gana LOCAL",
+   "marcador": "4-1",
+   "prob": 0.5082,
+   "recomendado": false
+  },
+  {
+   "resultado": "LOST",
+   "partido": "Venezia - Sassuolo",
+   "liga": "Serie A",
+   "dia": "hoy",
    "pick": "Gana VISITANTE",
-   "marcador": "0-2",
-   "prob": 0.3606,
+   "marcador": "2-1",
+   "prob": 0.4478,
+   "recomendado": false
+  },
+  {
+   "resultado": "LOST",
+   "partido": "Fiorentina - Cagliari",
+   "liga": "Serie A",
+   "dia": "hoy",
+   "pick": "Gana VISITANTE",
+   "marcador": "3-1",
+   "prob": 0.3919,
    "recomendado": false
   }
  ],
@@ -4932,6 +4932,90 @@
    "recomendado": false,
    "liquidado": "2026-12-07T09:37:50+00:00"
   },
+  "5484b287670ac258f27d5711ade9e6bbba79bf55092348a9ba690d59e7d84b18": {
+   "resultado": "WON",
+   "marcador": "4-3",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Burgos - Cádiz",
+   "liga": "LaLiga Hypermotion",
+   "dia": "lun 7",
+   "prob": 0.4557,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "f2bd8ce4945702dcb90a09e5740fe26665e89575016bb59f3e70cc91a77722c3": {
+   "resultado": "LOST",
+   "marcador": "1-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Kasimpasa - Goztepe",
+   "liga": "Super Lig",
+   "dia": "lun 7",
+   "prob": 0.5316,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "773bfbeefd602cbfdef6d4056caa0e9f6d86162506627086d18835e47023a004": {
+   "resultado": "WON",
+   "marcador": "4-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Córdoba - Las Palmas",
+   "liga": "LaLiga Hypermotion",
+   "dia": "lun 7",
+   "prob": 0.5082,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "c3e11f44fc6f8e5e41f883a4dd7b3bf0dce4651ff6f6bea5410a008e0876d205": {
+   "resultado": "LOST",
+   "marcador": "2-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Venezia - Sassuolo",
+   "liga": "Serie A",
+   "dia": "lun 7",
+   "prob": 0.4478,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "99a10ffc9cd02f4fa6c4a2bdf8303fef157dab3f694edf0249a0fec11b3f2b30": {
+   "resultado": "LOST",
+   "marcador": "3-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Fiorentina - Cagliari",
+   "liga": "Serie A",
+   "dia": "lun 7",
+   "prob": 0.3919,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "674f50e0487f77b0748d361c764f6fd96f733993d89cb0b6f6fd370ad5757d79": {
+   "resultado": "WON",
+   "marcador": "6-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Sevilla - Málaga",
+   "liga": "LaLiga",
+   "dia": "lun 7",
+   "prob": 0.5528,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "92fe7aa97721984707ca75c82e1c17a93f823a3a781c88ce964f79efa8cafe89": {
+   "resultado": "WON",
+   "marcador": "4-2",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Alverca - Moreirense",
+   "liga": "Primeira Liga",
+   "dia": "lun 7",
+   "prob": 0.439,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
   "5693cbb1a2925b6b7870503d6f6100eca58f814772770f975e7dd49c134b3839": {
    "resultado": "WON",
    "marcador": "2-0",
@@ -5447,6 +5531,90 @@
    "prob": 0.4648,
    "recomendado": false,
    "liquidado": "2026-12-07T09:37:50+00:00"
+  },
+  "675ad0825391341c194586fb65c7f0de385afff7e1fee0e7714aa116bee3a1c8": {
+   "resultado": "WON",
+   "marcador": "4-3",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Burgos - Cádiz",
+   "liga": "LaLiga Hypermotion",
+   "dia": "lun 7",
+   "prob": 0.4557,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "85ad3a6d2e73044103ed7f1adaa996007b840c2a329d8ebccd4fe71fc8b8968c": {
+   "resultado": "LOST",
+   "marcador": "1-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Kasimpasa - Goztepe",
+   "liga": "Super Lig",
+   "dia": "lun 7",
+   "prob": 0.5316,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "0d68a40646cdb61cef0608ca7b5152f55066aaf1dbf324a92de3bfb84e4c33bb": {
+   "resultado": "WON",
+   "marcador": "4-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Córdoba - Las Palmas",
+   "liga": "LaLiga Hypermotion",
+   "dia": "lun 7",
+   "prob": 0.5082,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "39b7ec48d14df6a9eacb36480ff8aa2153eb039d58558ba4baa32138ad935801": {
+   "resultado": "LOST",
+   "marcador": "2-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Venezia - Sassuolo",
+   "liga": "Serie A",
+   "dia": "lun 7",
+   "prob": 0.4478,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "a6c3367a6896e7a06b62d2fcae2d8a65a263acc683276e048889ae24607793c4": {
+   "resultado": "LOST",
+   "marcador": "3-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Fiorentina - Cagliari",
+   "liga": "Serie A",
+   "dia": "lun 7",
+   "prob": 0.3919,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "10aaf8c3aa8f7306112e5fd5f978d905487848e3ccfd7a964a3e88b985ef45b4": {
+   "resultado": "WON",
+   "marcador": "6-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Sevilla - Málaga",
+   "liga": "LaLiga",
+   "dia": "lun 7",
+   "prob": 0.5528,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "5e7e4001c72a95e8417242dd861cc7f0aed4b8e554fbc64a930d2109344618c8": {
+   "resultado": "WON",
+   "marcador": "4-2",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Alverca - Moreirense",
+   "liga": "Primeira Liga",
+   "dia": "lun 7",
+   "prob": 0.439,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
   },
   "7e3651a32e19b07ca007c9ed406dafae46c643f6a63857c53148e29fba385eb0": {
    "resultado": "WON",
@@ -5964,6 +6132,90 @@
    "recomendado": false,
    "liquidado": "2026-12-07T09:37:50+00:00"
   },
+  "128ad2f82584874e28ebaf9a18e570ac69289b07441e30caff161f4545b95b7e": {
+   "resultado": "WON",
+   "marcador": "4-3",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Burgos - Cádiz",
+   "liga": "LaLiga Hypermotion",
+   "dia": "lun 7",
+   "prob": 0.4557,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "7cbd218d102f001138b044cf256c543e6022fe29859f41f580a182de2bbadec5": {
+   "resultado": "LOST",
+   "marcador": "1-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Kasimpasa - Goztepe",
+   "liga": "Super Lig",
+   "dia": "lun 7",
+   "prob": 0.5316,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "87b9ef6f6d6dc4d1fd86ec7ac217ece96d757811c2c8a915531f01d0620ff98e": {
+   "resultado": "WON",
+   "marcador": "4-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Córdoba - Las Palmas",
+   "liga": "LaLiga Hypermotion",
+   "dia": "lun 7",
+   "prob": 0.5082,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "b32f4d89c373e6007199f4b9723648f84680cfbc8f0d4e2da472e16138d3032e": {
+   "resultado": "LOST",
+   "marcador": "2-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Venezia - Sassuolo",
+   "liga": "Serie A",
+   "dia": "lun 7",
+   "prob": 0.4478,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "d6511d526b7eb9de1fada02717d6170c5f7323811b051e169c325997db1f9f68": {
+   "resultado": "LOST",
+   "marcador": "3-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Fiorentina - Cagliari",
+   "liga": "Serie A",
+   "dia": "lun 7",
+   "prob": 0.3919,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "af2e3ae19a92fc619816fd5470ee7bc323e42ecb3ad20c1317a9051ba1db49a5": {
+   "resultado": "WON",
+   "marcador": "6-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Sevilla - Málaga",
+   "liga": "LaLiga",
+   "dia": "lun 7",
+   "prob": 0.5528,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "3b262468e58ee99d187ba093f8f82874c88714e06d7312df7242068dfc3daf79": {
+   "resultado": "WON",
+   "marcador": "4-2",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Alverca - Moreirense",
+   "liga": "Primeira Liga",
+   "dia": "lun 7",
+   "prob": 0.439,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
   "999a05e3df881f8bc48992324058343107f461bc5e4d89bee08c101df797c202": {
    "resultado": "WON",
    "marcador": "2-0",
@@ -6479,6 +6731,90 @@
    "prob": 0.4648,
    "recomendado": false,
    "liquidado": "2026-12-07T09:37:51+00:00"
+  },
+  "c42ffae4e30cc300c18c500b03d9ba2610650c5a867c06b3235af8d5cdb05316": {
+   "resultado": "WON",
+   "marcador": "4-3",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Burgos - Cádiz",
+   "liga": "LaLiga Hypermotion",
+   "dia": "lun 7",
+   "prob": 0.4557,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "3f57cce8f849807269a740dd5942f581a3371b259c9b03df4d9c58a19763871f": {
+   "resultado": "LOST",
+   "marcador": "1-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Kasimpasa - Goztepe",
+   "liga": "Super Lig",
+   "dia": "lun 7",
+   "prob": 0.5316,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "731abe9de1a5dbd948e46b87e7732afafcf4f6662e83e99ab3e5a3fb6301d492": {
+   "resultado": "WON",
+   "marcador": "4-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Córdoba - Las Palmas",
+   "liga": "LaLiga Hypermotion",
+   "dia": "lun 7",
+   "prob": 0.5082,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "4d72f773c751883dd49db55876947cb79ae05450e74e55559d22ff539748cf04": {
+   "resultado": "LOST",
+   "marcador": "2-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Venezia - Sassuolo",
+   "liga": "Serie A",
+   "dia": "lun 7",
+   "prob": 0.4478,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "46eb7de34f24cdda2887b7c8365f80893847901a8a30b216b7aed58722b1819c": {
+   "resultado": "LOST",
+   "marcador": "3-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Fiorentina - Cagliari",
+   "liga": "Serie A",
+   "dia": "lun 7",
+   "prob": 0.3919,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "5029694362fbe7c33c306f8ea496a9b87cf11f173c2da9bff382a3cfc679d47d": {
+   "resultado": "WON",
+   "marcador": "6-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Sevilla - Málaga",
+   "liga": "LaLiga",
+   "dia": "lun 7",
+   "prob": 0.5528,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
+  },
+  "01c2bba5ab84a5bf0c29823608ec5686ee43f04c1fa23690905840a6d13965dd": {
+   "resultado": "WON",
+   "marcador": "4-2",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Alverca - Moreirense",
+   "liga": "Primeira Liga",
+   "dia": "lun 7",
+   "prob": 0.439,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:16+00:00"
   },
   "f78e130650b1e833d55ccb3486934a676dc968b1965e8d882a217d1a4613c434": {
    "resultado": "WON",
@@ -6996,6 +7332,90 @@
    "recomendado": false,
    "liquidado": "2026-12-07T09:37:51+00:00"
   },
+  "92c5da6e73ad9f65c773df1312588232b0457fc6b2ec52b43052549d59a476fa": {
+   "resultado": "WON",
+   "marcador": "4-3",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Burgos - Cádiz",
+   "liga": "LaLiga Hypermotion",
+   "dia": "lun 7",
+   "prob": 0.4557,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:17+00:00"
+  },
+  "099e4fa601f38c0fea5773dda29c4a82a15c5f639b9ac71dc2f3f14d19112787": {
+   "resultado": "LOST",
+   "marcador": "1-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Kasimpasa - Goztepe",
+   "liga": "Super Lig",
+   "dia": "lun 7",
+   "prob": 0.5316,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:17+00:00"
+  },
+  "ff523b876da270cb9a5d85c3f7624a1e1ea14a66ad71f808cc43ae78016f6777": {
+   "resultado": "WON",
+   "marcador": "4-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Córdoba - Las Palmas",
+   "liga": "LaLiga Hypermotion",
+   "dia": "lun 7",
+   "prob": 0.5082,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:17+00:00"
+  },
+  "8c9da56461ccbaf1d1df8849f32d44fa8efb1e13a64564688f00426eb7d9b081": {
+   "resultado": "LOST",
+   "marcador": "2-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Venezia - Sassuolo",
+   "liga": "Serie A",
+   "dia": "lun 7",
+   "prob": 0.4478,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:17+00:00"
+  },
+  "d34e5ad7f0c12a7f1f5e04288250c103af465ea94e52193b5eb37c1820b9b707": {
+   "resultado": "LOST",
+   "marcador": "3-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Fiorentina - Cagliari",
+   "liga": "Serie A",
+   "dia": "lun 7",
+   "prob": 0.3919,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:17+00:00"
+  },
+  "b859d69fdd817412239b69fc71a8ccd56516bdec81caf269f61befe643565599": {
+   "resultado": "WON",
+   "marcador": "6-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Sevilla - Málaga",
+   "liga": "LaLiga",
+   "dia": "lun 7",
+   "prob": 0.5528,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:17+00:00"
+  },
+  "c55a138beb827f8ffeffca9bc708afdc8e82ca45ed673be91bce619f01320389": {
+   "resultado": "WON",
+   "marcador": "4-2",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Alverca - Moreirense",
+   "liga": "Primeira Liga",
+   "dia": "lun 7",
+   "prob": 0.439,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:17+00:00"
+  },
   "29e2f5f4fc6c7b2afa7b989359db74ebd5c57d2f66cc19d4fe71c2b2796b361a": {
    "resultado": "WON",
    "marcador": "3-0",
@@ -7499,6 +7919,174 @@
    "prob": 0.4648,
    "recomendado": false,
    "liquidado": "2026-12-07T09:37:51+00:00"
+  },
+  "85d59bf9b537b50b3a202c8f53bf61568d64e5650582ec7be43ca1287a41cf89": {
+   "resultado": "WON",
+   "marcador": "4-3",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Burgos - Cádiz",
+   "liga": "LaLiga Hypermotion",
+   "dia": "lun 7",
+   "prob": 0.4557,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
+  },
+  "5938762f857494a96ef9a135ade7a43b730d6bb96da1f56d7b6a3e9ac9895fd6": {
+   "resultado": "LOST",
+   "marcador": "1-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Kasimpasa - Goztepe",
+   "liga": "Super Lig",
+   "dia": "lun 7",
+   "prob": 0.5316,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
+  },
+  "79a62d04f7f542c52cb4d0100a9eb5abecb899424edf05f02931b0fcd90256a4": {
+   "resultado": "WON",
+   "marcador": "4-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Córdoba - Las Palmas",
+   "liga": "LaLiga Hypermotion",
+   "dia": "lun 7",
+   "prob": 0.5082,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
+  },
+  "27d7c43b7d8a8c22c988bc72ee0f698eb309778b3a6ef640fca806aa7cc74050": {
+   "resultado": "LOST",
+   "marcador": "2-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Venezia - Sassuolo",
+   "liga": "Serie A",
+   "dia": "lun 7",
+   "prob": 0.4478,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
+  },
+  "fc437dc696ab94e89ad36db0fa07c38fb2101094f99edeecf24f8fb61a15636f": {
+   "resultado": "LOST",
+   "marcador": "3-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Fiorentina - Cagliari",
+   "liga": "Serie A",
+   "dia": "lun 7",
+   "prob": 0.3919,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
+  },
+  "08258ee4b66e860b1de116e58578ce2fe14f1a583f94eab3f7b6ad7f6d93cc78": {
+   "resultado": "WON",
+   "marcador": "6-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Sevilla - Málaga",
+   "liga": "LaLiga",
+   "dia": "lun 7",
+   "prob": 0.5528,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
+  },
+  "4b292c3e3a52e4ed7d05855ab3a6769cb2dc5ddfe1f75ac4d7966e83d254702d": {
+   "resultado": "WON",
+   "marcador": "4-2",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Alverca - Moreirense",
+   "liga": "Primeira Liga",
+   "dia": "lun 7",
+   "prob": 0.439,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
+  },
+  "6785c20896638bdcd8675bab1df996ce4b9d2dcc1c35b574f1db89370a77d7be": {
+   "resultado": "WON",
+   "marcador": "4-3",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Burgos - Cádiz",
+   "liga": "LaLiga Hypermotion",
+   "dia": "hoy",
+   "prob": 0.4557,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
+  },
+  "d7665b3395539f63f1346826efe1f67149483648b12248a1a6d09ff821f31ca1": {
+   "resultado": "LOST",
+   "marcador": "1-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Kasimpasa - Goztepe",
+   "liga": "Super Lig",
+   "dia": "hoy",
+   "prob": 0.5316,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
+  },
+  "635b21e4114fa564f07e694a38f026f4487a7da101cdef5c99ede13bb9729fe8": {
+   "resultado": "WON",
+   "marcador": "4-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Córdoba - Las Palmas",
+   "liga": "LaLiga Hypermotion",
+   "dia": "hoy",
+   "prob": 0.5082,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
+  },
+  "41831cdb911df375486019d13a503246ddd791e4ef40518cbdffc4fa9aaa15ac": {
+   "resultado": "LOST",
+   "marcador": "2-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Venezia - Sassuolo",
+   "liga": "Serie A",
+   "dia": "hoy",
+   "prob": 0.4478,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
+  },
+  "508c9dc55f857dad4958ce5a03fc067cb48927086f693b20a90fc35a3c6e20d5": {
+   "resultado": "LOST",
+   "marcador": "3-1",
+   "mercado": "2",
+   "pick": "Gana VISITANTE",
+   "partido": "Fiorentina - Cagliari",
+   "liga": "Serie A",
+   "dia": "hoy",
+   "prob": 0.3919,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
+  },
+  "9464f461595119a1f70afa1846c795bf6614f10d2e33e53433f489d64111a870": {
+   "resultado": "WON",
+   "marcador": "6-1",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Sevilla - Málaga",
+   "liga": "LaLiga",
+   "dia": "hoy",
+   "prob": 0.5528,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
+  },
+  "a10afbaca728bcf0b86635ba09e664456e8421d7a7acd759d2756d95ac0ebce9": {
+   "resultado": "WON",
+   "marcador": "4-2",
+   "mercado": "1",
+   "pick": "Gana LOCAL",
+   "partido": "Alverca - Moreirense",
+   "liga": "Primeira Liga",
+   "dia": "hoy",
+   "prob": 0.439,
+   "recomendado": false,
+   "liquidado": "2026-12-09T07:17:18+00:00"
   }
  }
 }
