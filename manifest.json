@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T07:40:48+00:00",
+ "generado": "2026-12-21T07:34:56+00:00",
  "dia": "2026-12-20",
  "modelo": "dc-poisson-v0.2",
  "ficheros": {
@@ -16,7 +16,7 @@
    "bytes": 56247
   },
   "live.json": {
-   "sha256": "0a3a9f95040f5fbe3cf65d816ee370d7ad340996b56c2a96800aff639e3a86f0",
+   "sha256": "025a99b57736d652c36b424bbdce96d84dee76919ae6dcc8d3cacf3feb039a34",
    "bytes": 99
   },
   "resultados.json": {
