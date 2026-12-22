@@ -287,6 +287,12 @@
    "n_picks": 3,
    "n_no_bet": 24,
    "chain_head": "2a75b739a7aeb6afbd2e5614e288a1865cdbe2b8178eb12c103c7c5d41143078"
+  },
+  {
+   "date": "2026-12-22",
+   "n_picks": 1,
+   "n_no_bet": 28,
+   "chain_head": "08457f3478d7be68c758956689b8b01b5d673c2685ec0e8d66750f8a14db4e6f"
   }
  ]
 }
