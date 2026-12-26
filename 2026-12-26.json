@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-26",
-  "created_at": "2026-12-26T11:55:11+00:00",
+  "created_at": "2026-12-26T19:41:20+00:00",
   "model": "dc-poisson-v0.2",
   "source": "espn-temporary",
   "note": "Sin cuotas: se publica probabilidad del modelo, no EV ni stake.",
@@ -10,3000 +10,6 @@
   "chain_prev": "b8ec2ec437064670a9921904f5de3bfbb16f4dbe707b231c69ac8f8a7b134f3c"
  },
  "picks": [
-  {
-   "date": "2026-12-26",
-   "kickoff": "2026-12-26T12:30Z",
-   "kickoff_local": "13:30",
-   "dia": "hoy",
-   "league": "Premier League",
-   "league_slug": "eng.1",
-   "event_id": "401878737",
-   "home": "Aston Villa",
-   "away": "Leeds United",
-   "home_id": "362",
-   "away_id": "357",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-   "home_color": "660e36",
-   "away_color": "ffffff",
-   "status": "PICK",
-   "market": "2",
-   "selection_label": "Gana VISITANTE",
-   "prob": 0.362,
-   "edge_vs_league": 0.042,
-   "recomendado": false,
-   "nivel": "baja",
-   "detail": "lectura sin ventaja: la probabilidad no llega al 60 % que exigimos para sostenerla",
-   "mejor_candidato_label": null,
-   "probs": {
-    "xg_home": 1.07,
-    "xg_away": 1.14,
-    "p_home": 0.3358,
-    "p_draw": 0.3022,
-    "p_away": 0.362,
-    "p_over": 0.3789,
-    "p_under": 0.6211,
-    "p_btts_yes": 0.4459,
-    "p_btts_no": 0.5541,
-    "score": "1-1"
-   },
-   "base_league": {
-    "p_home": 0.4,
-    "p_draw": 0.28,
-    "p_away": 0.32,
-    "p_over": 0.52,
-    "p_under": 0.48,
-    "p_btts_yes": 0.52,
-    "p_btts_no": 0.48
-   },
-   "odds_at_publish": null,
-   "stake_units": null,
-   "settle": {
-    "result": "PENDING",
-    "final_score": null,
-    "odds_close": null,
-    "clv": null
-   },
-   "alineacion": null,
-   "once": {
-    "home": {
-     "formacion": "4-2-3-1",
-     "partidos_base": 8,
-     "jugadores": [
-      {
-       "id": "265958",
-       "nombre": "Zion Suzuki",
-       "corto": "Z. Suzuki",
-       "dorsal": "1",
-       "posicion": "G",
-       "p_titular": 0.8668,
-       "titularidades": 7,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "204679",
-       "nombre": "Victor Lindelöf",
-       "corto": "V. Lindelöf",
-       "dorsal": "3",
-       "posicion": "CD-R",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "281125",
-       "nombre": "Ian Maatsen",
-       "corto": "I. Maatsen",
-       "dorsal": "22",
-       "posicion": "LB",
-       "p_titular": 0.8707,
-       "titularidades": 5,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "234698",
-       "nombre": "Matty Cash",
-       "corto": "M. Cash",
-       "dorsal": "2",
-       "posicion": "RB",
-       "p_titular": 0.7953,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "250936",
-       "nombre": "Boubacar Kamara",
-       "corto": "B. Kamara",
-       "dorsal": "8",
-       "posicion": "RM",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "301524",
-       "nombre": "João Gomes",
-       "corto": "J. Gomes",
-       "dorsal": "35",
-       "posicion": "LM",
-       "p_titular": 0.8966,
-       "titularidades": 5,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "162843",
-       "nombre": "John McGinn",
-       "corto": "J. McGinn",
-       "dorsal": "7",
-       "posicion": "AM",
-       "p_titular": 0.7691,
-       "titularidades": 7,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "308524",
-       "nombre": "Nicolas Jackson",
-       "corto": "N. Jackson",
-       "dorsal": "11",
-       "posicion": "F",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "386992",
-       "nombre": "Johan Manzambi",
-       "corto": "J. Manzambi",
-       "dorsal": "44",
-       "posicion": "AM-L",
-       "p_titular": 0.7912,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "214375",
-       "nombre": "Emiliano Buendía",
-       "corto": "E. Buendía",
-       "dorsal": "10",
-       "posicion": "",
-       "p_titular": 0.7425,
-       "titularidades": 7,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "250945",
-       "nombre": "Aaron Wan-Bissaka",
-       "corto": "A. Wan-Bissaka",
-       "dorsal": "29",
-       "posicion": "LB",
-       "p_titular": 0.5543,
-       "titularidades": 3,
-       "partidos": 8,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "181312",
-       "nombre": "Tyrone Mings",
-       "corto": "T. Mings",
-       "dorsal": "5",
-       "posicion": "",
-       "p_titular": 0.5364,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "251100",
-       "nombre": "Pau Torres",
-       "corto": "P. Torres",
-       "dorsal": "14",
-       "posicion": "CD-L",
-       "p_titular": 0.5189,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "366248",
-       "nombre": "George Hemmings",
-       "corto": "G. Hemmings",
-       "dorsal": "53",
-       "posicion": "",
-       "p_titular": 0.4975,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "297229",
-       "nombre": "Matteo Ruggeri",
-       "corto": "M. Ruggeri",
-       "dorsal": "13",
-       "posicion": "LB",
-       "p_titular": 0.463,
-       "titularidades": 2,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "382839",
-       "nombre": "Alysson",
-       "corto": "Alysson",
-       "dorsal": "47",
-       "posicion": "AM-R",
-       "p_titular": 0.4573,
-       "titularidades": 2,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "393425",
-       "nombre": "Bradley Burrowes",
-       "corto": "B. Burrowes",
-       "dorsal": "49",
-       "posicion": "",
-       "p_titular": 0.375,
-       "titularidades": 0,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "349075",
-       "nombre": "Triston Rowe",
-       "corto": "T. Rowe",
-       "dorsal": "45",
-       "posicion": "",
-       "p_titular": 0.375,
-       "titularidades": 0,
-       "partidos": 8,
-       "suplente": true
-      }
-     ]
-    },
-    "away": {
-     "formacion": "3-4-2-1",
-     "partidos_base": 7,
-     "jugadores": [
-      {
-       "id": "307118",
-       "nombre": "James Trafford",
-       "corto": "J. Trafford",
-       "dorsal": "1",
-       "posicion": "G",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "318390",
-       "nombre": "Tarik Muharemovic",
-       "corto": "T. Muharemovic",
-       "dorsal": "5",
-       "posicion": "CD-L",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "231863",
-       "nombre": "James Justin",
-       "corto": "J. Justin",
-       "dorsal": "24",
-       "posicion": "CD-R",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "212237",
-       "nombre": "Nico Elvedi",
-       "corto": "N. Elvedi",
-       "dorsal": "30",
-       "posicion": "CD",
-       "p_titular": 0.7692,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "241317",
-       "nombre": "Ethan Ampadu",
-       "corto": "E. Ampadu",
-       "dorsal": "4",
-       "posicion": "CM-R",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "243408",
-       "nombre": "Jayden Bogle",
-       "corto": "J. Bogle",
-       "dorsal": "2",
-       "posicion": "RM",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "250166",
-       "nombre": "Gabriel Gudmundsson",
-       "corto": "G. Gudmundsson",
-       "dorsal": "3",
-       "posicion": "LM",
-       "p_titular": 0.8249,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "197717",
-       "nombre": "Dominic Calvert-Lewin",
-       "corto": "D. Calvert-Lewin",
-       "dorsal": "9",
-       "posicion": "F",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "304802",
-       "nombre": "Anton Stach",
-       "corto": "A. Stach",
-       "dorsal": "18",
-       "posicion": "CF-R",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "270641",
-       "nombre": "Noah Okafor",
-       "corto": "N. Okafor",
-       "dorsal": "19",
-       "posicion": "CF-L",
-       "p_titular": 0.848,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "253173",
-       "nombre": "Ao Tanaka",
-       "corto": "A. Tanaka",
-       "dorsal": "22",
-       "posicion": "CM-L",
-       "p_titular": 0.7692,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "232325",
-       "nombre": "Joe Rodon",
-       "corto": "J. Rodon",
-       "dorsal": "6",
-       "posicion": "CD-R",
-       "p_titular": 0.7321,
-       "titularidades": 2,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "408489",
-       "nombre": "Alfie Cresswell",
-       "corto": "A. Cresswell",
-       "dorsal": "50",
-       "posicion": "",
-       "p_titular": 0.3571,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "252406",
-       "nombre": "Lucas Perri",
-       "corto": "L. Perri",
-       "dorsal": "23",
-       "posicion": "",
-       "p_titular": 0.3571,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "408959",
-       "nombre": "Jayden Lienou",
-       "corto": "J. Lienou",
-       "dorsal": "65",
-       "posicion": "",
-       "p_titular": 0.3571,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "297784",
-       "nombre": "Wilfried Gnonto",
-       "corto": "W. Gnonto",
-       "dorsal": "29",
-       "posicion": "",
-       "p_titular": 0.3409,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "164148",
-       "nombre": "Alex Cairns",
-       "corto": "A. Cairns",
-       "dorsal": "21",
-       "posicion": "",
-       "p_titular": 0.3409,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "259653",
-       "nombre": "Brenden Aaronson",
-       "corto": "B. Aaronson",
-       "dorsal": "11",
-       "posicion": "",
-       "p_titular": 0.2308,
-       "titularidades": 2,
-       "partidos": 7,
-       "suplente": true
-      }
-     ]
-    }
-   },
-   "bajas": null,
-   "bajas_fuente": "sin-fuente",
-   "razon_titular": "Lo más probable: gana Leeds United, 36 %.",
-   "razon": [
-    "Forma: Aston Villa llega con D V E V V en sus últimos 5 (9 goles a favor, 12 en contra en 8 partidos); Leeds United con E V E D E.",
-    "En casa Aston Villa promedia 1,25 goles a favor y 1,50 en contra en 4 partidos.",
-    "Fuera Leeds United promedia 1,00 a favor y 1,00 en contra en 3 partidos.",
-    "El modelo da 36 % a que gane el visitante; la media de Premier League en ese mercado es 32 %: se aparta +4 pp de la media (referencia, no es una ventaja real).",
-    "El modelo estima xG 1,07 - 1,14 y da como marcador más probable 1-1.",
-    "Lectura SIN ventaja: 36 % no llega al 60 % que exigimos. Publicamos el pronóstico porque leer el partido es útil, pero no lo sostendríamos con dinero."
-   ],
-   "forma_home": [
-    "D",
-    "V",
-    "E",
-    "V",
-    "V"
-   ],
-   "forma_away": [
-    "E",
-    "V",
-    "E",
-    "D",
-    "E"
-   ],
-   "model": "dc-poisson-v0.2",
-   "source": "espn-temporary",
-   "prev_hash": "b8ec2ec437064670a9921904f5de3bfbb16f4dbe707b231c69ac8f8a7b134f3c",
-   "pick_hash": "26e18f8909393cd1bf422edb29c7125c9217325a35a239152ab76acfc574235c"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "kickoff_local": "16:00",
-   "dia": "hoy",
-   "league": "Premier League",
-   "league_slug": "eng.1",
-   "event_id": "401879197",
-   "home": "Everton",
-   "away": "Sunderland",
-   "home_id": "368",
-   "away_id": "366",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-   "home_color": "0606fa",
-   "away_color": "EB172B",
-   "status": "PICK",
-   "market": "1",
-   "selection_label": "Gana LOCAL",
-   "prob": 0.4378,
-   "edge_vs_league": 0.0378,
-   "recomendado": false,
-   "nivel": "baja",
-   "detail": "lectura sin ventaja: la probabilidad no llega al 60 % que exigimos para sostenerla",
-   "mejor_candidato_label": null,
-   "probs": {
-    "xg_home": 1.38,
-    "xg_away": 0.91,
-    "p_home": 0.4378,
-    "p_draw": 0.2914,
-    "p_away": 0.2708,
-    "p_over": 0.4017,
-    "p_under": 0.5983,
-    "p_btts_yes": 0.4474,
-    "p_btts_no": 0.5526,
-    "score": "1-0"
-   },
-   "base_league": {
-    "p_home": 0.4,
-    "p_draw": 0.28,
-    "p_away": 0.32,
-    "p_over": 0.52,
-    "p_under": 0.48,
-    "p_btts_yes": 0.52,
-    "p_btts_no": 0.48
-   },
-   "odds_at_publish": null,
-   "stake_units": null,
-   "settle": {
-    "result": "PENDING",
-    "final_score": null,
-    "odds_close": null,
-    "clv": null
-   },
-   "alineacion": null,
-   "once": {
-    "home": {
-     "formacion": "4-2-3-1",
-     "partidos_base": 8,
-     "jugadores": [
-      {
-       "id": "159443",
-       "nombre": "Jordan Pickford",
-       "corto": "J. Pickford",
-       "dorsal": "1",
-       "posicion": "G",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "155226",
-       "nombre": "James Tarkowski",
-       "corto": "J. Tarkowski",
-       "dorsal": "6",
-       "posicion": "CD-R",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "262594",
-       "nombre": "Vitaliy Mykolenko",
-       "corto": "V. Mykolenko",
-       "dorsal": "16",
-       "posicion": "LB",
-       "p_titular": 0.9087,
-       "titularidades": 7,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "286965",
-       "nombre": "Jarrad Branthwaite",
-       "corto": "J. Branthwaite",
-       "dorsal": "4",
-       "posicion": "CD-L",
-       "p_titular": 0.9028,
-       "titularidades": 7,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "252389",
-       "nombre": "Kiernan Dewsbury-Hall",
-       "corto": "K. Dewsbury-Hall",
-       "dorsal": "8",
-       "posicion": "AM",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "378458",
-       "nombre": "Harrison Armstrong",
-       "corto": "H. Armstrong",
-       "dorsal": "45",
-       "posicion": "RM",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "276220",
-       "nombre": "James Garner",
-       "corto": "J. Garner",
-       "dorsal": "37",
-       "posicion": "LM",
-       "p_titular": 0.8668,
-       "titularidades": 7,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "301166",
-       "nombre": "Thierno Barry",
-       "corto": "T. Barry",
-       "dorsal": "11",
-       "posicion": "F",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "311963",
-       "nombre": "Merlin Röhl",
-       "corto": "M. Röhl",
-       "dorsal": "34",
-       "posicion": "RB",
-       "p_titular": 0.7461,
-       "titularidades": 5,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "268641",
-       "nombre": "Iliman Ndiaye",
-       "corto": "I. Ndiaye",
-       "dorsal": "10",
-       "posicion": "AM-R",
-       "p_titular": 0.7115,
-       "titularidades": 2,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "172850",
-       "nombre": "Jack Grealish",
-       "corto": "J. Grealish",
-       "dorsal": "10",
-       "posicion": "AM-L",
-       "p_titular": 0.6549,
-       "titularidades": 3,
-       "partidos": 8,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "291307",
-       "nombre": "Brennan Johnson",
-       "corto": "B. Johnson",
-       "dorsal": "22",
-       "posicion": "AM-R",
-       "p_titular": 0.6519,
-       "titularidades": 5,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "214402",
-       "nombre": "Ainsley Maitland-Niles",
-       "corto": "A. Maitland-Niles",
-       "dorsal": "2",
-       "posicion": "",
-       "p_titular": 0.6237,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "368864",
-       "nombre": "Tyrique George",
-       "corto": "T. George",
-       "dorsal": "19",
-       "posicion": "AM-L",
-       "p_titular": 0.5382,
-       "titularidades": 5,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "271191",
-       "nombre": "Nathan Patterson",
-       "corto": "N. Patterson",
-       "dorsal": "2",
-       "posicion": "",
-       "p_titular": 0.375,
-       "titularidades": 0,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "310599",
-       "nombre": "Tim Iroegbunam",
-       "corto": "T. Iroegbunam",
-       "dorsal": "42",
-       "posicion": "",
-       "p_titular": 0.3571,
-       "titularidades": 0,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "289511",
-       "nombre": "Beto",
-       "corto": "Beto",
-       "dorsal": "9",
-       "posicion": "",
-       "p_titular": 0.2885,
-       "titularidades": 0,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "283586",
-       "nombre": "Jake O'Brien",
-       "corto": "J. O'Brien",
-       "dorsal": "15",
-       "posicion": "CD-L",
-       "p_titular": 0.2575,
-       "titularidades": 1,
-       "partidos": 8,
-       "suplente": true
-      }
-     ]
-    },
-    "away": {
-     "formacion": "4-2-3-1",
-     "partidos_base": 7,
-     "jugadores": [
-      {
-       "id": "301449",
-       "nombre": "Robin Roefs",
-       "corto": "R. Roefs",
-       "dorsal": "22",
-       "posicion": "G",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "230081",
-       "nombre": "Reinildo Mandava",
-       "corto": "R. Mandava",
-       "dorsal": "17",
-       "posicion": "LB",
-       "p_titular": 0.9028,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "250543",
-       "nombre": "Kevin Danso",
-       "corto": "K. Danso",
-       "dorsal": "4",
-       "posicion": "CD-R",
-       "p_titular": 0.9011,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "282645",
-       "nombre": "Danny Ballard",
-       "corto": "D. Ballard",
-       "dorsal": "5",
-       "posicion": "CD-L",
-       "p_titular": 0.8707,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "340240",
-       "nombre": "Noah Sadiki",
-       "corto": "N. Sadiki",
-       "dorsal": "27",
-       "posicion": "LM",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "149981",
-       "nombre": "Granit Xhaka",
-       "corto": "G. Xhaka",
-       "dorsal": "34",
-       "posicion": "RM",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "356295",
-       "nombre": "Chris Rigg",
-       "corto": "C. Rigg",
-       "dorsal": "11",
-       "posicion": "AM",
-       "p_titular": 0.272,
-       "titularidades": 1,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "282229",
-       "nombre": "Brian Brobbey",
-       "corto": "B. Brobbey",
-       "dorsal": "9",
-       "posicion": "F",
-       "p_titular": 0.8707,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "288340",
-       "nombre": "Enzo Le Fée",
-       "corto": "E. Le Fée",
-       "dorsal": "28",
-       "posicion": "AM-L",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "166473",
-       "nombre": "Thomas Meunier",
-       "corto": "T. Meunier",
-       "dorsal": "12",
-       "posicion": "AM-R",
-       "p_titular": 0.8961,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "214188",
-       "nombre": "Nordi Mukiele",
-       "corto": "N. Mukiele",
-       "dorsal": "20",
-       "posicion": "RB",
-       "p_titular": 0.848,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "387460",
-       "nombre": "Tymur Tutierov",
-       "corto": "T. Tutierov",
-       "dorsal": "57",
-       "posicion": "F",
-       "p_titular": 0.7632,
-       "titularidades": 1,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "318090",
-       "nombre": "Nilson Angulo",
-       "corto": "N. Angulo",
-       "dorsal": "10",
-       "posicion": "",
-       "p_titular": 0.728,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "290207",
-       "nombre": "Trai Hume",
-       "corto": "T. Hume",
-       "dorsal": "32",
-       "posicion": "AM-R",
-       "p_titular": 0.5779,
-       "titularidades": 4,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "265915",
-       "nombre": "Wilson Isidor",
-       "corto": "W. Isidor",
-       "dorsal": "18",
-       "posicion": "F",
-       "p_titular": 0.3002,
-       "titularidades": 1,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "215401",
-       "nombre": "Omar Alderete",
-       "corto": "O. Alderete",
-       "dorsal": "15",
-       "posicion": "CD-L",
-       "p_titular": 0.272,
-       "titularidades": 1,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "323084",
-       "nombre": "Romaine Mundle",
-       "corto": "R. Mundle",
-       "dorsal": "14",
-       "posicion": "",
-       "p_titular": 0.2679,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "388070",
-       "nombre": "Dayann Methalie",
-       "corto": "D. Methalie",
-       "dorsal": "6",
-       "posicion": "",
-       "p_titular": 0.2527,
-       "titularidades": 1,
-       "partidos": 7,
-       "suplente": true
-      }
-     ]
-    }
-   },
-   "bajas": null,
-   "bajas_fuente": "sin-fuente",
-   "razon_titular": "Lo más probable: gana Everton, 44 %.",
-   "razon": [
-    "Forma: Everton llega con E V E D D en sus últimos 5 (8 goles a favor, 9 en contra en 8 partidos); Sunderland con E D D D D.",
-    "En casa Everton promedia 1,25 goles a favor y 1,00 en contra en 4 partidos.",
-    "Fuera Sunderland promedia 1,25 a favor y 2,50 en contra en 4 partidos.",
-    "El modelo da 44 % a que gane el local; la media de Premier League en ese mercado es 40 %: se aparta +4 pp de la media (referencia, no es una ventaja real).",
-    "El modelo estima xG 1,38 - 0,91 y da como marcador más probable 1-0.",
-    "Lectura SIN ventaja: 44 % no llega al 60 % que exigimos. Publicamos el pronóstico porque leer el partido es útil, pero no lo sostendríamos con dinero."
-   ],
-   "forma_home": [
-    "E",
-    "V",
-    "E",
-    "D",
-    "D"
-   ],
-   "forma_away": [
-    "E",
-    "D",
-    "D",
-    "D",
-    "D"
-   ],
-   "model": "dc-poisson-v0.2",
-   "source": "espn-temporary",
-   "prev_hash": "26e18f8909393cd1bf422edb29c7125c9217325a35a239152ab76acfc574235c",
-   "pick_hash": "33ef5438b22f00de881cbd716f7e4b1125ecfa182b31c00ae809dd32d227d655"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "kickoff_local": "16:00",
-   "dia": "hoy",
-   "league": "Premier League",
-   "league_slug": "eng.1",
-   "event_id": "401878734",
-   "home": "Fulham",
-   "away": "Brighton & Hove Albion",
-   "home_id": "370",
-   "away_id": "331",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-   "home_color": "ffffff",
-   "away_color": "0606fa",
-   "status": "PICK",
-   "market": "2",
-   "selection_label": "Gana VISITANTE",
-   "prob": 0.5751,
-   "edge_vs_league": 0.2551,
-   "recomendado": false,
-   "nivel": "media",
-   "detail": "lectura sin ventaja: la probabilidad no llega al 60 % que exigimos para sostenerla",
-   "mejor_candidato_label": null,
-   "probs": {
-    "xg_home": 0.91,
-    "xg_away": 2.14,
-    "p_home": 0.1917,
-    "p_draw": 0.2332,
-    "p_away": 0.5751,
-    "p_over": 0.5881,
-    "p_under": 0.4119,
-    "p_btts_yes": 0.5266,
-    "p_btts_no": 0.4734,
-    "score": "0-2"
-   },
-   "base_league": {
-    "p_home": 0.4,
-    "p_draw": 0.28,
-    "p_away": 0.32,
-    "p_over": 0.52,
-    "p_under": 0.48,
-    "p_btts_yes": 0.52,
-    "p_btts_no": 0.48
-   },
-   "odds_at_publish": null,
-   "stake_units": null,
-   "settle": {
-    "result": "PENDING",
-    "final_score": null,
-    "odds_close": null,
-    "clv": null
-   },
-   "alineacion": null,
-   "once": {
-    "home": {
-     "formacion": "4-2-3-1",
-     "partidos_base": 8,
-     "jugadores": [
-      {
-       "id": "153765",
-       "nombre": "Bernd Leno",
-       "corto": "B. Leno",
-       "dorsal": "1",
-       "posicion": "G",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "263110",
-       "nombre": "Calvin Bassey",
-       "corto": "C. Bassey",
-       "dorsal": "3",
-       "posicion": "CD-L",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "222396",
-       "nombre": "Antonee Robinson",
-       "corto": "A. Robinson",
-       "dorsal": "33",
-       "posicion": "LB",
-       "p_titular": 0.9087,
-       "titularidades": 7,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "313230",
-       "nombre": "David Affengruber",
-       "corto": "D. Affengruber",
-       "dorsal": "22",
-       "posicion": "CD-R",
-       "p_titular": 0.8249,
-       "titularidades": 5,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "409541",
-       "nombre": "Josh King",
-       "corto": "J. King",
-       "dorsal": "24",
-       "posicion": "AM",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "324164",
-       "nombre": "Shea Charles",
-       "corto": "S. Charles",
-       "dorsal": "19",
-       "posicion": "RM",
-       "p_titular": 0.8028,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "336460",
-       "nombre": "Hugo Larsson",
-       "corto": "H. Larsson",
-       "dorsal": "15",
-       "posicion": "LM",
-       "p_titular": 0.3519,
-       "titularidades": 1,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "87297",
-       "nombre": "Gonzalo García",
-       "corto": "G. García",
-       "dorsal": "7",
-       "posicion": "F",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "175063",
-       "nombre": "Alex Iwobi",
-       "corto": "A. Iwobi",
-       "dorsal": "17",
-       "posicion": "AM-L",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "307111",
-       "nombre": "Oscar Bobb",
-       "corto": "O. Bobb",
-       "dorsal": "14",
-       "posicion": "AM-R",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "197163",
-       "nombre": "Timothy Castagne",
-       "corto": "T. Castagne",
-       "dorsal": "21",
-       "posicion": "RB",
-       "p_titular": 0.7957,
-       "titularidades": 7,
-       "partidos": 8,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "218998",
-       "nombre": "Sander Berge",
-       "corto": "S. Berge",
-       "dorsal": "16",
-       "posicion": "",
-       "p_titular": 0.6679,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "252031",
-       "nombre": "Jorge Cuenca",
-       "corto": "J. Cuenca",
-       "dorsal": "4",
-       "posicion": "",
-       "p_titular": 0.4808,
-       "titularidades": 1,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "365345",
-       "nombre": "Luc de Fougerolles",
-       "corto": "L. de Fougerolles",
-       "dorsal": "44",
-       "posicion": "",
-       "p_titular": 0.375,
-       "titularidades": 0,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "392697",
-       "nombre": "Macauley Zepa",
-       "corto": "M. Zepa",
-       "dorsal": "35",
-       "posicion": "",
-       "p_titular": 0.3571,
-       "titularidades": 0,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "193246",
-       "nombre": "Harrison Reed",
-       "corto": "H. Reed",
-       "dorsal": "6",
-       "posicion": "",
-       "p_titular": 0.2885,
-       "titularidades": 0,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "241328",
-       "nombre": "Ryan Sessegnon",
-       "corto": "R. Sessegnon",
-       "dorsal": "30",
-       "posicion": "",
-       "p_titular": 0.2785,
-       "titularidades": 1,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "12172",
-       "nombre": "César Palacios",
-       "corto": "C. Palacios",
-       "dorsal": "8",
-       "posicion": "",
-       "p_titular": 0.2718,
-       "titularidades": 3,
-       "partidos": 8,
-       "suplente": true
-      }
-     ]
-    },
-    "away": {
-     "formacion": "4-2-3-1",
-     "partidos_base": 7,
-     "jugadores": [
-      {
-       "id": "291609",
-       "nombre": "Bart Verbruggen",
-       "corto": "B. Verbruggen",
-       "dorsal": "1",
-       "posicion": "G",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "364962",
-       "nombre": "Luka Vuskovic",
-       "corto": "L. Vuskovic",
-       "dorsal": "44",
-       "posicion": "CD-R",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "216017",
-       "nombre": "Olivier Boscagli",
-       "corto": "O. Boscagli",
-       "dorsal": "21",
-       "posicion": "LB",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "238318",
-       "nombre": "Ferdi Kadioglu",
-       "corto": "F. Kadioglu",
-       "dorsal": "24",
-       "posicion": "RB",
-       "p_titular": 0.9095,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "132659",
-       "nombre": "Pascal Gross",
-       "corto": "P. Gross",
-       "dorsal": "13",
-       "posicion": "RM",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "304242",
-       "nombre": "Yasin Ayari",
-       "corto": "Y. Ayari",
-       "dorsal": "26",
-       "posicion": "AM",
-       "p_titular": 0.9084,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "387489",
-       "nombre": "Chema Andrés",
-       "corto": "C. Andrés",
-       "dorsal": "14",
-       "posicion": "LM",
-       "p_titular": 0.6593,
-       "titularidades": 3,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "387655",
-       "nombre": "Charalambos Kostoulas",
-       "corto": "C. Kostoulas",
-       "dorsal": "19",
-       "posicion": "F",
-       "p_titular": 0.848,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "301327",
-       "nombre": "Maxim De Cuyper",
-       "corto": "M. De Cuyper",
-       "dorsal": "29",
-       "posicion": "AM-L",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "192278",
-       "nombre": "Diego Gómez",
-       "corto": "D. Gómez",
-       "dorsal": "25",
-       "posicion": "AM-R",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "282186",
-       "nombre": "Mats Wieffer",
-       "corto": "M. Wieffer",
-       "dorsal": "27",
-       "posicion": "RB",
-       "p_titular": 0.7321,
-       "titularidades": 2,
-       "partidos": 7,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "147106",
-       "nombre": "Lewis Dunk",
-       "corto": "L. Dunk",
-       "dorsal": "5",
-       "posicion": "CD-L",
-       "p_titular": 0.7192,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "246771",
-       "nombre": "Pascal Struijk",
-       "corto": "P. Struijk",
-       "dorsal": "4",
-       "posicion": "CD-L",
-       "p_titular": 0.4619,
-       "titularidades": 2,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "359097",
-       "nombre": "Malick Yalcouyé",
-       "corto": "M. Yalcouyé",
-       "dorsal": "35",
-       "posicion": "",
-       "p_titular": 0.3696,
-       "titularidades": 3,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "328011",
-       "nombre": "Jack Hinshelwood",
-       "corto": "J. Hinshelwood",
-       "dorsal": "8",
-       "posicion": "",
-       "p_titular": 0.3584,
-       "titularidades": 1,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "407059",
-       "nombre": "Zadok Yohanna",
-       "corto": "Z. Yohanna",
-       "dorsal": "36",
-       "posicion": "",
-       "p_titular": 0.3571,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "327170",
-       "nombre": "Amario Cozier-Duberry",
-       "corto": "A. Cozier-Duberry",
-       "dorsal": "22",
-       "posicion": "",
-       "p_titular": 0.3409,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "413274",
-       "nombre": "Younes Ibrahim",
-       "corto": "Y. Ibrahim",
-       "dorsal": "59",
-       "posicion": "",
-       "p_titular": 0.3,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      }
-     ]
-    }
-   },
-   "bajas": null,
-   "bajas_fuente": "sin-fuente",
-   "razon_titular": "Lo más probable: gana Brighton & Hove Albion, 58 %.",
-   "razon": [
-    "Forma: Fulham llega con E E D V V en sus últimos 5 (8 goles a favor, 10 en contra en 8 partidos); Brighton & Hove Albion con E V V V V.",
-    "En casa Fulham promedia 1,50 goles a favor y 1,75 en contra en 4 partidos.",
-    "Fuera Brighton & Hove Albion promedia 3,33 a favor y 1,33 en contra en 3 partidos.",
-    "El modelo da 58 % a que gane el visitante; la media de Premier League en ese mercado es 32 %: se aparta +26 pp de la media (referencia, no es una ventaja real).",
-    "El modelo estima xG 0,91 - 2,14 y da como marcador más probable 0-2.",
-    "Lectura SIN ventaja: 58 % no llega al 60 % que exigimos. Publicamos el pronóstico porque leer el partido es útil, pero no lo sostendríamos con dinero."
-   ],
-   "forma_home": [
-    "E",
-    "E",
-    "D",
-    "V",
-    "V"
-   ],
-   "forma_away": [
-    "E",
-    "V",
-    "V",
-    "V",
-    "V"
-   ],
-   "model": "dc-poisson-v0.2",
-   "source": "espn-temporary",
-   "prev_hash": "33ef5438b22f00de881cbd716f7e4b1125ecfa182b31c00ae809dd32d227d655",
-   "pick_hash": "4b5d5bf59d10b6482b0ab9e2b621435912188b62d2d36f4e39ec1b8dffb72257"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "kickoff_local": "16:00",
-   "dia": "hoy",
-   "league": "Premier League",
-   "league_slug": "eng.1",
-   "event_id": "401879196",
-   "home": "Ipswich Town",
-   "away": "Brentford",
-   "home_id": "373",
-   "away_id": "337",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-   "home_color": "0000fa",
-   "away_color": "f42727",
-   "status": "PICK",
-   "market": "2",
-   "selection_label": "Gana VISITANTE",
-   "prob": 0.4433,
-   "edge_vs_league": 0.1233,
-   "recomendado": false,
-   "nivel": "baja",
-   "detail": "lectura sin ventaja: la probabilidad no llega al 60 % que exigimos para sostenerla",
-   "mejor_candidato_label": null,
-   "probs": {
-    "xg_home": 1.46,
-    "xg_away": 1.92,
-    "p_home": 0.3063,
-    "p_draw": 0.2504,
-    "p_away": 0.4433,
-    "p_over": 0.6563,
-    "p_under": 0.3437,
-    "p_btts_yes": 0.655,
-    "p_btts_no": 0.345,
-    "score": "1-1"
-   },
-   "base_league": {
-    "p_home": 0.4,
-    "p_draw": 0.28,
-    "p_away": 0.32,
-    "p_over": 0.52,
-    "p_under": 0.48,
-    "p_btts_yes": 0.52,
-    "p_btts_no": 0.48
-   },
-   "odds_at_publish": null,
-   "stake_units": null,
-   "settle": {
-    "result": "PENDING",
-    "final_score": null,
-    "odds_close": null,
-    "clv": null
-   },
-   "alineacion": null,
-   "once": {
-    "home": {
-     "formacion": "4-2-3-1",
-     "partidos_base": 8,
-     "jugadores": [
-      {
-       "id": "168746",
-       "nombre": "Christian Walton",
-       "corto": "C. Walton",
-       "dorsal": "28",
-       "posicion": "G",
-       "p_titular": 0.6394,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "243440",
-       "nombre": "Dara O'Shea",
-       "corto": "D. O'Shea",
-       "dorsal": "26",
-       "posicion": "CD-L",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "230963",
-       "nombre": "Issa Diop",
-       "corto": "I. Diop",
-       "dorsal": "6",
-       "posicion": "CD-R",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "283086",
-       "nombre": "Leif Davis",
-       "corto": "L. Davis",
-       "dorsal": "3",
-       "posicion": "LB",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "20975",
-       "nombre": "Julio Enciso",
-       "corto": "J. Enciso",
-       "dorsal": "10",
-       "posicion": "AM",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "222300",
-       "nombre": "Sasa Lukic",
-       "corto": "S. Lukic",
-       "dorsal": "23",
-       "posicion": "RM",
-       "p_titular": 0.881,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "228393",
-       "nombre": "Exequiel Palacios",
-       "corto": "E. Palacios",
-       "dorsal": "25",
-       "posicion": "RM",
-       "p_titular": 0.7167,
-       "titularidades": 5,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "322654",
-       "nombre": "Emersonn",
-       "corto": "Emersonn",
-       "dorsal": "19",
-       "posicion": "F",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "318680",
-       "nombre": "Fatawu Issahaku",
-       "corto": "F. Issahaku",
-       "dorsal": "7",
-       "posicion": "AM-R",
-       "p_titular": 0.7363,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "336794",
-       "nombre": "Abdoul Ouattara",
-       "corto": "A. Ouattara",
-       "dorsal": "42",
-       "posicion": "RB",
-       "p_titular": 0.6394,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "256607",
-       "nombre": "Florentino",
-       "corto": "Florentino",
-       "dorsal": "12",
-       "posicion": "LM",
-       "p_titular": 0.6036,
-       "titularidades": 3,
-       "partidos": 8,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "286347",
-       "nombre": "Daizen Maeda",
-       "corto": "D. Maeda",
-       "dorsal": "38",
-       "posicion": "",
-       "p_titular": 0.5471,
-       "titularidades": 5,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "291174",
-       "nombre": "Jacob Greaves",
-       "corto": "J. Greaves",
-       "dorsal": "24",
-       "posicion": "",
-       "p_titular": 0.5115,
-       "titularidades": 5,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "295370",
-       "nombre": "Jaden Philogene",
-       "corto": "J. Philogene",
-       "dorsal": "11",
-       "posicion": "AM-L",
-       "p_titular": 0.4725,
-       "titularidades": 2,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "183326",
-       "nombre": "Cameron Humphreys",
-       "corto": "C. Humphreys",
-       "dorsal": "30",
-       "posicion": "",
-       "p_titular": 0.375,
-       "titularidades": 0,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "246244",
-       "nombre": "Kjell Scherpen",
-       "corto": "K. Scherpen",
-       "dorsal": "37",
-       "posicion": "",
-       "p_titular": 0.3606,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "269343",
-       "nombre": "Jack Clarke",
-       "corto": "J. Clarke",
-       "dorsal": "47",
-       "posicion": "",
-       "p_titular": 0.2753,
-       "titularidades": 2,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "301554",
-       "nombre": "Marcelino Núñez",
-       "corto": "M. Núñez",
-       "dorsal": "32",
-       "posicion": "",
-       "p_titular": 0.2721,
-       "titularidades": 2,
-       "partidos": 8,
-       "suplente": true
-      }
-     ]
-    },
-    "away": {
-     "formacion": "4-2-3-1",
-     "partidos_base": 7,
-     "jugadores": [
-      {
-       "id": "275599",
-       "nombre": "Caoimhín Kelleher",
-       "corto": "C. Kelleher",
-       "dorsal": "1",
-       "posicion": "G",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "206173",
-       "nombre": "Kristoffer Ajer",
-       "corto": "K. Ajer",
-       "dorsal": "20",
-       "posicion": "CD-L",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "284490",
-       "nombre": "Keane Lewis-Potter",
-       "corto": "K. Lewis-Potter",
-       "dorsal": "23",
-       "posicion": "LB",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "356640",
-       "nombre": "Michael Kayode",
-       "corto": "M. Kayode",
-       "dorsal": "33",
-       "posicion": "RB",
-       "p_titular": 0.803,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "225564",
-       "nombre": "Vitaly Janelt",
-       "corto": "V. Janelt",
-       "dorsal": "27",
-       "posicion": "LM",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "342029",
-       "nombre": "Yehor Yarmoliuk",
-       "corto": "Y. Yarmoliuk",
-       "dorsal": "6",
-       "posicion": "RM",
-       "p_titular": 0.6754,
-       "titularidades": 4,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "227472",
-       "nombre": "Mathias Jensen",
-       "corto": "M. Jensen",
-       "dorsal": "8",
-       "posicion": "AM",
-       "p_titular": 0.582,
-       "titularidades": 2,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "301894",
-       "nombre": "Igor Thiago",
-       "corto": "I. Thiago",
-       "dorsal": "9",
-       "posicion": "F",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "307657",
-       "nombre": "Jaidon Anthony",
-       "corto": "J. Anthony",
-       "dorsal": "19",
-       "posicion": "AM-L",
-       "p_titular": 0.7542,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "310958",
-       "nombre": "Kevin Schade",
-       "corto": "K. Schade",
-       "dorsal": "7",
-       "posicion": "",
-       "p_titular": 0.728,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "376683",
-       "nombre": "Jannik Schuster",
-       "corto": "J. Schuster",
-       "dorsal": "44",
-       "posicion": "CD-R",
-       "p_titular": 0.6005,
-       "titularidades": 3,
-       "partidos": 7,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "279780",
-       "nombre": "Nathan Collins",
-       "corto": "N. Collins",
-       "dorsal": "22",
-       "posicion": "",
-       "p_titular": 0.544,
-       "titularidades": 3,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "270507",
-       "nombre": "Sepp van den Berg",
-       "corto": "S. van den Berg",
-       "dorsal": "4",
-       "posicion": "CD-R",
-       "p_titular": 0.5273,
-       "titularidades": 1,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "308932",
-       "nombre": "Mikkel Damsgaard",
-       "corto": "M. Damsgaard",
-       "dorsal": "24",
-       "posicion": "",
-       "p_titular": 0.4621,
-       "titularidades": 3,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "228547",
-       "nombre": "Mamadou Sangare",
-       "corto": "M. Sangare",
-       "dorsal": "18",
-       "posicion": "",
-       "p_titular": 0.4371,
-       "titularidades": 4,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "315530",
-       "nombre": "Dango Ouattara",
-       "corto": "D. Ouattara",
-       "dorsal": "11",
-       "posicion": "AM-R",
-       "p_titular": 0.4334,
-       "titularidades": 3,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "241093",
-       "nombre": "Ethan Pinnock",
-       "corto": "E. Pinnock",
-       "dorsal": "5",
-       "posicion": "",
-       "p_titular": 0.3571,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "366004",
-       "nombre": "Gustavo Nunes",
-       "corto": "G. Nunes",
-       "dorsal": "39",
-       "posicion": "",
-       "p_titular": 0.3,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      }
-     ]
-    }
-   },
-   "bajas": null,
-   "bajas_fuente": "sin-fuente",
-   "razon_titular": "Lo más probable: gana Brentford, 44 %.",
-   "razon": [
-    "Forma: Ipswich Town llega con V D V D E en sus últimos 5 (12 goles a favor, 16 en contra en 8 partidos); Brentford con E E V E D.",
-    "En casa Ipswich Town promedia 1,25 goles a favor y 1,25 en contra en 4 partidos.",
-    "Fuera Brentford promedia 1,67 a favor y 1,67 en contra en 3 partidos.",
-    "El modelo da 44 % a que gane el visitante; la media de Premier League en ese mercado es 32 %: se aparta +12 pp de la media (referencia, no es una ventaja real).",
-    "El modelo estima xG 1,46 - 1,92 y da como marcador más probable 1-1.",
-    "Lectura SIN ventaja: 44 % no llega al 60 % que exigimos. Publicamos el pronóstico porque leer el partido es útil, pero no lo sostendríamos con dinero."
-   ],
-   "forma_home": [
-    "V",
-    "D",
-    "V",
-    "D",
-    "E"
-   ],
-   "forma_away": [
-    "E",
-    "E",
-    "V",
-    "E",
-    "D"
-   ],
-   "model": "dc-poisson-v0.2",
-   "source": "espn-temporary",
-   "prev_hash": "4b5d5bf59d10b6482b0ab9e2b621435912188b62d2d36f4e39ec1b8dffb72257",
-   "pick_hash": "2b9fd06a8fdf28b90c9a4fdfa4460ec69ec0650b35eb8d7e009dd6003fdcd84f"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff": "2026-12-26T15:00Z",
-   "kickoff_local": "16:00",
-   "dia": "hoy",
-   "league": "Premier League",
-   "league_slug": "eng.1",
-   "event_id": "401878731",
-   "home": "Tottenham Hotspur",
-   "away": "AFC Bournemouth",
-   "home_id": "367",
-   "away_id": "349",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-   "home_color": "ffffff",
-   "away_color": "f42727",
-   "status": "PICK",
-   "market": "1",
-   "selection_label": "Gana LOCAL",
-   "prob": 0.4096,
-   "edge_vs_league": 0.0096,
-   "recomendado": false,
-   "nivel": "baja",
-   "detail": "lectura sin ventaja: la probabilidad no llega al 60 % que exigimos para sostenerla",
-   "mejor_candidato_label": null,
-   "probs": {
-    "xg_home": 1.4,
-    "xg_away": 1.1,
-    "p_home": 0.4096,
-    "p_draw": 0.2847,
-    "p_away": 0.3058,
-    "p_over": 0.4556,
-    "p_under": 0.5444,
-    "p_btts_yes": 0.5019,
-    "p_btts_no": 0.4981,
-    "score": "1-1"
-   },
-   "base_league": {
-    "p_home": 0.4,
-    "p_draw": 0.28,
-    "p_away": 0.32,
-    "p_over": 0.52,
-    "p_under": 0.48,
-    "p_btts_yes": 0.52,
-    "p_btts_no": 0.48
-   },
-   "odds_at_publish": null,
-   "stake_units": null,
-   "settle": {
-    "result": "PENDING",
-    "final_score": null,
-    "odds_close": null,
-    "clv": null
-   },
-   "alineacion": null,
-   "once": {
-    "home": {
-     "formacion": "4-2-3-1",
-     "partidos_base": 8,
-     "jugadores": [
-      {
-       "id": "324393",
-       "nombre": "Antonín Kinsky",
-       "corto": "A. Kinsky",
-       "dorsal": "31",
-       "posicion": "G",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "282583",
-       "nombre": "Jan Paul van Hecke",
-       "corto": "J. van Hecke",
-       "dorsal": "6",
-       "posicion": "CD-R",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "104943",
-       "nombre": "Andy Robertson",
-       "corto": "A. Robertson",
-       "dorsal": "3",
-       "posicion": "LB",
-       "p_titular": 0.8235,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "296512",
-       "nombre": "Micky van de Ven",
-       "corto": "M. van de Ven",
-       "dorsal": "37",
-       "posicion": "CD-L",
-       "p_titular": 0.7842,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "261047",
-       "nombre": "Sandro Tonali",
-       "corto": "S. Tonali",
-       "dorsal": "16",
-       "posicion": "LM",
-       "p_titular": 0.9201,
-       "titularidades": 8,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "346820",
-       "nombre": "Mateus Fernandes",
-       "corto": "M. Fernandes",
-       "dorsal": "18",
-       "posicion": "RM",
-       "p_titular": 0.5169,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "194450",
-       "nombre": "James Maddison",
-       "corto": "J. Maddison",
-       "dorsal": "10",
-       "posicion": "AM",
-       "p_titular": 0.4742,
-       "titularidades": 2,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "303745",
-       "nombre": "Omar Marmoush",
-       "corto": "O. Marmoush",
-       "dorsal": "22",
-       "posicion": "F",
-       "p_titular": 0.7842,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "304470",
-       "nombre": "Sávio",
-       "corto": "Sávio",
-       "dorsal": "17",
-       "posicion": "AM-L",
-       "p_titular": 0.8558,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "328050",
-       "nombre": "Archie Gray",
-       "corto": "A. Gray",
-       "dorsal": "14",
-       "posicion": "RB",
-       "p_titular": 0.7389,
-       "titularidades": 6,
-       "partidos": 8,
-       "suplente": false
-      },
-      {
-       "id": "156799",
-       "nombre": "Richarlison",
-       "corto": "Richarlison",
-       "dorsal": "9",
-       "posicion": "F",
-       "p_titular": 0.625,
-       "titularidades": 1,
-       "partidos": 8,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "215772",
-       "nombre": "Rodrigo Bentancur",
-       "corto": "R. Bentancur",
-       "dorsal": "30",
-       "posicion": "",
-       "p_titular": 0.6164,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "266599",
-       "nombre": "Mohammed Kudus",
-       "corto": "M. Kudus",
-       "dorsal": "20",
-       "posicion": "AM-R",
-       "p_titular": 0.5629,
-       "titularidades": 3,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "268533",
-       "nombre": "Pedro Porro",
-       "corto": "P. Porro",
-       "dorsal": "23",
-       "posicion": "",
-       "p_titular": 0.5579,
-       "titularidades": 3,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "194115",
-       "nombre": "Dominic Solanke",
-       "corto": "D. Solanke",
-       "dorsal": "19",
-       "posicion": "",
-       "p_titular": 0.5506,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "325042",
-       "nombre": "Mathys Tel",
-       "corto": "M. Tel",
-       "dorsal": "11",
-       "posicion": "AM-L",
-       "p_titular": 0.503,
-       "titularidades": 4,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "365332",
-       "nombre": "Mikey Moore",
-       "corto": "M. Moore",
-       "dorsal": "47",
-       "posicion": "",
-       "p_titular": 0.4808,
-       "titularidades": 1,
-       "partidos": 8,
-       "suplente": true
-      },
-      {
-       "id": "290076",
-       "nombre": "Destiny Udogie",
-       "corto": "D. Udogie",
-       "dorsal": "13",
-       "posicion": "LB",
-       "p_titular": 0.4787,
-       "titularidades": 2,
-       "partidos": 8,
-       "suplente": true
-      }
-     ]
-    },
-    "away": {
-     "formacion": "4-2-3-1",
-     "partidos_base": 7,
-     "jugadores": [
-      {
-       "id": "289824",
-       "nombre": "Djordje Petrovic",
-       "corto": "D. Petrovic",
-       "dorsal": "1",
-       "posicion": "G",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "346588",
-       "nombre": "António Silva",
-       "corto": "A. Silva",
-       "dorsal": "14",
-       "posicion": "CD-L",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "279155",
-       "nombre": "James Hill",
-       "corto": "J. Hill",
-       "dorsal": "5",
-       "posicion": "CD-R",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "305684",
-       "nombre": "Adrien Truffert",
-       "corto": "A. Truffert",
-       "dorsal": "3",
-       "posicion": "LB",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "243364",
-       "nombre": "Marcus Tavernier",
-       "corto": "M. Tavernier",
-       "dorsal": "16",
-       "posicion": "LM",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "357719",
-       "nombre": "Rayan",
-       "corto": "Rayan",
-       "dorsal": "37",
-       "posicion": "RM",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "314790",
-       "nombre": "Alex Scott",
-       "corto": "A. Scott",
-       "dorsal": "8",
-       "posicion": "LM",
-       "p_titular": 0.8707,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "102368",
-       "nombre": "Evanilson",
-       "corto": "Evanilson",
-       "dorsal": "9",
-       "posicion": "F",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "122268",
-       "nombre": "Adam Smith",
-       "corto": "A. Smith",
-       "dorsal": "15",
-       "posicion": "RB",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "222776",
-       "nombre": "Tyler Adams",
-       "corto": "T. Adams",
-       "dorsal": "12",
-       "posicion": "DM",
-       "p_titular": 0.7692,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "245916",
-       "nombre": "Justin Kluivert",
-       "corto": "J. Kluivert",
-       "dorsal": "19",
-       "posicion": "",
-       "p_titular": 0.6164,
-       "titularidades": 4,
-       "partidos": 7,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "93435",
-       "nombre": "Ryan Christie",
-       "corto": "R. Christie",
-       "dorsal": "10",
-       "posicion": "CM-R",
-       "p_titular": 0.6036,
-       "titularidades": 3,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "223452",
-       "nombre": "Lewis Cook",
-       "corto": "L. Cook",
-       "dorsal": "4",
-       "posicion": "CM-L",
-       "p_titular": 0.4184,
-       "titularidades": 3,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "291269",
-       "nombre": "William Dennis",
-       "corto": "W. Dennis",
-       "dorsal": "40",
-       "posicion": "",
-       "p_titular": 0.3571,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "72487",
-       "nombre": "David Brooks",
-       "corto": "D. Brooks",
-       "dorsal": "7",
-       "posicion": "",
-       "p_titular": 0.2439,
-       "titularidades": 1,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "291613",
-       "nombre": "Amine Adli",
-       "corto": "A. Adli",
-       "dorsal": "21",
-       "posicion": "",
-       "p_titular": 0.2368,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "360149",
-       "nombre": "Alex Tóth",
-       "corto": "A. Tóth",
-       "dorsal": "27",
-       "posicion": "",
-       "p_titular": 0.132,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "312182",
-       "nombre": "Daniel Jebbison",
-       "corto": "D. Jebbison",
-       "dorsal": "29",
-       "posicion": "",
-       "p_titular": 0.1206,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      }
-     ]
-    }
-   },
-   "bajas": null,
-   "bajas_fuente": "sin-fuente",
-   "razon_titular": "Lo más probable: gana Tottenham Hotspur, 41 %.",
-   "razon": [
-    "Forma: Tottenham Hotspur llega con E D E V V en sus últimos 5 (8 goles a favor, 10 en contra en 8 partidos); AFC Bournemouth con E E D D V.",
-    "En casa Tottenham Hotspur promedia 1,25 goles a favor y 1,50 en contra en 4 partidos.",
-    "Fuera AFC Bournemouth promedia 1,33 a favor y 3,00 en contra en 3 partidos.",
-    "El modelo da 41 % a que gane el local; la media de Premier League en ese mercado es 40 %: se aparta +1 pp de la media (referencia, no es una ventaja real).",
-    "El modelo estima xG 1,40 - 1,10 y da como marcador más probable 1-1.",
-    "Lectura SIN ventaja: 41 % no llega al 60 % que exigimos. Publicamos el pronóstico porque leer el partido es útil, pero no lo sostendríamos con dinero."
-   ],
-   "forma_home": [
-    "E",
-    "D",
-    "E",
-    "V",
-    "V"
-   ],
-   "forma_away": [
-    "E",
-    "E",
-    "D",
-    "D",
-    "V"
-   ],
-   "model": "dc-poisson-v0.2",
-   "source": "espn-temporary",
-   "prev_hash": "2b9fd06a8fdf28b90c9a4fdfa4460ec69ec0650b35eb8d7e009dd6003fdcd84f",
-   "pick_hash": "1a14f7fba4e102efd6c84816de4c47ddfe9aa6aaf2eed760d97f4b2da7840ec4"
-  },
-  {
-   "date": "2026-12-26",
-   "kickoff": "2026-12-26T17:30Z",
-   "kickoff_local": "18:30",
-   "dia": "hoy",
-   "league": "Premier League",
-   "league_slug": "eng.1",
-   "event_id": "401878733",
-   "home": "Hull City",
-   "away": "Liverpool",
-   "home_id": "306",
-   "away_id": "364",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-   "home_color": "f28800",
-   "away_color": "d11317",
-   "status": "PICK",
-   "market": "1",
-   "selection_label": "Gana LOCAL",
-   "prob": 0.3835,
-   "edge_vs_league": -0.0165,
-   "recomendado": false,
-   "nivel": "baja",
-   "detail": "lectura sin ventaja: la probabilidad no llega al 60 % que exigimos para sostenerla",
-   "mejor_candidato_label": null,
-   "probs": {
-    "xg_home": 1.19,
-    "xg_away": 0.99,
-    "p_home": 0.3835,
-    "p_draw": 0.303,
-    "p_away": 0.3136,
-    "p_over": 0.3712,
-    "p_under": 0.6288,
-    "p_btts_yes": 0.4369,
-    "p_btts_no": 0.5631,
-    "score": "1-0"
-   },
-   "base_league": {
-    "p_home": 0.4,
-    "p_draw": 0.28,
-    "p_away": 0.32,
-    "p_over": 0.52,
-    "p_under": 0.48,
-    "p_btts_yes": 0.52,
-    "p_btts_no": 0.48
-   },
-   "odds_at_publish": null,
-   "stake_units": null,
-   "settle": {
-    "result": "PENDING",
-    "final_score": null,
-    "odds_close": null,
-    "clv": null
-   },
-   "alineacion": null,
-   "once": {
-    "home": {
-     "formacion": "5-4-1",
-     "partidos_base": 7,
-     "jugadores": [
-      {
-       "id": "284199",
-       "nombre": "Konstantinos Tzolakis",
-       "corto": "K. Tzolakis",
-       "dorsal": "19",
-       "posicion": "G",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "168424",
-       "nombre": "John Egan",
-       "corto": "J. Egan",
-       "dorsal": "15",
-       "posicion": "CD",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "178051",
-       "nombre": "Semi Ajayi",
-       "corto": "S. Ajayi",
-       "dorsal": "6",
-       "posicion": "CD-R",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "231826",
-       "nombre": "Lewie Coyle",
-       "corto": "L. Coyle",
-       "dorsal": "2",
-       "posicion": "RB",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "249851",
-       "nombre": "Regan Slater",
-       "corto": "R. Slater",
-       "dorsal": "27",
-       "posicion": "CM-L",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "153613",
-       "nombre": "Matt Crooks",
-       "corto": "M. Crooks",
-       "dorsal": "25",
-       "posicion": "CM-R",
-       "p_titular": 0.898,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "320417",
-       "nombre": "Mohamed Belloumi",
-       "corto": "M. Belloumi",
-       "dorsal": "10",
-       "posicion": "RM",
-       "p_titular": 0.7561,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "193010",
-       "nombre": "Oliver McBurnie",
-       "corto": "O. McBurnie",
-       "dorsal": "9",
-       "posicion": "F",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "356212",
-       "nombre": "Nobel Mendy",
-       "corto": "N. Mendy",
-       "dorsal": "32",
-       "posicion": "CD-L",
-       "p_titular": 0.876,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "243576",
-       "nombre": "Ryan Giles",
-       "corto": "R. Giles",
-       "dorsal": "3",
-       "posicion": "",
-       "p_titular": 0.728,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "250478",
-       "nombre": "Sorba Thomas",
-       "corto": "S. Thomas",
-       "dorsal": "7",
-       "posicion": "LM",
-       "p_titular": 0.6593,
-       "titularidades": 3,
-       "partidos": 7,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "357145",
-       "nombre": "Elliot Stroud",
-       "corto": "E. Stroud",
-       "dorsal": "21",
-       "posicion": "",
-       "p_titular": 0.4371,
-       "titularidades": 4,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "392320",
-       "nombre": "Lucas Herrington",
-       "corto": "L. Herrington",
-       "dorsal": "22",
-       "posicion": "CD-L",
-       "p_titular": 0.4034,
-       "titularidades": 2,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "277531",
-       "nombre": "Joe Gelhardt",
-       "corto": "J. Gelhardt",
-       "dorsal": "11",
-       "posicion": "",
-       "p_titular": 0.3768,
-       "titularidades": 1,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "311173",
-       "nombre": "Brooke Norton-Cuffy",
-       "corto": "B. Norton-Cuffy",
-       "dorsal": "18",
-       "posicion": "LB",
-       "p_titular": 0.3766,
-       "titularidades": 1,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "194114",
-       "nombre": "Kieran Dowell",
-       "corto": "K. Dowell",
-       "dorsal": "26",
-       "posicion": "",
-       "p_titular": 0.3571,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "387657",
-       "nombre": "Christos Mouzakitis",
-       "corto": "C. Mouzakitis",
-       "dorsal": "36",
-       "posicion": "",
-       "p_titular": 0.3214,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "270752",
-       "nombre": "Hidemasa Morita",
-       "corto": "H. Morita",
-       "dorsal": "5",
-       "posicion": "",
-       "p_titular": 0.2744,
-       "titularidades": 1,
-       "partidos": 7,
-       "suplente": true
-      }
-     ]
-    },
-    "away": {
-     "formacion": "4-2-3-1",
-     "partidos_base": 7,
-     "jugadores": [
-      {
-       "id": "196876",
-       "nombre": "Alisson Becker",
-       "corto": "A. Becker",
-       "dorsal": "1",
-       "posicion": "G",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "157892",
-       "nombre": "Virgil van Dijk",
-       "corto": "V. van Dijk",
-       "dorsal": "4",
-       "posicion": "CD-L",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "355980",
-       "nombre": "Jérémy Jacquet",
-       "corto": "J. Jacquet",
-       "dorsal": "5",
-       "posicion": "CD-R",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "323110",
-       "nombre": "Milos Kerkez",
-       "corto": "M. Kerkez",
-       "dorsal": "6",
-       "posicion": "LB",
-       "p_titular": 0.803,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "303748",
-       "nombre": "Florian Wirtz",
-       "corto": "F. Wirtz",
-       "dorsal": "7",
-       "posicion": "AM",
-       "p_titular": 0.9156,
-       "titularidades": 7,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "257206",
-       "nombre": "Dominik Szoboszlai",
-       "corto": "D. Szoboszlai",
-       "dorsal": "8",
-       "posicion": "LM",
-       "p_titular": 0.8996,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "249299",
-       "nombre": "Alexis Mac Allister",
-       "corto": "A. Mac Allister",
-       "dorsal": "10",
-       "posicion": "RM",
-       "p_titular": 0.7355,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "235662",
-       "nombre": "Alexander Isak",
-       "corto": "A. Isak",
-       "dorsal": "9",
-       "posicion": "F",
-       "p_titular": 0.8996,
-       "titularidades": 6,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "328238",
-       "nombre": "Bradley Barcola",
-       "corto": "B. Barcola",
-       "dorsal": "29",
-       "posicion": "AM-L",
-       "p_titular": 0.7912,
-       "titularidades": 4,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "270821",
-       "nombre": "Ronald Araujo",
-       "corto": "R. Araujo",
-       "dorsal": "33",
-       "posicion": "RB",
-       "p_titular": 0.7692,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      },
-      {
-       "id": "397545",
-       "nombre": "Víctor Muñoz",
-       "corto": "V. Muñoz",
-       "dorsal": "23",
-       "posicion": "AM-R",
-       "p_titular": 0.7167,
-       "titularidades": 5,
-       "partidos": 7,
-       "suplente": false
-      }
-     ],
-     "suplentes": [
-      {
-       "id": "249524",
-       "nombre": "Cody Gakpo",
-       "corto": "C. Gakpo",
-       "dorsal": "18",
-       "posicion": "",
-       "p_titular": 0.5424,
-       "titularidades": 4,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "274632",
-       "nombre": "Ryan Gravenberch",
-       "corto": "R. Gravenberch",
-       "dorsal": "38",
-       "posicion": "RM",
-       "p_titular": 0.5219,
-       "titularidades": 3,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "234306",
-       "nombre": "Federico Chiesa",
-       "corto": "F. Chiesa",
-       "dorsal": "14",
-       "posicion": "",
-       "p_titular": 0.2571,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "350661",
-       "nombre": "Lewis Koumas",
-       "corto": "L. Koumas",
-       "dorsal": "67",
-       "posicion": "",
-       "p_titular": 0.2439,
-       "titularidades": 1,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "281119",
-       "nombre": "Jeremie Frimpong",
-       "corto": "J. Frimpong",
-       "dorsal": "30",
-       "posicion": "",
-       "p_titular": 0.2308,
-       "titularidades": 2,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "226177",
-       "nombre": "Kostas Tsimikas",
-       "corto": "K. Tsimikas",
-       "dorsal": "21",
-       "posicion": "",
-       "p_titular": 0.197,
-       "titularidades": 1,
-       "partidos": 7,
-       "suplente": true
-      },
-      {
-       "id": "326230",
-       "nombre": "James McConnell",
-       "corto": "J. McConnell",
-       "dorsal": "53",
-       "posicion": "",
-       "p_titular": 0.1779,
-       "titularidades": 0,
-       "partidos": 7,
-       "suplente": true
-      }
-     ]
-    }
-   },
-   "bajas": null,
-   "bajas_fuente": "sin-fuente",
-   "razon_titular": "Lo más probable: gana Hull City, 38 %.",
-   "razon": [
-    "Forma: Hull City llega con E E D E D en sus últimos 5 (8 goles a favor, 7 en contra en 7 partidos); Liverpool con V E V D V.",
-    "En casa Hull City promedia 1,33 goles a favor y 0,67 en contra en 3 partidos.",
-    "Fuera Liverpool promedia 1,75 a favor y 0,75 en contra en 4 partidos.",
-    "El modelo da 38 % a que gane el local; la media de Premier League en ese mercado es 40 %: se aparta -2 pp de la media (referencia, no es una ventaja real).",
-    "El modelo estima xG 1,19 - 0,99 y da como marcador más probable 1-0.",
-    "Lectura SIN ventaja: 38 % no llega al 60 % que exigimos. Publicamos el pronóstico porque leer el partido es útil, pero no lo sostendríamos con dinero."
-   ],
-   "forma_home": [
-    "E",
-    "E",
-    "D",
-    "E",
-    "D"
-   ],
-   "forma_away": [
-    "V",
-    "E",
-    "V",
-    "D",
-    "V"
-   ],
-   "model": "dc-poisson-v0.2",
-   "source": "espn-temporary",
-   "prev_hash": "1a14f7fba4e102efd6c84816de4c47ddfe9aa6aaf2eed760d97f4b2da7840ec4",
-   "pick_hash": "d833c461260045f6f6a7938f4cb6236a532abf4aa0280b2b3d697b07c4b4cf2c"
-  },
   {
    "date": "2026-12-26",
    "kickoff": "2026-12-26T20:00Z",
@@ -3500,8 +506,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "d833c461260045f6f6a7938f4cb6236a532abf4aa0280b2b3d697b07c4b4cf2c",
-   "pick_hash": "cb04ff124413a8c8e402ce04da719d2246a0de2ed41788aa5506427d5948391e"
+   "prev_hash": "b8ec2ec437064670a9921904f5de3bfbb16f4dbe707b231c69ac8f8a7b134f3c",
+   "pick_hash": "9fe94c2790d1c62874e1321f8239d7ee78f4930f54e0e262b0f15e9ca07102fe"
   },
   {
    "date": "2026-12-26",
@@ -3999,8 +1005,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "cb04ff124413a8c8e402ce04da719d2246a0de2ed41788aa5506427d5948391e",
-   "pick_hash": "e0a340cbbd0d155dc84847160bcb6e419765a130126f487d42321fe4ea66807b"
+   "prev_hash": "9fe94c2790d1c62874e1321f8239d7ee78f4930f54e0e262b0f15e9ca07102fe",
+   "pick_hash": "162fbe214e5c984d5c1cb23b0f38011297c6a85fe7907041e501037fdf607415"
   },
   {
    "date": "2026-12-26",
@@ -4498,8 +1504,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "e0a340cbbd0d155dc84847160bcb6e419765a130126f487d42321fe4ea66807b",
-   "pick_hash": "c6a128f99745a375cb41793c5c7f7bd279ddfdd06b6a55010c115fcd33062b20"
+   "prev_hash": "162fbe214e5c984d5c1cb23b0f38011297c6a85fe7907041e501037fdf607415",
+   "pick_hash": "b39693a5ce7e5b717ce5e13070aa1164aba712caf6db195819003d2063996f7b"
   },
   {
    "date": "2026-12-26",
@@ -4997,8 +2003,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "c6a128f99745a375cb41793c5c7f7bd279ddfdd06b6a55010c115fcd33062b20",
-   "pick_hash": "3aecb5b88dc6468b04869abd7615b57ebeaeb57b781141fad17b79f925b15049"
+   "prev_hash": "b39693a5ce7e5b717ce5e13070aa1164aba712caf6db195819003d2063996f7b",
+   "pick_hash": "ba897f886cb5f657f7477a496aec7ddadda9ee7d873c47feafa1b77197b0bdf4"
   },
   {
    "date": "2026-12-26",
@@ -5496,8 +2502,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "3aecb5b88dc6468b04869abd7615b57ebeaeb57b781141fad17b79f925b15049",
-   "pick_hash": "c0b3ba9a946d8c6b89c3aace232c5467d1dac2caed29b8dd5814c318c77b6daa"
+   "prev_hash": "ba897f886cb5f657f7477a496aec7ddadda9ee7d873c47feafa1b77197b0bdf4",
+   "pick_hash": "35d724430248e949b6a87720a245ad3bc6aeaedbe858b2e1fd2be99d6fc088c7"
   },
   {
    "date": "2026-12-26",
@@ -5995,8 +3001,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "c0b3ba9a946d8c6b89c3aace232c5467d1dac2caed29b8dd5814c318c77b6daa",
-   "pick_hash": "e2cf79ea3a94566f208c362d93a9c7f394e5f7db1b6d3e9202334a9c1b57771a"
+   "prev_hash": "35d724430248e949b6a87720a245ad3bc6aeaedbe858b2e1fd2be99d6fc088c7",
+   "pick_hash": "8010e5687a40cc7717eb683a7b9adbb16e97fba2f10b5bac0e7d4ac643e22520"
   },
   {
    "date": "2026-12-26",
@@ -6494,8 +3500,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "e2cf79ea3a94566f208c362d93a9c7f394e5f7db1b6d3e9202334a9c1b57771a",
-   "pick_hash": "06440da2c9fc346ea458bc077ae95838a17bd09737a3c00780a226a2e29078fb"
+   "prev_hash": "8010e5687a40cc7717eb683a7b9adbb16e97fba2f10b5bac0e7d4ac643e22520",
+   "pick_hash": "d0431236fb8a081a4a7f791d8b87e4f067ce273d796a8eb684e102ce22998b81"
   },
   {
    "date": "2026-12-26",
@@ -6993,8 +3999,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "06440da2c9fc346ea458bc077ae95838a17bd09737a3c00780a226a2e29078fb",
-   "pick_hash": "23b03216852b56fa765fd07f548f7445f717864b42f8fc421a5b40356c1fdbf2"
+   "prev_hash": "d0431236fb8a081a4a7f791d8b87e4f067ce273d796a8eb684e102ce22998b81",
+   "pick_hash": "9d592dbe722c52f41497df1405eb843b59eb91a44dd05b8bea577d0a79c940ce"
   },
   {
    "date": "2026-12-26",
@@ -7492,8 +4498,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "23b03216852b56fa765fd07f548f7445f717864b42f8fc421a5b40356c1fdbf2",
-   "pick_hash": "10fda052efcd13882b5ca2c5eb01fb795520b100ea620f977455a452fe1c0968"
+   "prev_hash": "9d592dbe722c52f41497df1405eb843b59eb91a44dd05b8bea577d0a79c940ce",
+   "pick_hash": "6663ecdee87bf4bdb5ae5b4c4eb1ea97a3d88e1c2ed613b885df538c70a2e44c"
   },
   {
    "date": "2026-12-26",
@@ -7991,8 +4997,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "10fda052efcd13882b5ca2c5eb01fb795520b100ea620f977455a452fe1c0968",
-   "pick_hash": "69d33c146dbfcf3a9ab9a4bb04cd7540cf1d5f33d4c5cda5652288c9dd44615a"
+   "prev_hash": "6663ecdee87bf4bdb5ae5b4c4eb1ea97a3d88e1c2ed613b885df538c70a2e44c",
+   "pick_hash": "ec36f3922be2a5c101ca878159bc591d2d9f5904cfeca2ed9171269f6a424317"
   },
   {
    "date": "2026-12-26",
@@ -8490,8 +5496,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "69d33c146dbfcf3a9ab9a4bb04cd7540cf1d5f33d4c5cda5652288c9dd44615a",
-   "pick_hash": "a12a1a7ab918e209143c26149bdf2d8be67ce0d4abe172d18eef9a68a408e506"
+   "prev_hash": "ec36f3922be2a5c101ca878159bc591d2d9f5904cfeca2ed9171269f6a424317",
+   "pick_hash": "869bf1ed1996e1fc9a7894d881096c0c2c6e6747f93827e844028edf2b6b7dca"
   },
   {
    "date": "2026-12-26",
@@ -8989,8 +5995,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "a12a1a7ab918e209143c26149bdf2d8be67ce0d4abe172d18eef9a68a408e506",
-   "pick_hash": "9e0e50dc15ca1b7851ae5e6d93ee20b7b58d13d697853ae9650aa73d69d4043d"
+   "prev_hash": "869bf1ed1996e1fc9a7894d881096c0c2c6e6747f93827e844028edf2b6b7dca",
+   "pick_hash": "256ed4d7981a6ee3356658afff9aee1fda7c3696b9c83fff028a4eaeb2c03a97"
   },
   {
    "date": "2026-12-26",
@@ -9488,8 +6494,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "9e0e50dc15ca1b7851ae5e6d93ee20b7b58d13d697853ae9650aa73d69d4043d",
-   "pick_hash": "46b0be0ddf67cde2e90c83b339b7dbcf67ee3eb0b12363faea58e88d4c79a1cd"
+   "prev_hash": "256ed4d7981a6ee3356658afff9aee1fda7c3696b9c83fff028a4eaeb2c03a97",
+   "pick_hash": "1043f81e0db3a5f5faf822c114c75e5127c227500076598f26c082f2455dff46"
   },
   {
    "date": "2026-12-26",
@@ -9987,8 +6993,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "46b0be0ddf67cde2e90c83b339b7dbcf67ee3eb0b12363faea58e88d4c79a1cd",
-   "pick_hash": "db2adb858967b0342c6db24b88670707d618573770cee690bfb75fc837c4fd5e"
+   "prev_hash": "1043f81e0db3a5f5faf822c114c75e5127c227500076598f26c082f2455dff46",
+   "pick_hash": "6e924cc245593693e9e1f7ff249343bf3a85790390a667d5b0f40314de9fd623"
   },
   {
    "date": "2026-12-26",
@@ -10486,8 +7492,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "db2adb858967b0342c6db24b88670707d618573770cee690bfb75fc837c4fd5e",
-   "pick_hash": "8a51e91b83a9f53b3889dcc041c93c7e743fe9541cea7cc5782372ba74295a27"
+   "prev_hash": "6e924cc245593693e9e1f7ff249343bf3a85790390a667d5b0f40314de9fd623",
+   "pick_hash": "71cb47c78b63eb47fad7ea1a9dcd28a3226556a4d036af9a4c8e23b3457a8c2b"
   },
   {
    "date": "2026-12-26",
@@ -10985,8 +7991,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "8a51e91b83a9f53b3889dcc041c93c7e743fe9541cea7cc5782372ba74295a27",
-   "pick_hash": "80020d62dea3c6d154cd85b586642793d2b3f25537953fdaba8002bd5c524817"
+   "prev_hash": "71cb47c78b63eb47fad7ea1a9dcd28a3226556a4d036af9a4c8e23b3457a8c2b",
+   "pick_hash": "8ec1f4c67f232820594bc740d30420162b655ec26e5a4115dc0f52b7db39b37a"
   },
   {
    "date": "2026-12-26",
@@ -11484,8 +8490,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "80020d62dea3c6d154cd85b586642793d2b3f25537953fdaba8002bd5c524817",
-   "pick_hash": "68ccc998a65e592d94a3c646915dbe52f8a0c4f943ed3bc7559635aa91e38608"
+   "prev_hash": "8ec1f4c67f232820594bc740d30420162b655ec26e5a4115dc0f52b7db39b37a",
+   "pick_hash": "67be4edc65bd4c6b369bbeb2991709bb734b0b85045a88ab0704a2f69d9f4896"
   },
   {
    "date": "2026-12-26",
@@ -11983,8 +8989,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "68ccc998a65e592d94a3c646915dbe52f8a0c4f943ed3bc7559635aa91e38608",
-   "pick_hash": "57da235b68d4e30c5b3f23933d089ad15a40b29a324bb42baca9300de5c6dd2f"
+   "prev_hash": "67be4edc65bd4c6b369bbeb2991709bb734b0b85045a88ab0704a2f69d9f4896",
+   "pick_hash": "288545bb345e683261ec1353a0f167d36e691d5c9d7cf5187114bc3309641106"
   },
   {
    "date": "2026-12-26",
@@ -12482,8 +9488,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "57da235b68d4e30c5b3f23933d089ad15a40b29a324bb42baca9300de5c6dd2f",
-   "pick_hash": "424309afda7f1906648d999e841abb4b3709f34425f31ec59c7c791fa51fcaaf"
+   "prev_hash": "288545bb345e683261ec1353a0f167d36e691d5c9d7cf5187114bc3309641106",
+   "pick_hash": "7c6826a4af7b68d4a7c8757cf344030a625ad4ab2cf273dccef2e30f4722d30a"
   },
   {
    "date": "2026-12-26",
@@ -12981,8 +9987,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "424309afda7f1906648d999e841abb4b3709f34425f31ec59c7c791fa51fcaaf",
-   "pick_hash": "89566cdb8aaae47c59cdb952120a4ce3760887d5570183acca06da254545ff89"
+   "prev_hash": "7c6826a4af7b68d4a7c8757cf344030a625ad4ab2cf273dccef2e30f4722d30a",
+   "pick_hash": "7c6612073fbb59caecd3f670af7758eae14e9a05130ba3b0b91bcd6d75445722"
   },
   {
    "date": "2026-12-26",
@@ -13480,8 +10486,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "89566cdb8aaae47c59cdb952120a4ce3760887d5570183acca06da254545ff89",
-   "pick_hash": "bac93001535a660c715423c8c1408658083c46cf657c714b131b3fc48f85dd4b"
+   "prev_hash": "7c6612073fbb59caecd3f670af7758eae14e9a05130ba3b0b91bcd6d75445722",
+   "pick_hash": "3739f83fd62cfca1f57bb59d41095ecdf8c565eaa1646600e8d8fa54a9748931"
   },
   {
    "date": "2026-12-26",
@@ -13979,8 +10985,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "bac93001535a660c715423c8c1408658083c46cf657c714b131b3fc48f85dd4b",
-   "pick_hash": "076b626dcaa6725c699eb93902ae0d99a8487c2e59603ed1434b552492527a74"
+   "prev_hash": "3739f83fd62cfca1f57bb59d41095ecdf8c565eaa1646600e8d8fa54a9748931",
+   "pick_hash": "0502375b6910205b5b0dc0fe5cafa4426825ae561637457d13f27bfaf37e5770"
   },
   {
    "date": "2026-12-26",
@@ -14478,8 +11484,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "076b626dcaa6725c699eb93902ae0d99a8487c2e59603ed1434b552492527a74",
-   "pick_hash": "295efee42f29533680f49eed5e828f37683295d9049ad54bc976c9700392dc74"
+   "prev_hash": "0502375b6910205b5b0dc0fe5cafa4426825ae561637457d13f27bfaf37e5770",
+   "pick_hash": "aede37d0f8b951f9bc4838d848262a13dc471ada7ef1f34842ab309f703e1053"
   },
   {
    "date": "2026-12-26",
@@ -14977,8 +11983,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "295efee42f29533680f49eed5e828f37683295d9049ad54bc976c9700392dc74",
-   "pick_hash": "3b8311032fcb740e4a95c5fe4027d8e34c422d02560d08d042ecca53e1a7d483"
+   "prev_hash": "aede37d0f8b951f9bc4838d848262a13dc471ada7ef1f34842ab309f703e1053",
+   "pick_hash": "b0207f708de6b498ea66e4d4c43a66c1313a9561f0f8bb63516b1d0067afda93"
   },
   {
    "date": "2026-12-26",
@@ -15476,8 +12482,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "3b8311032fcb740e4a95c5fe4027d8e34c422d02560d08d042ecca53e1a7d483",
-   "pick_hash": "7a169af230589e1e868ae9aca09d0675683807b0c81721e0255c61e245a6e984"
+   "prev_hash": "b0207f708de6b498ea66e4d4c43a66c1313a9561f0f8bb63516b1d0067afda93",
+   "pick_hash": "68c9ca98473a2c841e2c254677f69f3d99788e194f1c27d43dfb3f7783316daa"
   },
   {
    "date": "2026-12-26",
@@ -15975,8 +12981,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "7a169af230589e1e868ae9aca09d0675683807b0c81721e0255c61e245a6e984",
-   "pick_hash": "f99b2c1a3ced0e4a3cb497c99745f844c20b2c1ac7f7bb7683b98f262401dda5"
+   "prev_hash": "68c9ca98473a2c841e2c254677f69f3d99788e194f1c27d43dfb3f7783316daa",
+   "pick_hash": "0ea47751449b44bd06bb74d1e04ba755a05d25bb19c8475c006af7067940ded4"
   },
   {
    "date": "2026-12-26",
@@ -16474,8 +13480,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "f99b2c1a3ced0e4a3cb497c99745f844c20b2c1ac7f7bb7683b98f262401dda5",
-   "pick_hash": "158e0ef9e3471548d7238d4c5926408e01b90294d58de9c4131ea6618cd83163"
+   "prev_hash": "0ea47751449b44bd06bb74d1e04ba755a05d25bb19c8475c006af7067940ded4",
+   "pick_hash": "84484496a2cdfe53e99ee36d51a0452a516576a81f5b8383a644ccf11d733833"
   },
   {
    "date": "2026-12-26",
@@ -16973,8 +13979,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "158e0ef9e3471548d7238d4c5926408e01b90294d58de9c4131ea6618cd83163",
-   "pick_hash": "95ed9181097036ae53e45727fdc259db2d897e3ff1c447bd0a175cf3ed1a72c6"
+   "prev_hash": "84484496a2cdfe53e99ee36d51a0452a516576a81f5b8383a644ccf11d733833",
+   "pick_hash": "7160b239174618b875bc05a66444e57b1afcaa35dfa349410de054d3ad5ce61b"
   },
   {
    "date": "2026-12-26",
@@ -17472,8 +14478,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "95ed9181097036ae53e45727fdc259db2d897e3ff1c447bd0a175cf3ed1a72c6",
-   "pick_hash": "ec3fa5d026aecad04cef1178f0961e1fb2d6fd5faf772a71ed0b1d37fc8d256c"
+   "prev_hash": "7160b239174618b875bc05a66444e57b1afcaa35dfa349410de054d3ad5ce61b",
+   "pick_hash": "d9c3df1938e60c0b17d77b41cb297564b8c0d7b7e2e1b55b37d6fc686a9ed2fd"
   },
   {
    "date": "2026-12-26",
@@ -17971,8 +14977,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "ec3fa5d026aecad04cef1178f0961e1fb2d6fd5faf772a71ed0b1d37fc8d256c",
-   "pick_hash": "ae263cb2e52ed22c4e462e945441ff1a0630f174fc1f6c2f54ad287a2a879a61"
+   "prev_hash": "d9c3df1938e60c0b17d77b41cb297564b8c0d7b7e2e1b55b37d6fc686a9ed2fd",
+   "pick_hash": "0c824c921d84710791b979afc276487ed9fe8d28dadf6ef643e0ea4c83e003ef"
   },
   {
    "date": "2026-12-26",
@@ -18470,8 +15476,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "ae263cb2e52ed22c4e462e945441ff1a0630f174fc1f6c2f54ad287a2a879a61",
-   "pick_hash": "e6d03e77893ed290b3771682fe827878c392c9fe39587b82ea7a31e6ace211d4"
+   "prev_hash": "0c824c921d84710791b979afc276487ed9fe8d28dadf6ef643e0ea4c83e003ef",
+   "pick_hash": "92e6ab76c09832758b5563f008ad390f9f1f31d395f87b75ed42dff37511b00b"
   },
   {
    "date": "2026-12-26",
@@ -18969,8 +15975,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "e6d03e77893ed290b3771682fe827878c392c9fe39587b82ea7a31e6ace211d4",
-   "pick_hash": "1c646ac7902adaa46053cef07bdd96d3b37bb6420845054cc2c5294c91f885c3"
+   "prev_hash": "92e6ab76c09832758b5563f008ad390f9f1f31d395f87b75ed42dff37511b00b",
+   "pick_hash": "d858ef2ef5b99da88d6a4e1c94c28ab7897abd567328c1aefef4a35d65c7ad2f"
   },
   {
    "date": "2026-12-26",
@@ -19468,8 +16474,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "1c646ac7902adaa46053cef07bdd96d3b37bb6420845054cc2c5294c91f885c3",
-   "pick_hash": "9368280ef2cbf2f65e0eee4b6236ec881e742380a6c506f73610e4c7c14904ec"
+   "prev_hash": "d858ef2ef5b99da88d6a4e1c94c28ab7897abd567328c1aefef4a35d65c7ad2f",
+   "pick_hash": "09f70adf7ee8d91ce83a5a8291eab1eae04170ee65b236c55b9010611353e6ce"
   },
   {
    "date": "2026-12-26",
@@ -19967,8 +16973,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "9368280ef2cbf2f65e0eee4b6236ec881e742380a6c506f73610e4c7c14904ec",
-   "pick_hash": "72332c3c3aa630256c1574d358b74971734257e912560fc13ccf2fd65440a7ee"
+   "prev_hash": "09f70adf7ee8d91ce83a5a8291eab1eae04170ee65b236c55b9010611353e6ce",
+   "pick_hash": "037f5114e18238a00e447a2ddae210bcf5858fc8c8654bd6d659df728dd63080"
   },
   {
    "date": "2026-12-26",
@@ -20466,8 +17472,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "72332c3c3aa630256c1574d358b74971734257e912560fc13ccf2fd65440a7ee",
-   "pick_hash": "8db266261a1ccd141ad76aff6764a564b43b9863dae45f22280418ef27197ce7"
+   "prev_hash": "037f5114e18238a00e447a2ddae210bcf5858fc8c8654bd6d659df728dd63080",
+   "pick_hash": "041d804ac99c8788b70ee2f3124de6b6b5c896d60af01b6e5486eee150c8853f"
   },
   {
    "date": "2026-12-26",
@@ -20965,8 +17971,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "8db266261a1ccd141ad76aff6764a564b43b9863dae45f22280418ef27197ce7",
-   "pick_hash": "1a5882f691ca75ce520a006b24c6234d33aec5e92859991be77452ec0288f0b8"
+   "prev_hash": "041d804ac99c8788b70ee2f3124de6b6b5c896d60af01b6e5486eee150c8853f",
+   "pick_hash": "99a100b9689db43ec040be6b0dcddc45ca03e8b885e0789d4a69965f9df273d4"
   },
   {
    "date": "2026-12-26",
@@ -21464,8 +18470,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "1a5882f691ca75ce520a006b24c6234d33aec5e92859991be77452ec0288f0b8",
-   "pick_hash": "6fa77d3af8b436f548e9db2d1c854d8b8bc9168991880da3e2ff96c27beecbd8"
+   "prev_hash": "99a100b9689db43ec040be6b0dcddc45ca03e8b885e0789d4a69965f9df273d4",
+   "pick_hash": "cf7069c228d2dea271e6bb12d49c0a241a7c557db340a368bc749a2572d6bfd8"
   },
   {
    "date": "2026-12-26",
@@ -21963,8 +18969,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "6fa77d3af8b436f548e9db2d1c854d8b8bc9168991880da3e2ff96c27beecbd8",
-   "pick_hash": "dc48c16ce2eca7aaab3cb2d2e4511a04e6f8e55929bf14cc74dbb43fa6284cf0"
+   "prev_hash": "cf7069c228d2dea271e6bb12d49c0a241a7c557db340a368bc749a2572d6bfd8",
+   "pick_hash": "2cd85ab9fa62aeede6d0caa2e891e5e06c6edb6b815ae05f3cf30d85a42a77c4"
   },
   {
    "date": "2026-12-26",
@@ -22462,8 +19468,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "dc48c16ce2eca7aaab3cb2d2e4511a04e6f8e55929bf14cc74dbb43fa6284cf0",
-   "pick_hash": "5fa6ad663016bc906ee5941368036e08564ffd818821d2ea2c8d8d9a85091dff"
+   "prev_hash": "2cd85ab9fa62aeede6d0caa2e891e5e06c6edb6b815ae05f3cf30d85a42a77c4",
+   "pick_hash": "4991c34468214d1fdbd85167b669f07783077b42fe570e61934304ee6c42d2ce"
   },
   {
    "date": "2026-12-26",
@@ -22961,8 +19967,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "5fa6ad663016bc906ee5941368036e08564ffd818821d2ea2c8d8d9a85091dff",
-   "pick_hash": "816cd35dff81253809cd7f9eb3b1f174249dd6bf5c0d6d0f1bcc4bec330814ab"
+   "prev_hash": "4991c34468214d1fdbd85167b669f07783077b42fe570e61934304ee6c42d2ce",
+   "pick_hash": "bdbaaa32d467e1d556e88455e3e14c0f7b08d0a457038e9b3e3c60715c1ed400"
   },
   {
    "date": "2026-12-26",
@@ -23460,8 +20466,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "816cd35dff81253809cd7f9eb3b1f174249dd6bf5c0d6d0f1bcc4bec330814ab",
-   "pick_hash": "82bdae3481c9b416b3e8a1f9ac76587dbd92a62843e10c34328916bf92c6b2ed"
+   "prev_hash": "bdbaaa32d467e1d556e88455e3e14c0f7b08d0a457038e9b3e3c60715c1ed400",
+   "pick_hash": "66c5fefd8b78857fc6ac8006811180071beaeee3af0bb5c355ccf743afa7837b"
   },
   {
    "date": "2026-12-26",
@@ -23959,8 +20965,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "82bdae3481c9b416b3e8a1f9ac76587dbd92a62843e10c34328916bf92c6b2ed",
-   "pick_hash": "6f722aea98527140bcefe6098b8a15516f7ba7518373cb809bec9ed465c24f50"
+   "prev_hash": "66c5fefd8b78857fc6ac8006811180071beaeee3af0bb5c355ccf743afa7837b",
+   "pick_hash": "b02d8b6532d78e8b33d3d366f0f305988e9df858757268fa3108c6d1b57f18c2"
   },
   {
    "date": "2026-12-26",
@@ -24458,8 +21464,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "6f722aea98527140bcefe6098b8a15516f7ba7518373cb809bec9ed465c24f50",
-   "pick_hash": "8c5589a39e42b6584fa60d4642496094e59fa758fd06f6179e1e417c8d60fe5f"
+   "prev_hash": "b02d8b6532d78e8b33d3d366f0f305988e9df858757268fa3108c6d1b57f18c2",
+   "pick_hash": "7c30ae53cf439d2a31b7263536642b1aac58f2c68ecec8ca6a78d2b33a11ae0d"
   },
   {
    "date": "2026-12-26",
@@ -24957,8 +21963,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "8c5589a39e42b6584fa60d4642496094e59fa758fd06f6179e1e417c8d60fe5f",
-   "pick_hash": "2c9208b4cd2d15458950953050cd55641cad90cfb8b6b00d4138ece4e09ca1d5"
+   "prev_hash": "7c30ae53cf439d2a31b7263536642b1aac58f2c68ecec8ca6a78d2b33a11ae0d",
+   "pick_hash": "bcfb53d5d8f4f2fab56b517a19a7b5cd4d4475fb17b077f73e940639ddf60393"
   },
   {
    "date": "2026-12-26",
@@ -25456,8 +22462,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "2c9208b4cd2d15458950953050cd55641cad90cfb8b6b00d4138ece4e09ca1d5",
-   "pick_hash": "22b72d99d36e40b099c01c595e41149bc0f2ccc460978653d67c5e7618aca250"
+   "prev_hash": "bcfb53d5d8f4f2fab56b517a19a7b5cd4d4475fb17b077f73e940639ddf60393",
+   "pick_hash": "850d4c175a626605b42ece429977140bcf7d4d0b16333a59f3f923cc929d0ed4"
   },
   {
    "date": "2026-12-26",
@@ -25955,8 +22961,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "22b72d99d36e40b099c01c595e41149bc0f2ccc460978653d67c5e7618aca250",
-   "pick_hash": "5d5c2839635f37469360d26dba2279739f07e5a783d4ab8bc16f1246d0ed4eeb"
+   "prev_hash": "850d4c175a626605b42ece429977140bcf7d4d0b16333a59f3f923cc929d0ed4",
+   "pick_hash": "e07a812139811ebf0a7c5fe073488e2114f0e8f20b7a2633abec1ffe278c644f"
   },
   {
    "date": "2026-12-26",
@@ -26454,8 +23460,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "5d5c2839635f37469360d26dba2279739f07e5a783d4ab8bc16f1246d0ed4eeb",
-   "pick_hash": "a7659945c1689c4ee9ac63b9edf2b29b0386470c51a5ab72a08a04068c5ffbc1"
+   "prev_hash": "e07a812139811ebf0a7c5fe073488e2114f0e8f20b7a2633abec1ffe278c644f",
+   "pick_hash": "0696daec42a6c48914060c5cde0f1697ea0e8ced4da406f457718dc659277d2d"
   },
   {
    "date": "2026-12-26",
@@ -26953,8 +23959,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "a7659945c1689c4ee9ac63b9edf2b29b0386470c51a5ab72a08a04068c5ffbc1",
-   "pick_hash": "607e035b112f9bcd6ff54521f1a9a3b33703f1d9f1dbd01377297cd90d40ab35"
+   "prev_hash": "0696daec42a6c48914060c5cde0f1697ea0e8ced4da406f457718dc659277d2d",
+   "pick_hash": "b5e9bc6d47f4a0339737fc86faf44c7355c08d003bbc5a5833ed8d5696f5c6ae"
   },
   {
    "date": "2026-12-26",
@@ -27452,8 +24458,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "607e035b112f9bcd6ff54521f1a9a3b33703f1d9f1dbd01377297cd90d40ab35",
-   "pick_hash": "bf66dcf9b5b1ad259ec5344d368f8834b9640fd50b7c4654c46dfa30616d4164"
+   "prev_hash": "b5e9bc6d47f4a0339737fc86faf44c7355c08d003bbc5a5833ed8d5696f5c6ae",
+   "pick_hash": "b5bc89ea38ab01def640fdd1437082a4bbd0ab03bef206e765dd69d23297b281"
   },
   {
    "date": "2026-12-26",
@@ -27951,8 +24957,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "bf66dcf9b5b1ad259ec5344d368f8834b9640fd50b7c4654c46dfa30616d4164",
-   "pick_hash": "410cff9c10a283fc583ef9f19e894c5468d34c7131c8967854747a7a57c4e499"
+   "prev_hash": "b5bc89ea38ab01def640fdd1437082a4bbd0ab03bef206e765dd69d23297b281",
+   "pick_hash": "a60413cb1a826337439ae13d59c471787fea98597a3fc815a90a43684e44c4b7"
   },
   {
    "date": "2026-12-26",
@@ -28450,8 +25456,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "410cff9c10a283fc583ef9f19e894c5468d34c7131c8967854747a7a57c4e499",
-   "pick_hash": "cec79a3dfde3388c7ac92250067626aa55de97abd52dd42e92ae0672154d4c31"
+   "prev_hash": "a60413cb1a826337439ae13d59c471787fea98597a3fc815a90a43684e44c4b7",
+   "pick_hash": "59029b9ad0a87613462ba2f46b5f9f8890149767a2503127a6c8c6200b0b5e05"
   },
   {
    "date": "2026-12-26",
@@ -28949,8 +25955,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "cec79a3dfde3388c7ac92250067626aa55de97abd52dd42e92ae0672154d4c31",
-   "pick_hash": "fa95462630af81c1d7d5260bc4da95329eb79be9468849458bc3dbdfd47a0001"
+   "prev_hash": "59029b9ad0a87613462ba2f46b5f9f8890149767a2503127a6c8c6200b0b5e05",
+   "pick_hash": "001b8a268a99eaa8b03428c15696d97dfd071e9a974430e8ff248cbf961ee32a"
   },
   {
    "date": "2026-12-26",
@@ -29448,8 +26454,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "fa95462630af81c1d7d5260bc4da95329eb79be9468849458bc3dbdfd47a0001",
-   "pick_hash": "546a677c82a8c1f28fa58ec5e8526e88366f9bbc5a1be6a27d81c68f3b2baf06"
+   "prev_hash": "001b8a268a99eaa8b03428c15696d97dfd071e9a974430e8ff248cbf961ee32a",
+   "pick_hash": "e0e6c20a7bf5443b155a297209df3e174ecb546e738f8115585e3a9c480ba605"
   },
   {
    "date": "2026-12-26",
@@ -29947,8 +26953,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "546a677c82a8c1f28fa58ec5e8526e88366f9bbc5a1be6a27d81c68f3b2baf06",
-   "pick_hash": "bfb5b73a302b018d1817d82bb6e3c47d96fa570296dd0fafb80f9db6522ac76b"
+   "prev_hash": "e0e6c20a7bf5443b155a297209df3e174ecb546e738f8115585e3a9c480ba605",
+   "pick_hash": "adde23b031cddcb43ecd7cf847d24f7acd8de6fc47f4fb1edf206e51135d4e00"
   },
   {
    "date": "2026-12-26",
@@ -30446,8 +27452,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "bfb5b73a302b018d1817d82bb6e3c47d96fa570296dd0fafb80f9db6522ac76b",
-   "pick_hash": "2f26454e0277a95b2dfcc817c47d73c933b515261a61b4d5acc3b098610c3394"
+   "prev_hash": "adde23b031cddcb43ecd7cf847d24f7acd8de6fc47f4fb1edf206e51135d4e00",
+   "pick_hash": "bd62e465f5897585f082223b4029b3f7f135e4a444ffc3b23ba9f1205761ba8f"
   },
   {
    "date": "2026-12-26",
@@ -30945,8 +27951,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "2f26454e0277a95b2dfcc817c47d73c933b515261a61b4d5acc3b098610c3394",
-   "pick_hash": "4a9c2f39d10c731dd19077993a9131cfe8f9ab195fab7c13086c93bcf88dc184"
+   "prev_hash": "bd62e465f5897585f082223b4029b3f7f135e4a444ffc3b23ba9f1205761ba8f",
+   "pick_hash": "66d54fb3e38c0c71a456593945ed5775f1269e81f25c71581cede3a954871f56"
   },
   {
    "date": "2026-12-26",
@@ -31444,8 +28450,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "4a9c2f39d10c731dd19077993a9131cfe8f9ab195fab7c13086c93bcf88dc184",
-   "pick_hash": "f24ca4aa78f651bc729a3a71f7d79b96d9b44f55a977b29ebb9cfd702be4d875"
+   "prev_hash": "66d54fb3e38c0c71a456593945ed5775f1269e81f25c71581cede3a954871f56",
+   "pick_hash": "4279edf3e24c34842471f2d12dc7d4df4fa7db0b572cd31e3d2a92fad21949ef"
   },
   {
    "date": "2026-12-26",
@@ -31943,8 +28949,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "f24ca4aa78f651bc729a3a71f7d79b96d9b44f55a977b29ebb9cfd702be4d875",
-   "pick_hash": "7e4fc9d2c7a54f23008429fe612bff84be5def1cce3b771f87eb6847b33f3f8f"
+   "prev_hash": "4279edf3e24c34842471f2d12dc7d4df4fa7db0b572cd31e3d2a92fad21949ef",
+   "pick_hash": "959812cc9c47c9e661a8344e79cfa699cc794027be3134ca91bdc992e4506f90"
   },
   {
    "date": "2026-12-26",
@@ -32442,8 +29448,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "7e4fc9d2c7a54f23008429fe612bff84be5def1cce3b771f87eb6847b33f3f8f",
-   "pick_hash": "c8a8ff5c932a1a470b720822f5db296d3ee8cccf29345222803e63d0eff7240e"
+   "prev_hash": "959812cc9c47c9e661a8344e79cfa699cc794027be3134ca91bdc992e4506f90",
+   "pick_hash": "3dab4555f3e5ce74b661ed9bf9f98a37a4473c3deb510222f78649b14e8ed5dd"
   },
   {
    "date": "2026-12-26",
@@ -32941,8 +29947,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "c8a8ff5c932a1a470b720822f5db296d3ee8cccf29345222803e63d0eff7240e",
-   "pick_hash": "b437b4ba0e6937a15a684bf47931f094ad1e4f23a16fa0846679e8bb8af1ab6b"
+   "prev_hash": "3dab4555f3e5ce74b661ed9bf9f98a37a4473c3deb510222f78649b14e8ed5dd",
+   "pick_hash": "049f25ca9ae2fe446e136e97eef0f4d1d0504951b7987315df00859e20100bee"
   },
   {
    "date": "2026-12-26",
@@ -33440,8 +30446,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "b437b4ba0e6937a15a684bf47931f094ad1e4f23a16fa0846679e8bb8af1ab6b",
-   "pick_hash": "45fb8f61ce126b3f05fce95dab3347fbf2d703450347d3533f60989663bdbdb9"
+   "prev_hash": "049f25ca9ae2fe446e136e97eef0f4d1d0504951b7987315df00859e20100bee",
+   "pick_hash": "a1c76f2556f4fba2ebda92a68b88fab898ead83e8210541353e40a46677f7185"
   },
   {
    "date": "2026-12-26",
@@ -33939,8 +30945,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "45fb8f61ce126b3f05fce95dab3347fbf2d703450347d3533f60989663bdbdb9",
-   "pick_hash": "b7b4b71600ab00c8f234b3b6e19a2e55c7f8d6ec74add232fb6ce0b8e87d911a"
+   "prev_hash": "a1c76f2556f4fba2ebda92a68b88fab898ead83e8210541353e40a46677f7185",
+   "pick_hash": "c1075dda5d2ebfec78c2faf7ecb05e710ac641ca6adcd89c648404211efce008"
   },
   {
    "date": "2026-12-26",
@@ -34438,8 +31444,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "b7b4b71600ab00c8f234b3b6e19a2e55c7f8d6ec74add232fb6ce0b8e87d911a",
-   "pick_hash": "b5d8e2c1f91ceee3aad211e4709865285287abb6f73d573878a8560455ee7e91"
+   "prev_hash": "c1075dda5d2ebfec78c2faf7ecb05e710ac641ca6adcd89c648404211efce008",
+   "pick_hash": "d7eb9282c11717db613dddbeee5be029a402609ce3ee01f178552c411b128498"
   },
   {
    "date": "2026-12-26",
@@ -34937,8 +31943,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "b5d8e2c1f91ceee3aad211e4709865285287abb6f73d573878a8560455ee7e91",
-   "pick_hash": "6b6374042b5034289625722e762c5794dfee9ea4a2f4526a9644411ae5ac8df3"
+   "prev_hash": "d7eb9282c11717db613dddbeee5be029a402609ce3ee01f178552c411b128498",
+   "pick_hash": "f39059bd9f86930c25ca34eb00a14779d328d7f87b39d69a04a03fa2e7a3fa6b"
   },
   {
    "date": "2026-12-26",
@@ -35436,8 +32442,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "6b6374042b5034289625722e762c5794dfee9ea4a2f4526a9644411ae5ac8df3",
-   "pick_hash": "59c0e296565a74f83ffeb027ef20cf4d499d542e0dbd6778203ad503dfafc87e"
+   "prev_hash": "f39059bd9f86930c25ca34eb00a14779d328d7f87b39d69a04a03fa2e7a3fa6b",
+   "pick_hash": "8923560513ed230d6410000ddc4b0abe590ea9cf027f25a306a1143042c1a648"
   },
   {
    "date": "2026-12-26",
@@ -35935,8 +32941,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "59c0e296565a74f83ffeb027ef20cf4d499d542e0dbd6778203ad503dfafc87e",
-   "pick_hash": "fcc4f70cf8324a03df6450e836f69f7db164a0fff568df3fb3112bae8202d905"
+   "prev_hash": "8923560513ed230d6410000ddc4b0abe590ea9cf027f25a306a1143042c1a648",
+   "pick_hash": "b6a278f4cc3330181f06a9bf89d81d2d47a3afc38b19e86d7bb46a3ffeeb5070"
   },
   {
    "date": "2026-12-26",
@@ -36434,8 +33440,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "fcc4f70cf8324a03df6450e836f69f7db164a0fff568df3fb3112bae8202d905",
-   "pick_hash": "6bdbfdef873b7fb16cda89c467e2cbcafdc14e29bed114f2ddedbf2b2fcc9800"
+   "prev_hash": "b6a278f4cc3330181f06a9bf89d81d2d47a3afc38b19e86d7bb46a3ffeeb5070",
+   "pick_hash": "54a1057287120436fc989a38c3c8cf08c3158c2bc91cb46c0ad7071bf0a164f2"
   },
   {
    "date": "2026-12-26",
@@ -36933,8 +33939,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "6bdbfdef873b7fb16cda89c467e2cbcafdc14e29bed114f2ddedbf2b2fcc9800",
-   "pick_hash": "7271f8c88d18d1ad6c43c15f2ff75619d4e7adefbbd0fe7dd016e0aa9d3bf6d7"
+   "prev_hash": "54a1057287120436fc989a38c3c8cf08c3158c2bc91cb46c0ad7071bf0a164f2",
+   "pick_hash": "3e71a0967d797e2c0566fe992fab2625d3a4a43a0c4d59fe03ed3659117db701"
   },
   {
    "date": "2026-12-26",
@@ -37432,8 +34438,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "7271f8c88d18d1ad6c43c15f2ff75619d4e7adefbbd0fe7dd016e0aa9d3bf6d7",
-   "pick_hash": "ecaffa1f6832e332fa9a49a2e409d7bb6284d8cd527989a5597086b4603d2e03"
+   "prev_hash": "3e71a0967d797e2c0566fe992fab2625d3a4a43a0c4d59fe03ed3659117db701",
+   "pick_hash": "c6ef377d1725a3116046dbc274a205cb964161d671d77a9576d1443d984b79d9"
   },
   {
    "date": "2026-12-26",
@@ -37931,8 +34937,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "ecaffa1f6832e332fa9a49a2e409d7bb6284d8cd527989a5597086b4603d2e03",
-   "pick_hash": "66167a7d73337f8faff43f320de0deab41fa4cdc065012dc8af2dea7da98745e"
+   "prev_hash": "c6ef377d1725a3116046dbc274a205cb964161d671d77a9576d1443d984b79d9",
+   "pick_hash": "58b9dc831dff55bb27b9449e26d4b5a065ec262735b07b50cf658043f38b71c8"
   },
   {
    "date": "2026-12-26",
@@ -38430,8 +35436,8 @@
    ],
    "model": "dc-poisson-v0.2",
    "source": "espn-temporary",
-   "prev_hash": "66167a7d73337f8faff43f320de0deab41fa4cdc065012dc8af2dea7da98745e",
-   "pick_hash": "239273d3866513d1eb6610557ee535f10f7ab2b9dd829f2b9a07797cf934d47b"
+   "prev_hash": "58b9dc831dff55bb27b9449e26d4b5a065ec262735b07b50cf658043f38b71c8",
+   "pick_hash": "865587522b77d9d1220f790ed2cae857c3bd14de6fd180b29f3a261fbeacc1e0"
   }
  ]
 }
