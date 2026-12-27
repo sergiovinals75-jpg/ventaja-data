@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-26T19:41:15+00:00",
+ "actualizado": "2026-12-27T00:00:14+00:00",
  "totales": {
-  "liquidados": 978,
-  "ganados": 530,
-  "perdidos": 448,
-  "acierto": 0.5419,
+  "liquidados": 972,
+  "ganados": 528,
+  "perdidos": 444,
+  "acierto": 0.5432,
   "pendientes": 4894
  },
  "con_ventaja": {
@@ -12,21 +12,21 @@
   "acierto": 0.7436
  },
  "sin_ventaja": {
-  "n": 861,
-  "acierto": 0.5145
+  "n": 855,
+  "acierto": 0.5158
  },
  "por_mercado": {
   "1": {
-   "n": 676,
-   "acierto": 0.5932
+   "n": 673,
+   "acierto": 0.5944
   },
   "X": {
    "n": 0,
    "acierto": 0.0
   },
   "2": {
-   "n": 302,
-   "acierto": 0.4272
+   "n": 299,
+   "acierto": 0.4281
   },
   "O2.5": {
    "n": 0,
@@ -11828,78 +11828,6 @@
    "partido": "Hull City - Liverpool",
    "liga": "Premier League",
    "dia": "mañana",
-   "prob": 0.3835,
-   "recomendado": false,
-   "liquidado": "2026-12-26T19:41:15+00:00"
-  },
-  "26e18f8909393cd1bf422edb29c7125c9217325a35a239152ab76acfc574235c": {
-   "resultado": "LOST",
-   "marcador": "2-0",
-   "mercado": "2",
-   "pick": "Gana VISITANTE",
-   "partido": "Aston Villa - Leeds United",
-   "liga": "Premier League",
-   "dia": "hoy",
-   "prob": 0.362,
-   "recomendado": false,
-   "liquidado": "2026-12-26T19:41:15+00:00"
-  },
-  "33ef5438b22f00de881cbd716f7e4b1125ecfa182b31c00ae809dd32d227d655": {
-   "resultado": "LOST",
-   "marcador": "0-2",
-   "mercado": "1",
-   "pick": "Gana LOCAL",
-   "partido": "Everton - Sunderland",
-   "liga": "Premier League",
-   "dia": "hoy",
-   "prob": 0.4378,
-   "recomendado": false,
-   "liquidado": "2026-12-26T19:41:15+00:00"
-  },
-  "4b5d5bf59d10b6482b0ab9e2b621435912188b62d2d36f4e39ec1b8dffb72257": {
-   "resultado": "WON",
-   "marcador": "0-4",
-   "mercado": "2",
-   "pick": "Gana VISITANTE",
-   "partido": "Fulham - Brighton & Hove Albion",
-   "liga": "Premier League",
-   "dia": "hoy",
-   "prob": 0.5751,
-   "recomendado": false,
-   "liquidado": "2026-12-26T19:41:15+00:00"
-  },
-  "2b9fd06a8fdf28b90c9a4fdfa4460ec69ec0650b35eb8d7e009dd6003fdcd84f": {
-   "resultado": "LOST",
-   "marcador": "0-0",
-   "mercado": "2",
-   "pick": "Gana VISITANTE",
-   "partido": "Ipswich Town - Brentford",
-   "liga": "Premier League",
-   "dia": "hoy",
-   "prob": 0.4433,
-   "recomendado": false,
-   "liquidado": "2026-12-26T19:41:15+00:00"
-  },
-  "1a14f7fba4e102efd6c84816de4c47ddfe9aa6aaf2eed760d97f4b2da7840ec4": {
-   "resultado": "WON",
-   "marcador": "1-0",
-   "mercado": "1",
-   "pick": "Gana LOCAL",
-   "partido": "Tottenham Hotspur - AFC Bournemouth",
-   "liga": "Premier League",
-   "dia": "hoy",
-   "prob": 0.4096,
-   "recomendado": false,
-   "liquidado": "2026-12-26T19:41:15+00:00"
-  },
-  "d833c461260045f6f6a7938f4cb6236a532abf4aa0280b2b3d697b07c4b4cf2c": {
-   "resultado": "LOST",
-   "marcador": "1-1",
-   "mercado": "1",
-   "pick": "Gana LOCAL",
-   "partido": "Hull City - Liverpool",
-   "liga": "Premier League",
-   "dia": "hoy",
    "prob": 0.3835,
    "recomendado": false,
    "liquidado": "2026-12-26T19:41:15+00:00"
