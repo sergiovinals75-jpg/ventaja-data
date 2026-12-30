@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-29T21:55:11+00:00",
+ "actualizado": "2026-12-30T13:08:11+00:00",
  "totales": {
   "liquidados": 972,
   "ganados": 528,
   "perdidos": 444,
   "acierto": 0.5432,
-  "pendientes": 5126
+  "pendientes": 5121
  },
  "con_ventaja": {
   "n": 117,
